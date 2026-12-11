@@ -9,6 +9,7 @@
 #' @param pred.vars A character vector of predictor variable names to be plotted.
 #' @param dat A data frame containing the predictor variables and a grouping variable, 
 #' either 'opcode' or 'sample', which is used for the scatter plots.
+#' @param save Boolean. If you want to save the plots in addition to printing them. Creates the directory ./plots if it does not already exist.
 #'
 #' @return The function generates and prints diagnostic plots but does not return a value.
 #' @export
@@ -20,10 +21,10 @@
 #' plot_transformations(pred.vars = c("var1", "var2"), dat = dat)
 #' }
 
-plot_transformations <- function(pred.vars, dat) {
-
+plot_transformations_save <- function(pred.vars, dat, save = FALSE) {
+  
   for (i in pred.vars) {
-
+    
     if (sum(str_count(names(dat), "opcode")) == 1) {
       
       # Raw data plots
@@ -99,8 +100,17 @@ plot_transformations <- function(pred.vars, dat) {
         theme_classic() 
       
       # Print combined plots
-      print((point + hist)/(point.sqrt + hist.sqrt)/(point.log + hist.log))
+      p <- (point + hist)/(point.sqrt + hist.sqrt)/(point.log + hist.log)
+      
+      print(p)
+      
+      if (save == TRUE) {
+        dir.create("plots", showWarnings = FALSE, recursive = TRUE)
+        
+        ggsave(filename = file.path("plots", paste(i, "transformations.png", sep = "_")), 
+               height = 6, width = 8, plot = p,
+               dpi = 300, bg = "white")
+      }
     }
-    
   }
 }
