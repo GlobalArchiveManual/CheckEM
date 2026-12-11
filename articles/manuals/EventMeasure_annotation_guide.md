@@ -3,11 +3,11 @@
 [ Download PDF
 Version](https://docs.google.com/document/d/1uFzjvADB4alVhFEDqsyd8VW-HBlBD77TcmP28iVTkcA/export?format=pdf)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DAU2FzWK1HOb5rzWW8E8VYHcSzZdGjmOCuLQMy-QPnLBcjf5j7kjVOExzcVA1CSmuctO3H3W1Z7TU54qFaeJDge6rFDvEyK3BAykKkI1ss2HDXgpWdJYDdLCeOQMdyMSzDp9bcQmt85Tvs1AQIz5Q1XWaWD9T0FToIgPc=s2048) 
+![](https://docs.google.com/docs-images-rt/AIpPl2D2MxghpZynIIAHUC5AFp3mbIDmfvgGjvvHznavfxx2EhnXL5lWOrAd1IP6hWm1rq-8nA0daH06vEk4tJiohFVg3N8nW-u9vw5M8OgEsPmFUREpsK2_HgtyLHq6--EhLkRCVLu38jX-N0xM-OPLyTvDFO7Z4tHKZ_8oQpc=s2048) 
      
-![](https://docs.google.com/docs-images-rt/AIpPl2AqphkRIbz2P_PPyivmscRICohtKY5P5B_Xjdamdt7KGfFa11LC9ois8IxRNdCd3Qutkb3NfYfI3mUBQtCER1VjdzwLFO_Q5H_0hjl65ZSUMri6ODf9RN2Zxyw7xkUdwvqEeyDjEIEZk-Tu3hJG6O9Arp5853U0iEc6xoA=s2048) 
+![](https://docs.google.com/docs-images-rt/AIpPl2DDnVIkCHZiVTFd1RveMrg5snNbHMczycSXcAI7rX2U4BQj6gDsDZEAZtMIZL0y-hWuKTA1TRoic3xD5mq_102KvWOsWm0VMo6oT51kqpHVcCMHOFGFQTNWWZFVea0xZEnXwzVThlc2onhIy6Hjv2pJ29wxiIFVGRXauhA=s2048) 
  
- ![](https://docs.google.com/docs-images-rt/AIpPl2D0RR96LozkZtDbwLaz1bykkfrL3zAQCRmApO-_r-GXJVmb-fyUBQ5RTzC1OvcByUnaxSNLxINbhwy1F0ui_gEbnvrY7Re1aixaBGQokm1rwxflv_iWttYz03H7Yyuc1G-tkkdfegvz8Wh0pTbnlTI8djJoqnj6kwC0ZPI=s2048)  
+ ![](https://docs.google.com/docs-images-rt/AIpPl2Am3cH1as71eO_OLlEJsgRNkhcZ60LaFOR-WmMCOZh_XKE5ByypnTFJjY-FrXIq1GVbLAgarPGjlAFCiLiyBga429CTYbj3yQJKhWMP-qgWoMosaSvg0QonNknDim7NMcDwptEfaPzj3uXWSYnqDAS-NssaV8jrgmFvrbA=s2048)  
 
 EventMeasure annotation guide for baited remote underwater stereo video
 systems (stereo-BRUVs)  
@@ -15,7 +15,7 @@ for count and length
 
 Updated: October 2024
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CwHmi6jIEGeDgnuY0vN4WHoRR3qfRfAFt-E2mNxN1vR5BGyTxe8HP_HDervR8AcPbZtNGbU9F09D36iUAh4kAFZRAsgAJ1fSuzSuXeI3iU7UO-bjlxuQBbFqt-cijNWBV3_7LsTKWFWWvt3L_LzPDhPRWao6MFUk5bfBA=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DD7FFlF0Z7sv6DX61t-tMNOf1Q4NmBncSTvRqzRgprcgKfGjN2zqnQL5GgHHlsD9BJW2Ll7q5HwwY9qosg5BMgRJdXLJQLRN5kjzEvAsluzNDMdpXeQBqAhNrWsDq_GVpfc5dO3FhkASN5plPxjmFMB3AcWibeIGEOE80=s2048)
 
 ------------------------------------------------------------------------
 
@@ -234,19 +234,19 @@ abundance and length of fish assemblages. A standard operating procedure
 for collecting stereo-BRUV imagery was published in 2020 (Langlois et
 al., 2020). The field manual describes the standard system design and
 field procedures and  is available online at
-[besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189](https://www.google.com/url?q=https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189&sa=D&source=editors&ust=1795165524723865&usg=AOvVaw2MOFhenezkS0TSvXL-hKnz).
+[besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189](https://www.google.com/url?q=https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189&sa=D&source=editors&ust=1796971583596968&usg=AOvVaw3bJWm8O4h0KS2cyd2E6IMx).
 
 This document was prepared as a standard means of attaining count and
 length metrics from stereo-BRUV imagery using the EventMeasure software.
 The outputs from EventMeasure are compatible with the CheckEM quality
 control [r
-package](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/&sa=D&source=editors&ust=1795165524724248&usg=AOvVaw1g7SseKCEsSsZIAZ1A6--U) and
+package](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/&sa=D&source=editors&ust=1796971583597240&usg=AOvVaw3a-y0tTSxgauDg6V2AEWyY) and
 [shiny
-app](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1795165524724400&usg=AOvVaw3J1B0QQFFtHX1hJmIMhwBQ),
+app](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1796971583597387&usg=AOvVaw1HEdSc47kffcgzIeJ4yWsI),
 which allows stereo-video users to rapidly and effectively quality
 control their data. The exports from EventMeasure are also compatible
 with the data repository GlobalArchive
-([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1795165524724548&usg=AOvVaw3nOk7wKs8lnWf75KQZyfYo)).
+([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1796971583597498&usg=AOvVaw36EH4kZb-mCkI2TsfODNnE)).
 
 ## Using this manual
 
@@ -269,7 +269,7 @@ field of view.
 
 We suggest keeping a version of the sample metadata (See the [CheckEM
 user
-guide](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1795165524725515&usg=AOvVaw3ZPDWJW5VBbUO4VHwIn2qF) for
+guide](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1796971583598186&usg=AOvVaw3oNu8qW6Tod_3Wl-Tv3WpD) for
 a description of the sample metadata and required column names and
 formats) on an online spreadsheet (e.g. Google Sheets, Onedrive), so
 multiple analysts can edit at the same time. From the sample metadata
@@ -277,22 +277,22 @@ sheet (example presented in [Fig. 1](#h.nr54x1gflx3y)), pick a sample
 that has not yet been analysed and enter your full name in the
 ‘observer_count’ column. This will allow other analysts to see which
 videos are currently being analysed.
-![](https://docs.google.com/docs-images-rt/AIpPl2AzYNGakU9AEruRTg2ULxbz3tZeeuTt7W60_T47ISM8LRy9qJOcvN1_7J0nJy4DgiyNv5fqRDz2_y4ErUKFHP5IyRiHDGlKbVYxbA73_o2hSw5PULQiOPnQLW2LqNH_0OXo5eo6b0ouA9FwlK_YGUY2_ln6Gcmjs25SoXs=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2A9i-yO73tJBrvwrZuyrI3tayCn-2VdjNTxBy0Qev5yih69xVB7W6G2yaJoh6bwvyJwmUwE76tVAaK28re0nseagp0Fi0S4pHjhi2oYgDmXuvC0V1kji-JUK9SqiywIy7D_OiO51nD1CBG-i53kUFSkC6pEaJTfKeJPG-M=s2048)
 
 ##### Figure 1. Suggested format of the sample metadata sheet, available to all analysts via a google sheet.
 
 2.  ## Opening EventMeasure
 
 You can download the EventMeasure software from
-[www.seagis.com.au/download](https://www.google.com/url?q=https://www.seagis.com.au/download.php&sa=D&source=editors&ust=1795165524726394&usg=AOvVaw3GtrYjNyj6KckSOGFgPC05) You
+[www.seagis.com.au/download](https://www.google.com/url?q=https://www.seagis.com.au/download.php&sa=D&source=editors&ust=1796971583598846&usg=AOvVaw1gRyYTuiSdnjQGsA8FXGmA) You
 will require a software license to use EventMeasure. The keys associated
 with your software license will typically be stored on a USB available
 from
-[www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/index.html%23home&sa=D&source=editors&ust=1795165524726564&usg=AOvVaw2DAjOi8BQZzDyJsYaJv2yK).
+[www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/index.html%23home&sa=D&source=editors&ust=1796971583598991&usg=AOvVaw1YEs5kRseSHtAm-USknjVd).
 Ensure this USB is plugged into your device before opening the software.
 If successful, your screen should look like [Fig. 2](#h.4804dp3csd6i).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DvRhgX1qZG9Xjsp8OFaOQmU-xqaDXyFfpX-hrdHEAC1uCEG0kgXlzAQ3-m8zu6gIeFSPmWoJOCq7twWrWsQJFG5JtQ-VmURDdtBD2XWVW_n7efkSXYJVfBPKr3UcmwZi__kgX742YPPR1TRFB6lfHZ-kDFP-eJtZE9=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CG_F-Fu6jZQS1CA828nT1p60Wn_6IZFZJ9B2y6P1wFQ08EPaLiKf9LkM4T6OoAKoDEwZhOZw8ujF_tnwQjPANT8KbozOthi2qpVCxUogS1bWa-_CrAhXfA50bBUkyy7m1H4DNEqKfTXdszUr0R73esd24JivvOYt6B=s2048)
 
 ##### Figure 2. The blank EventMeasure interface will be presented upon successful opening of the software.
 
@@ -301,7 +301,7 @@ If successful, your screen should look like [Fig. 2](#h.4804dp3csd6i).
 Select Measurement \> New measurement file, following the steps in [Fig.
 3](#h.9b6fwkwj2xq0).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DsssxKtywRAWUnYKbhb3xWHQQAIhY9Ns5FM0FQcQRwg241bwpVTHAr3qzfJ9v3qWC1f8dZqjWl5vVlecyAyse9fWH4k1om4waQttIs8JX_zYN1WcnBy1T7evL5nZPe6wB-L5MHjbvTLkTptaDg7nM4ejwcPwnhppbO=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2CZS0EKYUw90a0nLsN4-8s_wV7HedoghmMeUL3h6QpoH6hRam6-5g73UPlILKujXOAz7D-YaBnzmThu-A25ywWl6aCxqSbA0GKbvQ4ZSunFaMVvJ2yqjQ1U1c0-10u7Nn6GvOS6q0rNT_4XUijfwoT1b3ivCBYvazh1dVE=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BJWijoSyC_0phgQ1S71tJrnZ5HCeWIYATtRxTGZgmKiOKSE0AU3hr6EZEmqVp1vgdec7IbZSOM_WKIWJdSWY-bMZb2pw0N6WG60BPI7dH_axgUecruqiNUWq_6g6WYoS_QB1-b6BuXB0_PGnzXt5fxQHRAYAk02jAx=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2BgLX2yad3OJNGc6K4Zt7dgH5d37hAukBcrb_D1NCdvM-Xe_DKqg1i08RHxUAxbtPmFgpXaEZT3FSvsenXkEG-NFJiQb5dK--kGlR7XhQLr55stfBybiJFrDmHPLUCBfrsH6_zU2gx4xW2w_bww8N1RsD7TjZWXhpZtzVM=s2048)
 
 ##### Figure 3. Opening a new measurement file. Top panel shows how to open a new measurement file whilst the lower panel is the resulting data box that will open if the new measurement file is successful. 
 
@@ -313,9 +313,9 @@ This will open up a file explorer window (see [Fig.
 stored and select OK. It is important that all videos (both left and
 right) are stored in the one folder.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DAcBxsNaxzkLwzPnsyjsvp--j4iPEXjWGlnVUZ9fxjGEOz6KqA_M0G-0pe_5PmF_X27K3ZB4F9AUI4odVy4eJ3MYI1wCC7meRVZUk5C0QXGBYve3tC-6m57vf7VO0qVGTpxQmYA0I4zzfUU8q7IUYj-Nu50ox2WVlS=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AjJcKVFS4lxafFnLaC6Pi3REVnPo0RR2lI5A_8F1l44EgnGOemdFRRliBXfgG8_z7xLZh99hk1ioNgkI7Nkj0-k_M5nr0iJlk6nZdkS3Mog50lzHnIOrkEJ4BiJtaZt3HPeJcbcLy-GvPaPNjMJSUIeIHy1A6hwZTT=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Coi9jZNYDOk237YjPWV3WBIXs2GYLD4v4vBniOAutKyzaXUDxUHZqEBSNR9J1ff8xPTnWe5tel-jfqUvEYSlatHfeE6mTTzItJMKk3se42pDa1Ov7NSMysG0Kszs1-XMR4J0ZQGHVDW6tqupS_A4tWt7SQcvJtBiD4liM=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BUugXf3SNUVefeSp3Qd1I3eVzOp2-UnmkPoZ-Xu91qYaVK_KrAfcnqyKnavTPAtZ7mA3GPhbHd4N7wpJJDEEb5yVBkLCTFzNHpopNxft9jeFJMLS4w6Z7z5G3pDS4uNC6Pc2P95aofAkUwtz7bBLPETuZjdO3xrYzAhBY=s2048)
 
 ##### Figure 4.  Direct the software to the folder where left and right videos are located by selecting Picture \> Set picture directory. This will open the file explorer window shown in the right panel.
 
@@ -327,9 +327,9 @@ labelled left and right with a sequential number to differentiate (see
 suggested file naming convention and file storage in [Fig.
 5](#h.hpv03zkf414r).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2A0qd9Iu-S3NFll-xhV-bvM__t92YX_AtcXMXUdTSlGdi9S4p1rEf8C8ztdOfToQOXzEBiLjHkuS1l_x0NqRe4JP9JONrxwiPJ8NUcoQ3pEXIOm5y2TSknwj0JQN2godPfbA6Iqhbvbp3LzvKbK1_n706J1o40BEZyX6fM=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2C8QFoKyNIbjIKen6606Xhc0hvWCWaSPXRZ-tbB2nx-xMHDCiKCT_ju-eHapRy0-dbbrSwRVCE4wWVLkEdYf1sOMPJNaXNanhHIKIbGhWF8IYzJg8vzq4_MzenI4I962NnRrlrLJggRKmH5tfHYH_M3TBB-8UQGWEMRmKU=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CloETQno2UOWlSsbwfBDr7EgkQRy399SKCJBCo-wgN2BUYvOoGmX3aJNPvYJALwBu93AearCG7tEuRh8WJYRXxG9SetVJZhx0hQt3CZOiK1uIBt1rpa7G8IaBk4mky_-LT4Qec2UO0fzRtl1-rTwyMuunvWkIRq7TWoj4=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CsPDeYgkRB17LYTM-Xwosc8gg0JOj72q1S8so6uZNtRqy40UP8LyNZ4LwOTGVGN_OC8Lp0LTG7yHyy7dKCyOz-R4SuruIRxrptvCoKJ2O7PWlUtPr3fG_vT67B-a6Vp7n4aewKx-hIHgdfpji5EphvtWnUE2pwMSfiGcA=s2048)
 
 ##### Figure 5. Load the first file from the left camera. 
 
@@ -341,11 +341,11 @@ but the first file from the left camera (this was loaded in the previous
 step). Open them and then select OK on the Movie sequence configuration
 screen ([Fig. 6](#h.ej59p1dbuzxs)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CAlI8u1slYCKHAwDQbNVkKakZUGPnQucDtHpZ3BVLnHloytnXujlOw-GR2wN39GR8CjYQezx3u1l25LzHmvZ26diE2QPJU2fNqITmm1htyA7BrsdLlcxiPbS7yPsOHlpL1k4uWYkbo-2s3VY_0gPg73u9d8VZIaiOZSNo=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AEbONCGDyvvvM_50bdwrht-3Gh4WzgxEFeWN0B3QU16Lgi4mLWKFei70wIaweCd2BtD0LKmPdwjEs8jh38QDXfZArs4xnES4Rip2hZdCg7TvMiFS_l2-SwKY0GITLSdPveyOqqgAwijOyFuq81OSsfnNxzciWMfyVZAek=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DP5TDMLZQcX8Z4uGshABLuoX3Rg1DtozaUU0E9eU8ogH1EedXgRNBVMUS0WUqaMD6tyCY7Sra8xSz5X3T-wIYXE34hxqmv1o_L5oLZ5xozh80x4iyYJDps21THCp3qACg-slPhCPQudu03Bgf7luh6L624m8JOvby2MU4=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Dvk2jIoo2adGQNA1OnRkHr1L61UMpPVnLLsovJ2K_LIJafXa2y7RJkiagOfNqc9OaqF2ZPkRyhgWR_wxf4EJfcMV0FwZWgCa2EmFg0mIPibivQdWzDGGUy8XTL57qvQRXW34YRgsKfp3KHLddi5Nrrw_ZxNQvMJ8HHH_k=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BhvGDXMJaU6DOzn0MTphHUh8u2dyG_ji8cjCYrfWPrr-GcBUDOiRvO29-_9EnrhuAh4HrjL_vMRsYNl9qfv64gvg8vjN0NurNd5ainu7_WYApI2JebGRC7MMyjgNrumiLI4RNBVJbi9HK2XIROs9L2aQVGAzG5nnPa=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CWUHsXOTKpqVpKQp1A4_e8KIlYTUZVQiHQQ0vZnWVBLpSeX-tPNJ8i2K8RDpq_DHz7jV3vhakSCWLrY47YlMaOiiji9sdRCyxFrQ6gDyUh33F4yHdYjr3P68UXhPqMIAvKsL2ub-EdZe35McwZx9G3dYEzz9d7hcva=s2048)
 
 ##### Figure 6. Setting your movie sequence involves adding all other left camera files (other than the first in the sequence, middle panel) then hitting OK.
 
@@ -361,9 +361,9 @@ TapeReader sections.
 If you are using OpCode to define a sample it is important that your
 OpCode matches your metadata exactly.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2ApUOlRaA4r4TGCprfc1Rt_LPIyjecHhW_60jpE31B85L1HrzGcxCj8DZ7m-XG6n2Gu-pmHSt5T8vTaN8cu8PRmesGrzyWA2mBFgNkNqHxCu1WnV_dVoivP8dMaTEPE68zLTpHLwnxvbXYqNNdz1Frk1XV9yQ5tuisQ=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AdhY_XCZjpTh_7Q72O3Qmz8qms3RIIuDWJs8lS954QZrRoSmG34hG1vAFdNEfBEQxfO0B8uzhmQ0wlcyLKNKFt3MjMH5YpmQ2F4sBd9f0MXA6ky7jT4P_AtQLgB-nZjYg8iRNlIwStJZ9MLQgPV6RQwd39KtiSO7xf=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2C6lcyPr0P8C3Vqz89512SwS1bixLbwz9lQjrTTiYwS71Ov6_5fo2FbNiCxZuIjkS4tox0p7vLp-tFst60z6SVvyKlpMIE31d_jSEjG1GVchm0GSPd1SLyrNjDPwvUlTfJqq7cMdrN_gDHDGDRM4aJ6oe_1NKFXbuLM=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BXJobsc6G6Imi-ywA4nWcNveNv9_X5x9d8VnXV0Iql-XDofgpJ82HcSHN6t1ie0pxhq53qEnE1XuE2lvQj21v9OpisboI1nRhuDLYKqxH1KkMRzKSJLUiCAbId0-H4C9aMAe0hxaKpdaXASiyeKDd-QDNG9swylWo7=s2048)
 
 ##### Figure 7. Edit the information field values with the OpCode and the observer’s name.
 
@@ -377,9 +377,9 @@ name and saving within a folder structure that includes a separate
 folder for EMObs within a campaign-specific folder. It is a good idea to
 save regularly throughout MaxN annotations.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2D8pZrIwy-o57EEoJnlS3qwgHz-StVIRo8xYOeJ2ZR5m4GpZTUPWk9QfwxNWQd1ou7bVp8Xq9lWTrMaJgWB6xZK1qM9d8nlo9RB2qIkwa_LWs9L4Z54aDDwEKzIGBoOaLZzdEASODTUKKOrZ7aTWWCbH5AOTDxbZGtZBIA=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BdsfQFprHB6UuOBeHCHfSAd5F3xtJYCS8lsnF85_LvjSySdtlO4Fz26d_fY2KQSm4DOYd9S8gw_5ZomZVbqRMHgUxXQwP8hlkvsOnTBBoIJMK2bAgsG7EPKKIDePOwEMzE_IcfW5ViqZoe5dYgR33alqq9I0nl4hCg6pU=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BIB68lK6ll32R9BeJh3x5Pp2z-eI8s5L33FfolAJ6paRx7N7h9NeipWyPKWUvasIQPZmcAQ8XIif3EYwJv0SymIRmyq8c6u-dSLVPsBDVmkr1dnYQZGKvXJX-ar1zTBc3f9kBHKaXJI1xHVmVOfTNyp5rHk_NtAJGw42I=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AulToOi2VZQgf5Ic9MEQims5cJAdfK9kUJCnKOH_RTJboRZ9ETS-0csG-_qeHT94gK5Jx7Ur44tD-N7iesS0kXh_PEkC69yHuxAgMzce0j6PpLloIld3-HWoaDGFNEWvZbkbYpG2szX6rKYBrU8I8t2LunkK9tpmVczq8=s2048)
 
 ##### Figure 8. Suggested folder structure with a dedicated folder for .EMOb files within the campaign folder.
 
@@ -389,13 +389,13 @@ Select Measurement \>  Attributes \> Edit/load species file … Double
 click on tick next to Species File ([Fig. 9](#h.176aa2wtf6tt))  and
 select an attribute file. An attribute file created from CAAB Codes is
 available online via the [CheckEM github
-repository](https://www.google.com/url?q=https://github.com/GlobalArchiveManual/CheckEM/tree/main/annotation-schema/output/fish/eventmeasure-attribute-files&sa=D&source=editors&ust=1795165524733638&usg=AOvVaw3JGtAW3ZGd3NNFlfo1rGuC).
+repository](https://www.google.com/url?q=https://github.com/GlobalArchiveManual/CheckEM/tree/main/annotation-schema/output/fish/eventmeasure-attribute-files&sa=D&source=editors&ust=1796971583604196&usg=AOvVaw1C55440Mr4eOEzwd0q0v9Q).
 This .txt file contains the current CSIRO standard for fish naming
 conventions for Australian fishes and their associated unique CAAB code.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BAsrAhNlPQMyt4kDAxCyTg8eNBD-ImFCNX7hgoBqyYBpj4pHXM54_l43eHOzJMKBUptA5NCKQqaTpEV9PZalggsNQPhOmwKeVzmvqHDqdlABBgFz2di_7lzHnaeFPQbTnLhZj60KGhsGMbtOFXBwloLz1bXGuO40x5=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2ArkwyHzKK4NgnEZTyXryWUeGBp5B1b_98XpgRbtyZUXyvGwG9BqCRvx4vonIJHIIzPkMCerjC-mYgGQ5PQDJiJ611Fic_I1orxJsuSf53tB9A08Kh-ME7hZM-NZurvw7EEfn0DWuMUegHgCjlKhsPlUZBySLZAZ-xs=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Dgv2J4qAdcPpr_KrVro-v3LB1s1RVLZ9rtiByAc4NHpgLKRriq3vGLreFDMnYxeNvOZ5C2dk28x0AEM1myHmKdtk8oZq8qHXUrxB1UZ-GSgAJ2phYt1mffIQ0_Lo3vLaJO3lW9RvEl8ccUG9i2NrgCYRYkKaB0_NOL=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Df3uWBrBeoFhumS1igB2EpM8z_BTYQJyxy65Exna3S_lN_MraxLUq75Q4SBPzZsbcY5UUAhlWXh3GhVQOkIl_3KRl34w7kW8OKYLKG4wOkGW89xZ7S5K_UslHJkERlM8cVEh2zWrpFj72fzefdqCymA_846F86kTaQ=s2048)
 
 ##### Figure 9. Species and attribute file window.
 
@@ -410,9 +410,9 @@ seafloor/stops descending and select Close player and update
 position (hotkey alternative is the ⏎/enter/return key) ([Fig.
 10](#h.rh6hijlmqxfq)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DHdy5L3cBQQkP7WDPot16u5Sycz63p37tEc76xBeC4zTmb4UF9Gqscl93T768zCdLa4ikp09opaqNxnplOBdanUgwMi75Hs80v3ZJLPwgy80KHqDJ7A31-k6l-Vp8ieG84bCBvAObRiWcNFWntPxRiDrJ8apJh6NvjXp4=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DX5RV63OSYI-0rZ3nzaJNJl_Np83rk0AzraDcSVaerL436nAHVlqhsV_UwLUCHKG5poJC7SG9trBonxxsE2xvsmI-JzAPx-0Qtm4rauQQZTnsysgRPzGtgj_PDVQZV-GMqNm3vOLaVCWsqLIcZIVsscEle5PGczYqTBxM=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Aszxcq5OJjWQqecgUV6XEjHXUOub6jtweLMCMp6ZFNtZoVKqHheEVcCw5X5fjhqFWujUdcjEIi_9UWZebHx5s9mEyqI0nVBiulOfPtVPdYpqLs5ijPDtAYGnqxx6lLs2FowpeVLlhe1tsmramYnZZxCO-kYz4yNMD-=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AdjMFvsI4tIx2A7m9sCvACA7TBiN2NvejZUiGhIeAbOW-x7WwRVvH-OhVZTC-E3BPVspVs93qDiXNs6yOqDrMlvQS0B1GmZ8OCcB3Ege1cOh2yxGmtZbwUewdJQwIn3BGNdie8PMQNOG5WhN_aoYftXvQciYrRV7cu=s2048)
 
 ##### Figure 10. The Play movie button is located to the top left of the video (top panel), this will open up the movie player window. The bottom panel shows the movie player buttons including the Close player and update position button.
 
@@ -428,9 +428,9 @@ period end … choose the Period defined and click OK. Your period will
 now be 60 minutes long. You can now go back to the start of the period
 by going back 60 minutes or by clicking the period in the Data window.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CeKw3omQQu8-kyqabYPNUcmWgIBOT-w-XJeZ9GqRFRI2s7MHQshyHreyNe-_Wr-pHWDuN9pDoam-LCSzC64reB57UpWwLIHt5XVjmjAoyMATdhz2jpAa6Q6lQe_3qTDe9ycSl1P4HzN6vz4QzHYmZH2AfWDGrLLPVu=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2ACl3bww968enI-oI3hAydTrWwpaeg158QOgqcOGwj_zsEn92mFzL-3uwrdgbwxpe4iMg7YSRtHJm1vkKxpB2FjTX7DnZlZ6oqKOZUPVTv8ZyzocFpypKn7LfVCZbVdLQT-cykG0QX62RAHri7MTolOBdBAzOsW4hQv0RM=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CaWSIGfu0fKF7q9zS-w4QIjycx9jKQJfLhPqj4pDt_TIWTv6hpVkSG24U_YmdhUJHp-O2GO2bbUKtrp9ev_97FIg2_JB9tp5yi1TU8komsJJlXyuE6dzriAQSDCK9MX_m-lbs1Jk0yGndz7kN7oFqtBosbb8Chw71n=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2C7RpbyR4Kss9_ei0ISi4O64DwxLLgwbYee7Jg6ji3xIrpCPoQM_KfvoNg0vxinUHykbkN6ZF6I7cUtw3XwYdnPV7PcADEH_c52BClAnvnQ9bTVS0ewgBNG4vMqNxJGl1o8-TvKpP4xdzAajRPgmHlG36OO9lg1vHa6ZVs=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BVz5YaWnOWZ7E2GJoSUEBYJ21Sa2q4muWwVyzFXdTTyCTpM6Ns4zcKvU7_mTftDtiK2Q9wRtrUbV0Ezu7kVwJ3FBS-X5l0q3vP_64C25ItRiSsnV6XDeATijNkMv3tIINpV2YphzRZCTZL14SBolzP7X1XmzdRefZHBh4=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BI48Z-mtbV1hm8r4C-tb3Vsud04pWJ6ualSguot8SaH1a5SSuwNb1mNp-YnpKaN7bjw6GvPpeLmLSF1c0WpVLKc7EWo0TiCXjSEkxhdUEVnKj_Eb6TW21fEz9LxAqUDWtXe-R5Fi0AOX81SwJ0ZZDC5DaNRszKYej8hR8=s2048)
 
 ##### Figure 11. Define the period to which you limit recorded observations by setting the start point (top panel), then skip forward 60 minutes (middle panel) and set the end to the period (bottom panel).
 
@@ -455,9 +455,9 @@ distinguish beyond their shared genus this can be annotated as a
 species-complex by typing in the correct genus and typing ‘spp’ in the
 species box.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CRZOm_x98ub9p55Zuf5LacyOoD8Hz0b8h_9i5sjRgl7531Ru9A4KfNlbbgKkdvTUOCOU-MNXgDOzMSpXezzE0BUBAQCjUu15_nhslQTZlpKW4pWrBy--j8_78b-Q-GvK-_j7A79TsHTy27IWgnXIsQHL0ZlkOX1aJIdqo=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DSDmX6rSaoIjjBxAajyxHXxQgT2v-H2aIvNr0PFtS6kFUv2MwlLgkhqNNGjABMky5i9DIZRK9chneGwc9xdWiZCVgh7uzSWDD3KAkiMBtJ2i7xLG03FXaYrmuQ3VEdj8p92Hl8WtUrIkqYG16Ys6uf_CsDn205G9t9M2A=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Dkf5M0_YCczMed5ybyAB664jOjHdEXm72UVkz7y54hfkU_qM2vvNQWUuwaQTn2L0LCAE9UlLYlGZIZjVLAR6My_Qpf8yyGI770NViF4c28jFZighH8fOuuE-v9n-ZdS8UALNqUyJrScGgxJ53IefK8m7ELh7gYid_cxdI=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AsuWsJRIu4YZYMQgQgRk3e6MxradluwVV_1QnprM3AE9xYi6xXHyS2xoT8PtvzfF67loy0ak4RN7iwxZ_jcNjscy2qut406CewqXI6-G0axmH1wIJ9GyBshWjvozLkuJ6gXzLnyZuvM8aVTDJXkbDllJW-Oho1-F-DASQ=s2048)
 
 ##### Figure 12. Right-click on the fish and select Add point (left panel), this will open up the attributes table where you can fill in the species name (right panel). 
 
@@ -482,9 +482,9 @@ identify all fish and update MaxN when a new maximum of individuals
 appear within the FOV at once. You can tell the time of your period at
 the top of the screen ([Fig. 14](#h.3r816ffkrst)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CUEEZYNO64dyVe_uxBELdonTF4d-Naxkq_8CGJS3pnhpkYvZzdB2A1o6-V8Un7x4YgcQkp4zuPCYcyoqrLMdK4OqH3zB-hury5yYvBY9hn8pyrf4FZB7QvG51y9LDgS1LkcZyOXrLH3RHJFvGARfZUcXxchQgW98MgxIo=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DKbDAlCVEyHWA8PoAEP-msRwSHtl9XGTjl_BS192Gyc984vvoXbx6A3NKDB5W5u-i15OyjllQWt7ngnWwewM7yq-QDLWLbngsFKeYn1xSFaVcK70wvM0IFPiSWk-jN66eF4Xl3mMxk0L2Ia9hYEJa2YgrC6jkYE4v9Jc4=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Axr5BLPDEC8WKqu7xxYCEq181llg0ThlUgynpUrCrfDmLB0AGPzjTEXkF-eHX5LeqwwEVSYp8cL0EjfS5BrnO8WtdWpo2zvFRfNmAgLqSH2CjYoxIgwhBdqKWs3oZTSFmXWnvJSgE8gwmQebQDXuXxbTbX7v3ehLEs=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AIi5Tpi6mqQWoBp1l1BOcWcreijrnYnMUt4c3D2N3YT7gfGGvoF5I-XSlhmeaeXAM5E-symowWTlorBkS2l1eZKbUFciixGuBTJKsl7tCcCYg89Hu6E3bsjPzRgmN5UHxSSG85UNcnEdMOnmNcu3Eo1GGl3Luq-S4G=s2048)
 
 ##### Figure 14. The time elapsed for the period is located next to the full time and frame number of the movie player (top panel). The MaxN for all species identified will be displayed in the data window (bottom panel).
 
@@ -537,7 +537,7 @@ EMOb folder within the project folder ([Fig. 16](#h.w6skj9aa5jqa)),
 select the .EMOb for the opcode you selected in Step 1. The data window
 will now have the MaxNs available.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2A5tPyTDDRLXCgnUNPb0Lxh2MwrDgj2gSDg1AFY13HMLASfyNK6BpYe3Qf5FhuPbUtX0sxhCS2BNYRmGH1pX5U23N-oWFtx2bEy2I95uADfybobEwYGAY20QWyujUXmjeh0_BwNIo-hMuLyR4MLrbGCDsHAObuOaKaP1rA=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2B-6QeQgkBlONLL6ZbRhQujnDws1byl2TMimm9HZZLKhBfRG3gTt7xGxuxzyYXQqWBH6HmHq04FbApWNT7mwA99PGvLy-dHT4gRGOH-jzXEikFeiE_cg1pxdYQSYPRZHZ4CJ3J8-YHm4hNNZfZvlrY5-DSs0eUKGCZz=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Ahdq2ebSOfDfIT1krsbLcL5IayToW5bZm_UkbgalgYxeJqrgjMVnrhq65r51M9MX0SbOkIhd7UcyI2H54T_6XYD5OSFDUS2pIVsO1wFY2rWYk15NF3m2B0OCJOgwBaYAgfozHXS248FtbrBNc8qxXWozFIE0tK29w3WHw=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2BOrLdhPCNI7eRqCBauR9AZQEyP5XJK9-27jMfjt7KEIkb3UlCm5mRiloui4Jayph7N0zGg0zalBckFAG41ybVwv_p0c8JnmQwniNW5ygHu6BaMCyj9_-5DmVYjNum49anMYZkOF_52khqaax931TvAXMi8MUI0LTZY=s2048)
 
 ##### Figure 16. In a new EventMeasure window, open up the EMOb file from the project folder.
 
@@ -548,7 +548,7 @@ saved in ([Step 4](#h.li71hhc1mlun) above) and double click any of the
 MaxN points to load the full left-side movie sequence ([Fig.
 17](#h.qo3rb7fvk1ds)) (this skips Steps 5-6 above).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Cr3lPdA3mrLEWigg1GKg9hwJpB0F3EvuDFV_NSwzkWRQhs4B7aHRAGGAG3_2Eig8-D2hA5Pm8uBQikmQHj6ViqcX54uVowU3ld3gFgPwH2wmV_bB2XPAO5ZiJqtSAdrr1pfvvS04KV5cRIro9Xd1x4Fx68oPgMFgaJGOc=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2A_lF00tuEL7P6lddmvIHWY-ZwQtkezdJSbSy20NB6pBoPZV0qyHvD8horVka33rRnQ5hhiKTIIxYDX5_t7H5CP9_UarEEJCPFApA3x3MnRSfH7acxLv876YH2kbOEp7iOXJnY-fOzwS51yEpERGX_Z2gjDxyxHMEbNGb8=s2048)
 
 ##### Figure 17. If you double click any of the MaxN points, as long as your picture directory is pointing to the same file path the video was analysed in, the full movie sequence should load in, saving you from loading and defining the sequence.
 
@@ -558,7 +558,7 @@ Click the Toggle view button ([Fig. 18](#h.y7svh17hscny)) to enable
 stereo-mode (both the left and right cameras can be viewed at the same
 time).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Av3zJ7EvU0pGK8PYRwolmo6s4531qyRdnqzUEDEdfgkifKEICjOjSSjArKoAUy_07sgT9rCLZ0S-0-ZgiHXIboxVAD7sWH90fJ3aosRLZxkYIPyNzjJ9eoE0Zd8SbEYruLlKIdkRlto8znXKOMtisCLYX_SCy_t38Y=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2ApJRsH6oUSTfdiLDwTGpYI9rhafE_N4UYyc-i6hT7nXiJxxdKM7QN61heq2U-y9KieT-OqKo1EhjoUtReNzo5Uzr2TpIEDMDhj1BHTQVFKdwdZ-bfb0vV31xWXg151w0OkCdHo8UrZQhJu68MpZFzDdUj5bUTtNVtn=s2048)
 
 ##### Figure 18. The toggle view button 
 
@@ -571,9 +571,9 @@ and then highlight all but the first file from the right camera. Open
 them and then select OK on the Movie sequence configuration window
 ([Fig. 19](#h.sjjjf5nlg2dt)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CPteDfi9vlsyRet2hmTom-otBzqbQTUQw6pSiDIA1XQPTcAu-PLo9f736-F6jGyU4AjtaZ03Pvgnzy7bT0diGr-eDIMe_8JxQ2I-GxtT7dhzmVng2eOn_6PiweCKzXthsqHISsUMIGZb007sSAcVeYV5g00XJMwpAm=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2B7B9-5S2Kb22G8-PRyqyf3nl1vHNSW03dW3QMii2HRK30g9U5DlRk3y1F4AEKY0Hut1-k8pl0mJXSdHpnN0DsC0PVsLAo4u___a1Vf5psC6He-n3VEYdyEb1QSYpvAvjdD7Z_eEDJu9riUx8XKQpPB65m73zXY9gGS=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2B6flDVOxHqdokqhMgm9_zC26HF5IqwfY6ygpBFU6JX1A6SZRCTTZUnQewQHeWrLSqEjgMt4ma0RPtS92Auf-L7p_Mh2mQg08uBjtgr4_8ZinMEzAHnNhhCEGaEWjq8RDmlFd1OK0r6UTjs0W8PHMoi6Mk7KRvm8kEAmkc=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2ADZMsA21AjI0WknobYJpMZ7m6JbVRzMvEDl7dJltHnSA0W6dwHJBAt0kFY69x46oExaL4ZEJ2kheZtoRdnsXDasRxK3IkXdgStIp5gwplf0L2U0BZSP-hd_i_f7QqIeDdq2vk6GQoW66yodshdsV3AHDhkGxWwx2ZznXg=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Aogz4Cc2rte0Aqe4XCXHfl0P1yzA3z6eXDPD70dSk6IcTrelqZ4GRkvxslzjbuo77mj9AiL7skOxNghCkKFvfm5PABsKm9MoyztdpmTEG5m1nV6VvEDKEmrCCkNe4F1ReTnDkgu0meJCWGuuDr2TSJodb7vtKGrrBs9Ro=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2Cs54WYI6lBy5QAVB6HbRSihAr4LMSgfbthRPjKy102pQlJsdWF3JdjtZIqycrO8bM5UFIpOfXLZVHoHkxWUisWTZqJa0K98rmevaRq5s2PHD7olI-3GPiAsIcEU--8-ja1-GPbRFQYbvDgJwy4TAjMy-JgxBPe45H3Qew=s2048)
 
 ##### Figure 19. Load the right side video (top panel) and select the first of the right side files (bottom left panel). Set your movie sequence by adding the rest of the files and clicking OK (bottom right panel)
 
@@ -585,9 +585,9 @@ recommend that these are located in a separate calibration folder in
 your campaign folder ([Fig. 20](#h.1as2j5ccu0db)). Check the sample’s
 metadata for the camera files to load.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CP-ljya8e22R0Itd-B10TEx8I-RYvvLnMPNEUUkufUXYmvRd0D926H88ukIxsvymDR4QDVkND-khfPTnK-UcoXW-M7378dLvnPJKjL7RalLNjZFRqwqnC9BcEPA7s9rupVGeJTSeeRmr7HwcoeCrOoMLmmI8KW4pEZ=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2A9MuojOlTeD0RxR6iJEMBgg33r1k1axG3_RKugXO32BgA__sFvKktpWP-LD38SFxMZB6yH2u4JXa0JxM9C2yixrXRv3t6VXOzUWBEiCtGxrym0MS00CJfTv82s0bZFBVE3PcJthuS9UIYIW7BDTk6bDlfRdOcP7fvl=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Dr0PyKh8wGX0i_oaXfkMurZmBHnxmJdWGkYgRKTbOJ8LOFc_k8vmM5cfU_1w9Q489nsBziNEj6gDN2MC13Iq8rHjLa0x9VcXdtTyTEQmDLf1mb68wrYBxRcJ7DB2mBorDPZzAUiMXqE4CYJM0RJ-dSDVtxuh44PbV7nEo=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DDk2Gtn1P5G37kns-ZMaPVkHy0iRdiRejZMmo3bB3MiAGpAArrTZ5oiZJUnkTpii1j7284ZAzGplHBYX6Qz3yBfJx_wk2sm4GM-PWxjQmpabSE_pPH_0li5a3QvABeLfdMuti_8MyZiHVOfz5Pbac2drto7DcL4hDRqj0=s2048)
 
 ##### Figure 20. We suggest storing your .CAM files in a separate folder within your campaign folder clearly labelled for left and right, camera number, and whether it was a calibration pre- or post-field trip. 
 
@@ -606,9 +606,9 @@ and close and update the right view will move to the same point in time.
 Once the frames have been locked, move frame by frame to the next clap
 or chop to ensure the videos are perfectly in-sync.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DJNp9strHbcn0K38tPxzVw0W0x09nuOnxRPJ1J2u4pvkQU2dQNIvt0dy1HMKJIMVpf56WyDDbJuMmnLxaeWjzFfpUAKu6pcksQymTxMOob-iZ0Vt5nJHF7yvoSXwRL_aDWOljgQ8ILTssDSqeQnPAhz87fnuFqPSa7f8Q=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AZ55Ol-GvF92RInGzzQ3JZX1RmDLryoweE_76IvB0eYU1UoXX3oFSC_NJIsjiLkBxugJZf8AZXqYa3dBn6b5miNGAJT9CMGTyNXsNMxwFXbNlpMdyPFxdDOl91cBMVsB1zdrYoT3yyJVFYk94zqQhebNcHEFRj3R2Nw_c=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DQRTa7vlKk0WYdKNIzzwPdldIUbx0E7syM8AS5qUS8CMwa1ywPe9jVDE9euJ5pksZwImyG7MUhkRBnDJ_oPv5iRufothI12ebVcJSck-4ys0VGTi64Vv0KaEeF9VZMsHxFLwh0wCkr8x_mblxyG7v2ofCojG-vTtLs=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Cb6FRTiU4vheMSOqm3cvphmgfWo7VZ0s6ThFoNSIo5xCzCz4ZcyQAlDw8-thdGHHwRZ9_q-9NzD06NmsVCzqhhMH2wJCgnKUH9LNRucvPLcmZz6DwheaLEqz8bhCzybIIwYP_UADQYb9XHLqWges_jKemrN8bheEcV=s2048)
 
 ##### Figure 21. Both videos have been stopped at the same event (top panel). Lock the frames by checking the Lock box (bottom panel). 
 
@@ -624,9 +624,9 @@ frames. Click on the same point in the right-side camera, generating a
 click Add 3D point. Clear the pre-filled Attributes and write “SYNC”
 into the Comment section.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DhC3P0cv431xdds3lM5AodU83BWBDOVWB0DD5zZGLNNfCRkC_MuC8LbEwk3bYBr5sXL5egabbUCtWh8XM203KEi70Uk6RCATCafKp15qTym7YVL2Y75exMHGjPmFygxnAB-rXqIacsqHCskfQeGgJt32TAMM0CdpcYoRY=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AmbhQdZLmRd2xEM8nsBllmi0L49DG2PwyQyQNxwZHr9JoXhunfgNEIouQ6DB8m-P-FtwifpvnlqVtKz5LWlbcTFTb77eV1yswMt3pHXTqgpsmrd2MP95L9WICxCkcyIygU9BqR16h-mmGNWLsYRZC-3YMFynGd4HjH8P8=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DjGiRYdMgVRZT2BqUZpETL7auFaAy3QQunG3dWPtBOmzLK9bPMrWCNsB2g-PGGvO2YTBKYCos3Brm0_DoShfOv0h5eEsJpbFZbZJEGIA2y9IT9AVNK3QmhOuVJoUs-t4c0veXj0uqx8Sau5Vd8R4Pb4pSOibfeIcsq=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BV-z19w96DJMoRvdkPDHR1WpSjWkOC2gkW79Hbmw6mwk3Nq6Py6oY81ozGPF5RzA6Ub5xVHVRtzRXXLzfiu_o_osB5PTSh7IwVwDZ8Geu6eb0glVyrhOi-nQSQ1V4HFRP2cIFItNij3BrdjGeMwzkecSVbwxQB8HgC=s2048)
 
 ##### Figure 22. After adding a 3D point, clear attributes and leave the comment “SYNC” to come back to.
 
@@ -638,7 +638,7 @@ change the rule, double click the value and correct it. Close the
 dialogue box. This only needs to be done once per user per computer but
 it is advised to check before each annotation session.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BlpWDW9d3o5TDANtA81FppwM5bcX9sTzxZuveFmwFG1q7Exe54mvCpYdGgLTytnnHSs3GoOFKMXFVFITrYcbaP43rJpvzF59LSfauQdqLMZCeOnvquCnoWVBkMrI-2bEvuINAtgFFoGCxt0DK_TrIgD4Uo6OkUE9EX=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BqIYhrLOXg-nIMcYBRD4pDorrHKdAbPB3GpAaPI71xmheB7rVw0NXoV1E6R7nJmE6F3fdeUht7FT7lgZDRsipd-inL1CyESwMtwsUC65-pJlPdNVIaEF8o8hJbereXHgxK6KPMDJVtokdsmdQsbvsRoAgQ4pn38vkw=s2048)
 
 ##### Figure 23. 3D measurement rules. If your rules do not match the above, double click on the value and correct it.
 
@@ -648,7 +648,7 @@ Save the EMOb ([Fig. 24](#h.ugnv56g3nog2)). You can save over the EMOb
 generated during the MaxN annotation. It is a good idea to save
 regularly throughout length annotations.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BIB68lK6ll32R9BeJh3x5Pp2z-eI8s5L33FfolAJ6paRx7N7h9NeipWyPKWUvasIQPZmcAQ8XIif3EYwJv0SymIRmyq8c6u-dSLVPsBDVmkr1dnYQZGKvXJX-ar1zTBc3f9kBHKaXJI1xHVmVOfTNyp5rHk_NtAJGw42I=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AulToOi2VZQgf5Ic9MEQims5cJAdfK9kUJCnKOH_RTJboRZ9ETS-0csG-_qeHT94gK5Jx7Ur44tD-N7iesS0kXh_PEkC69yHuxAgMzce0j6PpLloIld3-HWoaDGFNEWvZbkbYpG2szX6rKYBrU8I8t2LunkK9tpmVczq8=s2048)
 
 ##### Figure 24. Suggested folder structure with a dedicated folder for .EMOb files within the campaign folder.
 
@@ -662,7 +662,7 @@ check the ID of the fish counted as a quality control protocol.
 NOTE: If only the left video skips ahead it is because you haven’t
 locked the frames at the sync point.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2ChDVzSKaokUsofHgqQ7oIeKtTK8TkKlxG4eWOqLYh_qB7KbtLQxjN5ok78qMchOIyA5cCYBm9VLpvE4-RKLHYoHmIf75XpW_-xYTkrpuXTMtvHtsoUmMhcQ6J3EDT97OEr5ESJFcK3dZ6bTs2oxzaYTp2dKjcGXrJ3=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BT2Yqs44XeiwQHxoSqAILYrtXVs8oXLy-gixkkdkIVOl0HUyMnfJvgnWVffFlmTFzmdurl84cS6Y3lM0qurjNrf76CG52WmJIkSIazSovm3TKEUBbJu_ylX_5TOEaGtuR-CF5y5gV_djvyNhw_PA9iMaBw-534nDwP=s2048)
 
 ##### Figure 25. Double clicking a 3D point will skip the video ahead to the frame at which the count was made.
 
@@ -688,9 +688,9 @@ have turned the length measurement rules on: [Step
 13](#h.l35yspse5k47)). Fill in the attributes box to match the fish you
 are measuring.
 
-##### ![](https://docs.google.com/docs-images-rt/AIpPl2CmWwuUMXvQ7ICXDwz5qKe66BbB1vuXAM6fOpFvdw9IcwyFXngQDQgKdVZPrFMsykOxra2xI24q6QdnhuAuAdtkbbf0v7IsJyEjTfsJTuGKWU_jXOMh2M9VrBCx-U_tFXwCOWq5jIeq9Y0XyqrNQWaJnn3JOTcsUzJP5RY=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2APUHB8N-7YYdSwnBwSH1TaRZj_b2li0BA0GtOwE7zMjitVDJ1IIU7Isv0AZTGLqp1wr5C1VMvQmAKOVsMRsKigv_A9cux3-27AKvbZsHTqJvxU_lkqiv6ay3xnhIBN28Jh1z_fSDZgbY1grjIEdwPtT6D0DNKo-Fir__o=s2048)
+##### ![](https://docs.google.com/docs-images-rt/AIpPl2B29FKV-IJej62MKzmeYudBHA5pMJEJDdMrPvKcrpbH35JXwWsC3Cf-YpfFfQQyugiHRadCRBv4I94cQvkeU3pj25y6kV1jM4zvZk_5WFBgHtsax_LNfYMS1UCTDt2fmT8okhPaEQwE6BOnMJ0i5WmbPENjqonrhK5FkTk=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2AnQXAesQHGwb7PhZYubRk5D8I8UmEqoAMypPnSabIEMHgk-9vhKhYZHaFPJivzVFT-E9mfLRn2Cj6nb6QfYOVQa1qB1Zi2FXjRlt9ye-BQctOTAoD9VC-caPdc_lSwzYl-adANThf8BiWRd0G02M0VmuXaMmuep8nHpX8=s2048)
 
-##### ![](https://docs.google.com/docs-images-rt/AIpPl2AwAa5nfi52ELi9JkqXzD_kP_xwSj82BID1qo8hvjZPI5AllL6KkyVRURMXdG5z6G26dVAsoYx9AxAoUyz1mKUNkzjFn4XxdyRLJ8h9pb69V93xZ8XFCRtE5MDafy_lW7IGzUftkXvHr6ea0_3EkghJR3Fx8wf_0FTS214=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2D7e_rn_FusqqyBqv6Y0EucVWiJ8KewQUp8i2C_bT-KLLxV5NBBxiBMG8FsoK2iUYSsZNN-B4OwmP_4WTTe6AMSfDN416WcojfzZPqDQM-gwu1IfwrusMd3NvHSHdEWJ9opqL8YHLFVDf0bWtTVQncAIZJNhR5dRo-HPJk=s2048)Figure 26. Sequence of clicks when making a length measurement. The top two panels show a zoomed in point on the snout and then of the tail on the left video. The middle panel then shows the point being made on the snout of the same fish on the right video. The bottom panel shows the resulting 3D measurement on the successful click of the tail of the same fish on the right video.
+##### ![](https://docs.google.com/docs-images-rt/AIpPl2AnyRDxHb0jTXLGgfmqPg6u8XDbAZ5I0ujyVq8DTMZLy9iHIb8srtoMPvNuR5l7_eMzdgOSduoYhFvQuiAzrDAao7llLhACsOCVDmHp8SWqG0xNbKE15lQ2cwyKhmeNZ3JWPmiHoE11TKbO-i5MxwN-ZOjTgDAUMtuzntU=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2AA_eCd9nht1JFe-Yf9C1rNewxIRCLtDtWr547jvWv0uH8aRm5bWymEq7Ps_OLpPG7UXWQ7zQQsu90cZGc9TbvWuRNPtiOM0uPUSfLBAqHhavSNYHC_SRAI-EJ2kqh47wu4XE1SYXidgUI7SlO8odmrjtLrE-yAJ0RLySA=s2048)Figure 26. Sequence of clicks when making a length measurement. The top two panels show a zoomed in point on the snout and then of the tail on the left video. The middle panel then shows the point being made on the snout of the same fish on the right video. The bottom panel shows the resulting 3D measurement on the successful click of the tail of the same fish on the right video.
 
 13. ## Annotator rules for measuring
 
@@ -764,7 +764,7 @@ have done in the data viewer ([Fig. 28](#h.x5z7nzdeqzfg)). The total
 number of lengths + 3D points (last column in the data viewer) needs to
 match the MaxN.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Ca0M8nBMdlr-Ve-8gWpvtLGHKXNnENSarQ2RH7l1PvUEvVrrEks9PIr_FOkEeNwoXZVuYFXq1zMRkYvnyVz1vf-eligvjn6gfQPymQMonhfSgNIe79cIRSjgk-luLmD9pdZHyPI05ilLVGq31J8E_sJ_BuDK04LWcBN5w=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CxdCuHgCAy947SbF5fBvgtVCgjITpFqxRIj8qRWHcGIVs7p7Oi0jK611tugJNuB9-YjP-4qjjgapAzVTF_e2duFeYHprz6e0KB91VB76tOr5GGLZ4iK-AvjJxIDYmZcFtZF9YUl8Sp1D8oKNc-hu0Gxj8rR7XklR_LMAw=s2048)
 
 ##### Figure 28. A completed data viewer - note that the total of Lengths and 3D points matches the MaxN.
 
@@ -784,7 +784,7 @@ measure a fish of a similar length and change the number to ‘2’ or if
 it’s the only individual of this species, add a 3D point, see [next
 step](#h.qaway2rng63y).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2ALWQ-i3QZLpDOSKSC8KQ_QYIJHWeU8574AU4YZLxq0pbdnVaUdAAT8W5po_F-d5af5KpCnc-rvgzVRbQykXgIsjBlxeveTZXa0IE14AOcG2QaepF9AVPf6IH7FZoLmikYIIJPKAqx88Ux5ZZxib1WzQrkaLzCspmJV=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CfSnRWMpdu6rUmVrLGyUB_ZOZUrLi88Vp5CVJb9WwqHWvcTaUumOH2IW3t8zqFb20Llb4YgZxcngEELalsm2w9tlnrpSYGrz3ZYIAk6YGmdEENxZ5ArycgnZMOC91G7xmbF_IpDNOHiiLW8vBN8poewdF5lmGkHUuu=s2048)
 
 ##### Figure 27. An example of a rule violation: the RMS is too high in comparison to the threshold set in step 9.
 
@@ -814,17 +814,17 @@ summarised data and error reports to download, and in addition the
 ability to compile multiple discrete annotation data sets into a single
 synthesis ready for databasing or analysis. A free online version of the
 app can be accessed via [this
-link](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1795165524756794&usg=AOvVaw1asHHbvy_jj78OiN_kCcEx) or
+link](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1796971583621525&usg=AOvVaw2wHtQZDQKegf5s5lb4PNuF) or
 you can run a local version of the CheckEM application (without the
 internet) using
-[R](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23shiny-app&sa=D&source=editors&ust=1795165524756970&usg=AOvVaw37A7LKohwVQGrVlw6V6qUI).
+[R](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23shiny-app&sa=D&source=editors&ust=1796971583621724&usg=AOvVaw2M1Vz98O7i2GJyfmfwS2HT).
 A user guide for the CheckEM shiny app is available
-[here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1795165524757097&usg=AOvVaw1yzFvWuMFJFcl_OBE87SAG).
+[here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1796971583621865&usg=AOvVaw1YPKl2kd2gOu1BsG2MypUj).
 
 ## Data storage
 
 GlobalArchive
-([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1795165524757285&usg=AOvVaw3LJGCSgDguxvYbSqV8Ia7x))
+([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1796971583622129&usg=AOvVaw0-ZjSmppVJTv_lx_kIy3ZV))
 is a centralised repository of ecological survey data and associated
 information, with a focus on stereo techniques. We encourage you to
 upload and store your stereo-video data in GlobalArchive to enable
@@ -833,4 +833,4 @@ future collaborations to answer broad-scale ecological questions.
 ## Data analysis
 
 Workflows for formatting and modelling data are [available
-here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23id_3-quality-control&sa=D&source=editors&ust=1795165524757484&usg=AOvVaw2IYrNFusPjV9dlh74XS3s_).
+here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23id_3-quality-control&sa=D&source=editors&ust=1796971583622426&usg=AOvVaw0TpPoXQDgZU5D14st3wqlD).
