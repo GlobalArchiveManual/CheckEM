@@ -25,6 +25,12 @@ plot_transformations <- function(pred.vars, dat, save = FALSE) {
   
   for (i in pred.vars) {
     
+    # Flip values if all non-NA values are negative
+    if (any(!is.na(dat[[i]])) && all(dat[[i]][!is.na(dat[[i]])] < 0)) {
+      dat[[i]] <- -dat[[i]]
+      message("Flipped negative values for: ", i)
+    }
+    
     if (sum(str_count(names(dat), "opcode")) == 1) {
       
       # Raw data plots
