@@ -35,34 +35,34 @@ plot_transformations <- function(pred.vars, dat, save = FALSE) {
       
       # Raw data plots
       point <- ggplot2::ggplot(data = dat) + 
-        geom_point(aes(x = opcode, y = get(i)), fill = NA, colour = "black", shape = 1) +
+        geom_point(aes(x = opcode, y = .data[[i]]), fill = NA, colour = "black", shape = 1) +
         labs(x = "", y = i) +
         theme_classic() +
         theme(axis.text.x = element_blank())
       hist <- ggplot(data = dat) +
-        geom_histogram(aes(x = get(i)), fill = NA, colour = "black") +
+        geom_histogram(aes(x = .data[[i]]), fill = NA, colour = "black") +
         labs(x = i) +
         theme_classic()
       
       # Square root transformation
       point.sqrt <- ggplot2::ggplot(data = dat) + 
-        geom_point(aes(x = opcode, y = sqrt(get(i))), fill = NA, colour = "black", shape = 1) +
+        geom_point(aes(x = opcode, y = sqrt(.data[[i]])), fill = NA, colour = "black", shape = 1) +
         labs(x = "", y = paste0("sqrt(", i, ")")) +
         theme_classic() +
         theme(axis.text.x = element_blank())
       hist.sqrt <- ggplot(data = dat) +
-        geom_histogram(aes(x = sqrt(get(i))), fill = NA, colour = "black") +
+        geom_histogram(aes(x = sqrt(.data[[i]])), fill = NA, colour = "black") +
         labs(x = paste0("sqrt(", i, ")")) +
         theme_classic()
       
       # Log transformation (x + 1)
       point.log <- ggplot2::ggplot(data = dat) + 
-        geom_point(aes(x = opcode, y = log(get(i) + 1)), fill = NA, colour = "black", shape = 1) +
+        geom_point(aes(x = opcode, y = log(.data[[i]] + 1)), fill = NA, colour = "black", shape = 1) +
         labs(x = "", y = paste0("log(", i, ")")) +
         theme_classic()+
         theme(axis.text.x = element_blank())
       hist.log <- ggplot(data = dat) +
-        geom_histogram(aes(x = log(get(i) + 1)), fill = NA, colour = "black") +
+        geom_histogram(aes(x = log(.data[[i]] + 1)), fill = NA, colour = "black") +
         labs(x = paste0("log(", i, ")")) +
         theme_classic() 
       
@@ -74,34 +74,34 @@ plot_transformations <- function(pred.vars, dat, save = FALSE) {
       
       # Raw data plots
       point <- ggplot2::ggplot(data = dat) + 
-        geom_point(aes(x = sample, y = get(i)), fill = NA, colour = "black", shape = 1) +
+        geom_point(aes(x = sample, y = .data[[i]]), fill = NA, colour = "black", shape = 1) +
         labs(x = "", y = i) +
         theme_classic() +
         theme(axis.text.x = element_blank())
       hist <- ggplot(data = dat) +
-        geom_histogram(aes(x = get(i)), fill = NA, colour = "black") +
+        geom_histogram(aes(x = .data[[i]]), fill = NA, colour = "black") +
         labs(x = i) +
         theme_classic()
       
       # Square root transformation
       point.sqrt <- ggplot2::ggplot(data = dat) + 
-        geom_point(aes(x = sample, y = sqrt(get(i))), fill = NA, colour = "black", shape = 1) +
+        geom_point(aes(x = sample, y = sqrt(.data[[i]])), fill = NA, colour = "black", shape = 1) +
         labs(x = "", y = paste0("sqrt(", i, ")")) +
         theme_classic() +
         theme(axis.text.x = element_blank())
       hist.sqrt <- ggplot(data = dat) +
-        geom_histogram(aes(x = sqrt(get(i))), fill = NA, colour = "black") +
+        geom_histogram(aes(x = sqrt(.data[[i]])), fill = NA, colour = "black") +
         labs(x = paste0("sqrt(", i, ")")) +
         theme_classic()
       
       # Log transformation (x + 1)
       point.log <- ggplot2::ggplot(data = dat) + 
-        geom_point(aes(x = sample, y = log(get(i) + 1)), fill = NA, colour = "black", shape = 1) +
+        geom_point(aes(x = sample, y = log(.data[[i]] + 1)), fill = NA, colour = "black", shape = 1) +
         labs(x = "", y = paste0("log(", i, ")")) +
         theme_classic()+
         theme(axis.text.x = element_blank())
       hist.log <- ggplot(data = dat) +
-        geom_histogram(aes(x = log(get(i) + 1)), fill = NA, colour = "black") +
+        geom_histogram(aes(x = log(.data[[i]] + 1)), fill = NA, colour = "black") +
         labs(x = paste0("log(", i, ")")) +
         theme_classic() 
       
