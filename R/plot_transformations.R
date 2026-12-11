@@ -21,7 +21,7 @@
 #' plot_transformations(pred.vars = c("var1", "var2"), dat = dat)
 #' }
 
-plot_transformations_save <- function(pred.vars, dat, save = FALSE) {
+plot_transformations <- function(pred.vars, dat, save = FALSE) {
   
   for (i in pred.vars) {
     
