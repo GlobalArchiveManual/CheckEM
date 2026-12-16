@@ -38,7 +38,7 @@ ga_api_count <- function(token, synthesis_id, include_life_history = TRUE) {
   }
   
   # URL for the API endpoint
-  url <- paste0("https://dev.globalarchive.org/api/data/SynthesisCountEntry/?sample__synthesis=", synthesis_id, "&format=feather")
+  url <- paste0(ga_api_base_url(), "SynthesisCountEntry/?sample__synthesis=", synthesis_id, "&format=feather")
   
   # Include the token in the request headers
   headers <- add_headers(Authorization = paste("Token", token))
