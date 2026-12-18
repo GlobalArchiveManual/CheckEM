@@ -148,7 +148,7 @@ and complexity from horizontally-facing imagery (including Baited Remote
 Underwater stereo-Video and Benthic Observation Survey System), adapting
 existing standardised schema for benthic composition ([CATAMI
 classification
-scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797571668636265&usg=AOvVaw2r9kdnHtz3STD-8x5NFurp))
+scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797572409416726&usg=AOvVaw3qFjgNh4ckX6I92e6xrbZn))
 and benthic complexity (Polunin and Roberts 1993).
 
 The annotation approach is rapid and produces point annotation-level
@@ -162,7 +162,7 @@ assurance and quality control are also provided.
 1.  Classifying the benthos composition
 
 Our recommended approach to characterise benthic composition utilises
-[TransectMeasure](https://www.google.com/url?q=https://www.seagis.com.au/transect.html&sa=D&source=editors&ust=1797571668636828&usg=AOvVaw2KaAD0e8koMmCnn7UOcNoc),
+[TransectMeasure](https://www.google.com/url?q=https://www.seagis.com.au/transect.html&sa=D&source=editors&ust=1797572409417069&usg=AOvVaw1JObg_z1Tr9A-H_gMFYDZV),
 a flexible software designed for the analysis of marine imagery. Benthic
 composition is classified using a random-point approach, wherein the
 biota directly under twenty randomly assigned points per image are
@@ -173,7 +173,7 @@ benthic imagery. Benthic composition is classified using a hierarchical
 scheme that allows for standardised annotation labels which are
 consistent across different locations, over a wide range of depths, and
 in variable water visibility ([CATAMI classification
-scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797571668637067&usg=AOvVaw01N77X7FugJ9MFmm2vMTx9)).
+scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797572409417227&usg=AOvVaw2ehuU9LuCniU5brZ2dKwiG)).
  
 
 2.  Classifying the relief
@@ -192,7 +192,7 @@ across an image or deployment can be calculated.
 
 The annotation schema we provide, adapted from the [CATAMI
 classification
-scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797571668637631&usg=AOvVaw3DSvGfuQEedkIR3q4LMLCF),
+scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797572409417532&usg=AOvVaw3AlVkYlm18UD4uG7XKbsWa),
 uses a hierarchical system to allow for accurate and consistent
 annotation labels. This schema uses ‘levels’ that increase in taxonomic
 and morphological resolution, with low levels representing coarse
@@ -262,7 +262,7 @@ annotation efficiency and allow for rapid data analysis.
   The attribute file is a text file containing the information necessary
   for populating the drop down tabs when classifying your image (Fig.
   4). This is available for download via
-  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797571668639793&usg=AOvVaw3ywF5UX411Zn6FZk5TTmd5) -
+  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409418746&usg=AOvVaw2N0v-mHv2zr0DjW9-_729g) -
   ‘Schema downloads - benthic-habitat-annotation…’. See [Levels in
   annotation schema](#h.cf5m2n6emqar) for more information about
   choosing a schema.
@@ -291,7 +291,7 @@ annotation efficiency and allow for rapid data analysis.
   dedicated ‘TransectMeasure’ folder for each campaign, and periodically
   saving your work throughout the annotation process. 
 
-##### ![](https://docs.google.com/docs-images-rt/AIpPl2Am2g2t2mUyjhFHRCbCua1IDpTjg8xPAkypdW5UL8kcFigIz-ZYB6AeNghfrXolhzNJG7ASCoUn305kROTozQsyM-SC6SXnDF6wL82EuYsIApomwgNIJDygDJ7jgiv4qryasWElX-dWovLHoe4qAgvdXsa7rG-ZGVmv=s2048)Figure x: Saving the measurement file. 
+##### ![](https://docs.google.com/docs-images-rt/AIpPl2DqP3Cm-DszlLHprZM2z1wfJkYvx3Vj8FSR2FunsLRfCZOCR1bWSfgD8lP7UsXEb5FrXx_4PEnKm9Sz7rXUrEDyA61oRe_r56hfeNWLPmbqchCS6sDC56O7vgb3k97dhYOsYyLG6snFWcLVMoGJvRP9neVhzvI2lVwJ=s2048)Figure x: Saving the measurement file. 
 
 ### 2. Setting and overlaying the annotation points and adding frame information
 
@@ -360,7 +360,7 @@ Figure 5: Adding a new area of interest in TransectMeasure.
   the total number of successful images recorded in your metadata (Fig
   XX).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CRfoM1Uyu_YDnPR1Aj4W-YGu_KLv-bBOVD6Z-DnhWwZAOSVq2pBn-uvS9AgKmtk8zKk6lQX_q7AXIjATj64rlPB4PeJASc_CJJW6pwylmU5aJDxoTqbvC6PUeVRCSO8ej8hi38Kkq4p4yPv1EkJfIplzcwOkKe6Rab8PY=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BVNiWO2VodOjau6hZDVRjKxxbECIm2-vjaAuUYKXuZ-uKFtDcuRPUtbhGxPKJvm-FKWdHIHfTPC7FfJ0Wwe9BKYNGPeiriHxlAp-C8ZygVzMViY54QrAY7Quj-hpReSsQkti63CF2qJKcXeCdLBVCXqlu7PWDUBx1Y3tI=s2048)
 
 ##### Figure XX. Total number of images/measurements in the TMobs file.
 
@@ -510,7 +510,7 @@ Figure
 
 - Repeat for all other points to annotate.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2C1H7y7m9MJM6TlOiJQDOciOCjN-MAfvXeJWqfZHgUVzBRIpqNyh0FFCvp1I5YS1PLrxg3p4Ft_tfrnjVRcWo6ubfGDjdpvn3sk67GdchU2zbC42I7Lic_a2rkRDQadJLecSOJ7zvMgeDyoh4og6b7dYiSk7yRRM5c6e9Y=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CXEp-Kb30JUfmyWmmp7KLU9dtw8IpKKgqPa8zWbgkGuFlH9b8TNxG2MfRqU-88eurr8DwglRCZEK2Lt8wUkis9AO_XBv8Sppn8D_SwEFAA4CU8l5MvLSB_VS-fMBgBQXRSRDPxxD5VH5-s1yQGg8eMNlcmOmt6NpLxpZA=s2048)
 
 ##### Figure 10: The ‘attribute editor’ window within TransectMeasure.
 
@@ -547,10 +547,10 @@ Figure
 ### 4. Classifying the relief of an image
 
 A separate schema for relief is available for download via
-[CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797571668648882&usg=AOvVaw3XL7JpOXYlByLfYqZSd96w) -
+[CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409423595&usg=AOvVaw1fJLK9qRq4ZLuVXyhSbDkq) -
 ‘Schema downloads’. 
 
-[Here](https://www.google.com/url?q=https://docs.google.com/presentation/d/17UJJwhTpNy2hRC4jBb_Hz24ppvlwIHj1dMp-URR7bc8/edit?usp%3Dsharing&sa=D&source=editors&ust=1797571668649134&usg=AOvVaw0GRH3gdkA7iK2FrhWTOf50) are
+[Here](https://www.google.com/url?q=https://docs.google.com/presentation/d/17UJJwhTpNy2hRC4jBb_Hz24ppvlwIHj1dMp-URR7bc8/edit?usp%3Dsharing&sa=D&source=editors&ust=1797572409423773&usg=AOvVaw0DNYyo5iBqDSHDfr1sUoEO) are
 some examples of relief annotations.
 
 This section is split into a set of instructions for [single imagery
@@ -571,7 +571,7 @@ imagery.
 
 - A separate attribute file is required for annotation of benthic
   relief, which is available for download via
-  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797571668649782&usg=AOvVaw0Cfkifs6wWWEtj_kbCxEAr) -
+  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409424119&usg=AOvVaw0RpMHZLEy6hfSjMdDWiJUF) -
   ‘Schema downloads - benthic-relief-annotation…’.
 
 &nbsp;
@@ -611,7 +611,7 @@ Figure
 
 - A separate attribute file is required for annotation of benthic
   relief, which is available for download via
-  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797571668650979&usg=AOvVaw0eDW8mW1TyVI3e_y3OzmG2) -
+  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409424713&usg=AOvVaw3vSNtwIx3YkzbDqMdBtNh1) -
   ‘Schema downloads - benthic-relief-annotation…’.
 
 &nbsp;
@@ -735,7 +735,7 @@ to ensure quality control:
 
 - Check that all annotation points have been assigned values (see R
   scripts included in the GitHub repository -
-  ‘[forward-facing-benthic-composition-annotation](https://www.google.com/url?q=https://github.com/UWA-Marine-Ecology-Group-projects/forward-facing-benthic-composition-annotation&sa=D&source=editors&ust=1797571668655447&usg=AOvVaw1BJMhyIaKHdloaq0Xwr0ly)’).
+  ‘[forward-facing-benthic-composition-annotation](https://www.google.com/url?q=https://github.com/UWA-Marine-Ecology-Group-projects/forward-facing-benthic-composition-annotation&sa=D&source=editors&ust=1797572409427063&usg=AOvVaw1w4fV3wZVhVTP3IQwdFFPM)’).
 - Check that the image names match the metadata sample names.
 - Check all successful deployments have benthic composition data.
 - Visually assess data for trends, outliers and potential errors (Figs
@@ -758,145 +758,145 @@ to ensure quality control:
 ## Examples of publications that have used this or earlier versions of this SOP
 
 1.        [McLean, D.
-L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797571668656644&usg=AOvVaw3sj4oUo9HTUZZEIHsZHLjH)
+L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427659&usg=AOvVaw1t4uASirceH4G5hCM7pOPO)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797571668656730&usg=AOvVaw1NhiQg16GGcVrIsOrurjUh)[ Distribution,
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427701&usg=AOvVaw27papMz1KFdlVocd8NJnuI)[ Distribution,
 abundance, diversity and habitat associations of fishes across a
 bioregion experiencing rapid coastal
-development.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797571668656805&usg=AOvVaw1AVNmFvFRqhxlbLH0fS30u)
+development.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427743&usg=AOvVaw16eh1QSDa1TcmwQDgP8jIW)
 [Estuarine, Coastal and Shelf
-Science](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797571668656870&usg=AOvVaw0UucwTW7SnIa45cHK6Zi7p)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797571668656932&usg=AOvVaw1m75A90yyP9pa80MXjmCzc)[178](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797571668657006&usg=AOvVaw18tcdTay2FL0ad8l3dPJJa)[,
+Science](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427778&usg=AOvVaw2bTZpsVDGnZxnQ307KawZi)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427810&usg=AOvVaw2k8W4XPHDkOEORFaSY__9y)[178](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427847&usg=AOvVaw0Z_nlmhiK9EWHIbUjCl9GX)[,
 36–47
-(2016).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797571668657071&usg=AOvVaw0ItL3vy51MrTCEgQ53S54r)
+(2016).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427882&usg=AOvVaw2Mgn6r0JPXgms2fF9gqty_)
 
 2.        [McLean, D.
-L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797571668657204&usg=AOvVaw1htEW5r3hyTilO4lvejaMo)
+L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409427950&usg=AOvVaw19ebov8PcmsT61fKcVO2pA)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797571668657266&usg=AOvVaw3Q-4LuLazIYoqBqmAi14pL)[ Using
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409427982&usg=AOvVaw1vbe2hS1S_mk0urNQPxhqX)[ Using
 industry ROV videos to assess fish associations with subsea
-pipelines.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797571668657335&usg=AOvVaw0XZFWW1eXdxHo4zeIkQnmo)
+pipelines.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428018&usg=AOvVaw0ncydqZOfEuSVQ6_6dYAtM)
 [Cont. Shelf
-Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797571668657398&usg=AOvVaw2KfmPyXBBmGYwCzy5A0MsX)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797571668657457&usg=AOvVaw0a-bvzmZ-e_IEgKIzBPk1k)[141](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797571668657518&usg=AOvVaw1Ld4SVd6DymL2yHsylOFEq)[,
+Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428060&usg=AOvVaw2FmENDcZz8k_ZXnlN2xkbn)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428098&usg=AOvVaw3ODaRhqID_b-5NZgvDLinH)[141](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428131&usg=AOvVaw3Y9VviPPLwr91uVJgtegN6)[,
 76–97
-(2017).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797571668657583&usg=AOvVaw0AIHGR0bCWoAgXpjJXs5DT)
+(2017).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428168&usg=AOvVaw1L7X5Clv0ZVn190xkEVAHi)
 
 3.        [Bond, T., Partridge, J. C., Taylor, M. D., Cooper, T. F. &
 McLean, D. L. The influence of depth and a subsea pipeline on fish
 assemblages and commercially fished
-species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797571668657731&usg=AOvVaw3cCikfN3zswHiVGJ6jtw73)
+species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428248&usg=AOvVaw0P5f6Cs0cXjMYKnfOZAbWK)
 [PLoS
-One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797571668657794&usg=AOvVaw3HsQw0k8FbHojiAtw7Jpeo)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797571668657855&usg=AOvVaw2TzwsaFsK_H_cCE4I7gRvr)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797571668657916&usg=AOvVaw3-kuMS-ITs3kWphuVANnAs)[,
+One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428284&usg=AOvVaw3ylFJjBwoTT2HZjtFXPFgI)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428316&usg=AOvVaw2h0l2hMXwZTnAat29cnLMj)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428347&usg=AOvVaw3FbnskZ-9hNjIve8EqizbN)[,
 e0207703
-(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797571668658003&usg=AOvVaw2xY9D5g_vZwn_8XC-lgyB9)
+(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428379&usg=AOvVaw06JsWMpxPmGs4SgBr7VrDY)
 
 4.        [Bond,
-T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797571668658139&usg=AOvVaw1VwldcbTwPHcA26tujeIN1)
+T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428445&usg=AOvVaw3jOuqYQswVxg84av5RvWqW)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797571668658203&usg=AOvVaw280xM4mA6GUiHz6IGssVn8)[ Fish
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428478&usg=AOvVaw0u_qjswqtdkLNCfGa1PMaY)[ Fish
 associated with a subsea pipeline and adjacent seafloor of the North
 West Shelf of Western
-Australia.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797571668658277&usg=AOvVaw3DEu60SXzfvtRGcoqftS_6)
+Australia.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428516&usg=AOvVaw0E9rJB32c6fuXUSrNuPxNe)
 [Mar. Environ.
-Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797571668658340&usg=AOvVaw1ERsXwmpa6s7xVFGNn_D1z)[ (2018)
-doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797571668658401&usg=AOvVaw3OdeTnPWbCN0gBtN1MMrYP)[10.1016/j.marenvres.2018.08.003](https://www.google.com/url?q=http://dx.doi.org/10.1016/j.marenvres.2018.08.003&sa=D&source=editors&ust=1797571668658473&usg=AOvVaw0C5Iq_PRiw8IOP1W4oBj3m)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797571668658535&usg=AOvVaw31Bco6tcmauCohMRmlSX19)
+Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428549&usg=AOvVaw1fLPFAtPjKuATm5-CjaMnI)[ (2018)
+doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428585&usg=AOvVaw1PDQUldOfCpXoXQiUDcvun)[10.1016/j.marenvres.2018.08.003](https://www.google.com/url?q=http://dx.doi.org/10.1016/j.marenvres.2018.08.003&sa=D&source=editors&ust=1797572409428628&usg=AOvVaw1bjB1R3HfMXGBYjCF7soKx)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428660&usg=AOvVaw3bJAiZp_CN7VCaJJ9fbtrR)
 
 5.        [Bond,
-T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797571668658665&usg=AOvVaw18dlFzD9wimtIf7-vMjE0u)
+T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428732&usg=AOvVaw0TJjhQW6zF9YP-XqBTs2Kq)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797571668658725&usg=AOvVaw2nzkuGpWz7GwxgNqfCaRBQ)[ Diel
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428769&usg=AOvVaw0l_6BZfxrZ2boWGBn6t4aJ)[ Diel
 shifts and habitat associations of fish assemblages on a subsea
-pipeline.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797571668658794&usg=AOvVaw3LXFu5n1X5ebPT-Y8KQVqi)
+pipeline.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428807&usg=AOvVaw2L404KkTdTYnudV1rUAT72)
 [Fish.
-Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797571668658857&usg=AOvVaw2qJr0bncmbqgrEyV7lmDyc)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797571668658967&usg=AOvVaw37PoGKyRq7D2lKTtZEVgKx)[206](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797571668659033&usg=AOvVaw1UYyj3okd5Sh7cGKQGmBSX)[,
+Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428839&usg=AOvVaw1ThjA1JHgTzlCADLvHkUv_)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428869&usg=AOvVaw0babjLYiQwnQ536c2BEevm)[206](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428898&usg=AOvVaw3lbMT5sTwal_NMP5rJmWVE)[,
 220–234
-(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797571668659110&usg=AOvVaw2zhC3H4RNs9UWlZeo-f2jY)
+(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428930&usg=AOvVaw0eqY222ajHIM64Iw5JAKVg)
 
 6.        [Lester,
-E.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797571668659246&usg=AOvVaw3dBUGWyVRbJGpdMLCBqASt)
+E.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409428994&usg=AOvVaw1BaR1OUT0AcF6mJmfKCYqR)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797571668659310&usg=AOvVaw1vspZNkAdgKjEk1S-a6aCz)[ Drivers
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429024&usg=AOvVaw05_dX4rO99DnAXPJ3oXHXu)[ Drivers
 of variation in occurrence, abundance, and behaviour of sharks on coral
-reefs.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797571668659380&usg=AOvVaw2GofMv-cJ-7_4P0lPH-kDW)
+reefs.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429068&usg=AOvVaw2KE10c2KNSaluyVZw9hngI)
 [Sci.
-Rep.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797571668659443&usg=AOvVaw2kJzSQU61LS7eGuQRKjbex)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797571668659502&usg=AOvVaw0OxJt5viIill7WbBfDJJL5)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797571668659563&usg=AOvVaw1pBM5zx99XLSWIiNMDFe2l)[,
+Rep.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429104&usg=AOvVaw1safdRZEHj77cat5xsTZFl)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429136&usg=AOvVaw2DqKQg5hwqx7Xelz56rxDE)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429167&usg=AOvVaw2ibpnJH8BQlWot1wJNTZDA)[,
 728
-(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797571668659624&usg=AOvVaw1XgDdlK76JyMTqoehFLOFu)
+(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429198&usg=AOvVaw1pJ_1PBTrfM2S7-Cc0QGzw)
 
 7.        [Lester, E.
-K.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797571668659753&usg=AOvVaw08r1aRKgF7_t3_ESIKctj8)
+K.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429291&usg=AOvVaw1Xsqce1uz0IxrDgs7NrYRt)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797571668659815&usg=AOvVaw2O8JZbLm5V71CSg2DirNu_)[ Relative
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429325&usg=AOvVaw1qctEo8lKd8gc2CGLO9ABN)[ Relative
 influence of predators, competitors and seascape heterogeneity on
 behaviour and abundance of coral reef
-mesopredators.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797571668659889&usg=AOvVaw1IHSvA5SAtb9DTyEfsaCSg)
-[Oikos](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797571668659969&usg=AOvVaw1lsjTYxpFKSMRGEKoiza7r)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797571668660034&usg=AOvVaw2f_v_LzW8KpRJFeTLht08J)[130](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797571668660094&usg=AOvVaw3y76evc_eC-SaC4tSry0lm)[,
+mesopredators.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429363&usg=AOvVaw0cLhsK5H555NnE7QPLLI70)
+[Oikos](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429394&usg=AOvVaw3QiLZjVmD1_GIPN4cO2qrY)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429424&usg=AOvVaw2WCtOBbSdjRvxmSRxz293s)[130](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429453&usg=AOvVaw3LALZANzd04BFP1ZZl-KA9)[,
 2239–2249
-(2021).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797571668660159&usg=AOvVaw3UYApumPkgpIkn-6goW71o)
+(2021).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429485&usg=AOvVaw2hsIUsJpNewtx9wr4piSxw)
 
 8.        [Rolim, F.
-A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797571668660289&usg=AOvVaw0989dTQRRs1Mog7npvsUcr)
+A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429550&usg=AOvVaw2VctpEHGnmjU5ktnhcxalB)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797571668660356&usg=AOvVaw0fte8GyFSyqFlePYZkjsP3)[ Network
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429587&usg=AOvVaw0zz92nR3Dsra4EFZj3KHkx)[ Network
 of small no-take marine reserves reveals greater abundance and body size
 of fisheries target
-species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797571668660429&usg=AOvVaw2fWnWMy-8ir_NmB5oqoxds)
+species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429625&usg=AOvVaw1FRPfUs6e7uC5Y34oASGsu)
 [PLoS
-One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797571668660490&usg=AOvVaw1GuVNmc-ys3Det2JG3Vvl3)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797571668660550&usg=AOvVaw2jEwVHqt__F2dYU_V6DMca)[14](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797571668660610&usg=AOvVaw3i6nWbcAb1n0ZKLodic-Bo)[,
+One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429655&usg=AOvVaw2NF4K9Q7UJObFHrZ7z1QiL)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429685&usg=AOvVaw3dbrobSLkt5hRG0WmXGz4s)[14](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429715&usg=AOvVaw3ogJCHWT3WCe5DHt6eGy0g)[,
 e0204970
-(2019).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797571668660672&usg=AOvVaw0nvI1iY3VkR6RJY46AZIGF)
+(2019).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429746&usg=AOvVaw1lxutHfqNwMLNIZwE13AI6)
 
 9.        [Rolim, F. A., Rodrigues, P. F. C. & Gadig, O. B. F. Baited
 videos to assess semi-aquatic mammals: occurrence of the neotropical
 otter Lontra longicaudis (Carnivora: Mustelidae) in a marine coastal
 island in São Paulo, Southeast
-Brazil.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797571668660828&usg=AOvVaw2e0JUXV-ue9Vcs-gGKX2_8)
+Brazil.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429825&usg=AOvVaw1IypNJPz69BhL-R28Za88Q)
 [Mar.
-Biodivers.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797571668660891&usg=AOvVaw14JKCegfhdgpn4bNMn5xRo)[ (2018)
-doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797571668660960&usg=AOvVaw1Nu2EVbnTaqWXkWemNgay1)[10.1007/s12526-018-0868-7](https://www.google.com/url?q=http://dx.doi.org/10.1007/s12526-018-0868-7&sa=D&source=editors&ust=1797571668661031&usg=AOvVaw2R8yxZ3NJS2nlTiuHtsalK)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797571668661093&usg=AOvVaw2V0KH33xciShbdFR-uw9Ad)
+Biodivers.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429856&usg=AOvVaw34-0OXdyQAo3jO_59-k_zo)[ (2018)
+doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429886&usg=AOvVaw3maOg5_27TjndbtkoIfvxI)[10.1007/s12526-018-0868-7](https://www.google.com/url?q=http://dx.doi.org/10.1007/s12526-018-0868-7&sa=D&source=editors&ust=1797572409429923&usg=AOvVaw13bGj4zWhg_M7dRALkhmu7)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429954&usg=AOvVaw2YA2_JIA_T41COPfCmXtQD)
 
 10.        [Haberstroh, A. J., McLean, D., Holmes, T. H. & Langlois, T.
 Baited video, but not diver video, detects a greater contrast in the
 abundance of two legal-size target species between no-take and fished
-zones.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797571668661244&usg=AOvVaw33LnCN-Z7vTRdp51eFtHSu)
+zones.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430032&usg=AOvVaw2wSZV6CPWLpZi-3zLkMz4G)
 [Mar.
-Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797571668661310&usg=AOvVaw2uiXvL9qwujcVFrL3ivG_l)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797571668661375&usg=AOvVaw1Z_zUF2cxd6Wip82fymXKU)[169](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797571668661435&usg=AOvVaw2W_Wq_Wz0UbDGF93bJ_PQe)[,
-(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797571668661495&usg=AOvVaw0-md_A-cSX02EDO0G2f7IW)
+Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430070&usg=AOvVaw1oDlIncJDuvLygKroOjRH0)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430102&usg=AOvVaw3MZS8zRWFeWdZoMGhZzCcC)[169](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430133&usg=AOvVaw1kZP1iuLPBb6b8Syvvyi22)[,
+(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430167&usg=AOvVaw3qGNH3i5UqQvCAkp6-3Zxw)
 
 11.        [Piggott, C. V. H., Depczynski, M., Gagliano, M. & Langlois,
 T. J. Remote video methods for studying juvenile fish populations in
 challenging
-environments.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797571668661640&usg=AOvVaw1YVEQ1MYQdDEgak1w219BD)
+environments.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430247&usg=AOvVaw26FYPihfJQseKW1-1-mqED)
 [J. Exp. Mar. Bio.
-Ecol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797571668661704&usg=AOvVaw0CaLJBdVdy3KuxsfWyTtCA)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797571668661765&usg=AOvVaw1MsqeLw_boIZof-NUU-xf-)[532](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797571668661825&usg=AOvVaw1574OXn4DQPnCe0OiXMbO0)[,
+Ecol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430279&usg=AOvVaw1S-idIpjBl43s5qy5SozAe)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430310&usg=AOvVaw3vBiVg63UBVARfkf1qFKtZ)[532](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430340&usg=AOvVaw0dCOXUgF8ff2EqNIGQH9cd)[,
 151454
-(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797571668661886&usg=AOvVaw0QNlK-MPw9b0r3vEv2mRlS)
+(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430372&usg=AOvVaw0-Q579_ANaSn4tNBvBH8PZ)
 
 12.        [MacNeil, M.
-A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797571668662022&usg=AOvVaw1taGdJIt2Qu9fEZWZP1sV_)
+A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430444&usg=AOvVaw0TTOVFvZmsj5guhQA6maB5)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797571668662087&usg=AOvVaw2nhDoaRa3K37VI6432nAGf)[ Global
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430478&usg=AOvVaw2qfSyv1xAr4pFaPoph0uE5)[ Global
 status and conservation potential of reef
-sharks.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797571668662155&usg=AOvVaw0oi1GwutlSOzenyD25hQ3f)
-[Nature](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797571668662215&usg=AOvVaw1icqLO9OGIm_1fvH2njk8J)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797571668662277&usg=AOvVaw1i0hQ7KUzPG3pZjhEwZ_IF)[583](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797571668662337&usg=AOvVaw1KVeG7Hi2z4Mbui186-l8d)[,
+sharks.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430513&usg=AOvVaw3TswrxDi74RYdiyw0bzQAH)
+[Nature](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430543&usg=AOvVaw2ld2wwss-SuBI3uP_zD5O4)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430573&usg=AOvVaw1KgLy0OdpL5YIr_8JkwVSs)[583](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430603&usg=AOvVaw3gTHMeWhO6WOvtkxYY1a0e)[,
 801–806
-(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797571668662402&usg=AOvVaw3ELzLih_YR9GQPmrxFGOyh)
+(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430634&usg=AOvVaw2zZrV3_a9Npy8qD4_Z37rp)
 
 13.        [Goetze, J.
-S.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797571668662531&usg=AOvVaw17IQdVv6yxQEVf-uNHVtfw)
+S.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430738&usg=AOvVaw1iKqX52zRcpEJ7I2ju_LhZ)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797571668662594&usg=AOvVaw3gNCs7kFCC1a8rWBaj9gCZ)[ Drivers
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430772&usg=AOvVaw1JbeSM4sIDyU5p34_FCxov)[ Drivers
 of reef shark abundance and biomass in the Solomon
-Islands.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797571668662661&usg=AOvVaw2RZqxJKIn2OLtQQITsYh45)
+Islands.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430807&usg=AOvVaw2_ofbq3BqlD0W4mlelmp9V)
 [PLoS
-One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797571668662722&usg=AOvVaw1czZMsyfpsGLNCvSjDXr3p)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797571668662782&usg=AOvVaw2wCKxgesy1bXFU977SWRuV)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797571668662842&usg=AOvVaw0CVl0sCXuZsFDYy1i44NfG)[,
+One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430837&usg=AOvVaw0Lo5DHN2I4sS6N5lweSWFS)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430867&usg=AOvVaw1hvBgOzEPcD3l0uw-Lh5r9)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430897&usg=AOvVaw2DfSGshAgG6VKzux_JhqZ3)[,
 e0200960
-(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797571668662904&usg=AOvVaw2fvU68seh53MfDP1EI7jJL)
+(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430928&usg=AOvVaw32JJntNoA_GqWP0nf1pCVO)
 
 14.        [Wilson, S. K., Graham, N. A. J., Pratchett, M. S., Jones, G.
 P. & Polunin, N. V. C. Multiple disturbances and the global degradation
 of coral reefs: are reef fishes at risk or
-resilient?](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797571668663061&usg=AOvVaw0Aq4nTyAv3gctoH5evS5oQ)
+resilient?](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431010&usg=AOvVaw33jg01p6wjRj0vMv6faXzV)
 [Glob. Chang.
-Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797571668663125&usg=AOvVaw3VHoc466z2ER76mDL_86R2)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797571668663185&usg=AOvVaw0ubJ4_mFIuR-FpknaERyrD)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797571668663244&usg=AOvVaw3_r7aUXKVZyEfXaxagLrVZ)[,
+Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431048&usg=AOvVaw1aPUn6Zc8ljO6SNzW1j4Nx)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431083&usg=AOvVaw3EUQ62WTud_3ZA_wp8XoSk)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431117&usg=AOvVaw2fghEyxmH6K8OGr9gTau2c)[,
 2220–2234
-(2006).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797571668663307&usg=AOvVaw1nHI6aS4hx_Z9MKUS583Uw)
+(2006).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431151&usg=AOvVaw0ElsJe1O_S288MOgT3Rzdl)
