@@ -16,6 +16,22 @@ australia_life_history <- CheckEM::australia_life_history %>%
     genus %in% "Aulohalaelurus" & species %in% "labiosus", # CAAB 37015029
     "Atelomycteridae", family))
 
+# Meuschenia scabra had no FishBase match when the table was built (FishBase
+# then used "scaber"), so it got no length-weight. FishBase now uses scabra
+# (SpecCode 13139). Values below are its best ranked study by the rules in
+# annotation-schema script 03 (TL, unsexed, n = 88, New South Wales),
+# checked on FishBase 2026-12-18.
+meuschenia_scabra <- CheckEM::australia_life_history$genus %in% "Meuschenia" &
+  CheckEM::australia_life_history$species %in% "scabra"
+
+australia_life_history <- australia_life_history %>%
+  dplyr::mutate(
+    fb_code = dplyr::if_else(meuschenia_scabra, "13139", fb_code),
+    fb_a = dplyr::if_else(meuschenia_scabra, 0.03090, fb_a),
+    fb_b = dplyr::if_else(meuschenia_scabra, 2.815, fb_b),
+    fb_length_weight_measure = dplyr::if_else(meuschenia_scabra, "TL", fb_length_weight_measure),
+    fb_length_weight_source = dplyr::if_else(meuschenia_scabra, "Species specific", fb_length_weight_source))
+
 usethis::use_data(australia_life_history, overwrite = TRUE)
 
 global_life_history <- readRDS("annotation-schema/data/tidy/global_fish.life.history.RDS")

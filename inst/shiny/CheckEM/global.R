@@ -102,6 +102,31 @@ clean_names <- function(dat) {
   setNames(dat, new_names)
 }
 
+# Length-weight helpers ----
+# Average the species length-weight values (a, b and the length-length
+# conversion all, bll) for each genus or family, used for taxa that have no
+# species values (e.g. spp). a is averaged on the log scale. Where a group has
+# values for more than one length type, FL is preferred, then TL, then others.
+average_lw <- function(lh, group) {
+  lh %>%
+    dplyr::filter(!is.na(a)) %>%
+    dplyr::group_by(dplyr::across(dplyr::all_of(c(group, "length_max_type")))) %>%
+    dplyr::summarise(a = 10^(mean(log10(a), na.rm = TRUE)),
+                     b = mean(b, na.rm = TRUE),
+                     all = mean(all, na.rm = TRUE),
+                     bll = mean(bll, na.rm = TRUE),
+                     .groups = "drop") %>%
+    dplyr::mutate(all = dplyr::if_else(is.nan(all), 0, all)) %>%
+    dplyr::mutate(bll = dplyr::if_else(is.nan(bll), 1, bll)) %>%
+    dplyr::mutate(rank = dplyr::case_when(length_max_type %in% "FL" ~ 1,
+                                          length_max_type %in% "TL" ~ 2,
+                                          TRUE ~ 3)) %>%
+    dplyr::group_by(dplyr::across(dplyr::all_of(group))) %>%
+    dplyr::filter(rank == min(rank)) %>%
+    dplyr::slice(1) %>%
+    dplyr::ungroup()
+}
+
 # CAAB code helpers ----
 # Put CAAB codes in one format so they can be compared: remove spaces
 # (CAAB writes codes as "37 465089"), a trailing ".0" and scientific
