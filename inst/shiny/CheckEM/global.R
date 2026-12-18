@@ -107,6 +107,7 @@ clean_names <- function(dat) {
 # conversion all, bll) for each genus or family, used for taxa that have no
 # species values (e.g. spp). a is averaged on the log scale. Where a group has
 # values for more than one length type, FL is preferred, then TL, then others.
+# n_species is how many species values went into the average.
 average_lw <- function(lh, group) {
   lh %>%
     dplyr::filter(!is.na(a)) %>%
@@ -115,6 +116,7 @@ average_lw <- function(lh, group) {
                      b = mean(b, na.rm = TRUE),
                      all = mean(all, na.rm = TRUE),
                      bll = mean(bll, na.rm = TRUE),
+                     n_species = dplyr::n(),
                      .groups = "drop") %>%
     dplyr::mutate(all = dplyr::if_else(is.nan(all), 0, all)) %>%
     dplyr::mutate(bll = dplyr::if_else(is.nan(bll), 1, bll)) %>%
@@ -124,7 +126,67 @@ average_lw <- function(lh, group) {
     dplyr::group_by(dplyr::across(dplyr::all_of(group))) %>%
     dplyr::filter(rank == min(rank)) %>%
     dplyr::slice(1) %>%
-    dplyr::ungroup()
+    dplyr::ungroup() %>%
+    dplyr::select(-rank)
+}
+
+# Give each length row an a and b. Uses the species values where the life
+# history list has them, otherwise the genus average, otherwise the family
+# average. Adds lw_level (Species, Genus average, Family average or Missing)
+# and lw_source (where the values come from). Rows with lw_level "Missing"
+# have no a and b and are left out of mass.
+assign_lw <- function(length, lh) {
+  
+  # The global list has no length-length conversions or length-weight source
+  for (col in c("all", "bll")) {
+    if (!col %in% names(lh)) lh[[col]] <- NA_real_
+  }
+  if (!"fb_length_weight_source" %in% names(lh)) lh$fb_length_weight_source <- NA_character_
+  
+  lh.species <- lh %>%
+    dplyr::filter(!is.na(a))
+  
+  genus.lw <- average_lw(lh, "genus")
+  family.lw <- average_lw(lh, "family")
+  
+  species.ab <- lh.species %>%
+    dplyr::select(-family) %>% # keep the family in the annotations
+    dplyr::inner_join(length, ., by = c("genus", "species")) %>%
+    dplyr::mutate(lw_level = "Species",
+                  lw_source = dplyr::if_else(is.na(fb_length_weight_source),
+                                             "FishBase",
+                                             paste0("FishBase: ", fb_length_weight_source)))
+  
+  no.species.ab <- length %>%
+    dplyr::anti_join(lh.species, by = c("genus", "species"))
+  
+  genus.ab <- no.species.ab %>%
+    dplyr::inner_join(genus.lw, by = "genus") %>%
+    dplyr::mutate(lw_level = "Genus average",
+                  lw_source = paste0("Average of ", n_species, " species in ", genus))
+  
+  family.ab <- no.species.ab %>%
+    dplyr::anti_join(genus.lw, by = "genus") %>%
+    dplyr::left_join(family.lw, by = "family") %>%
+    dplyr::mutate(lw_level = dplyr::if_else(is.na(a), "Missing", "Family average"),
+                  lw_source = dplyr::if_else(is.na(a),
+                                             "No species, genus or family values",
+                                             paste0("Average of ", n_species, " species in ", family)))
+  
+  dplyr::bind_rows(species.ab, genus.ab, family.ab) %>%
+    dplyr::select(-dplyr::any_of("n_species"))
+}
+
+# One row per taxon in the length data, saying where its length-weight values
+# come from. Missing taxa are listed first because they are left out of mass.
+lw_sources <- function(length_ab) {
+  length_ab %>%
+    dplyr::group_by(family, genus, species, lw_level, lw_source, a, b) %>%
+    dplyr::summarise(lengths = sum(number, na.rm = TRUE), .groups = "drop") %>%
+    dplyr::mutate(a = signif(a, 4), b = signif(b, 4)) %>%
+    dplyr::arrange(factor(lw_level, levels = c("Missing", "Family average", "Genus average", "Species")),
+                   family, genus, species) %>%
+    dplyr::rename(`Length-weight from` = lw_level, Source = lw_source, `Number measured` = lengths)
 }
 
 # CAAB code helpers ----

@@ -129,6 +129,47 @@ function(input, output, session) {
     })
   }
   
+  # Length-weight source outputs ----
+  # Adds the valuebox (taxa with no length-weight), the table of where each
+  # taxon's length-weight comes from, and its download, for one mass tab.
+  lw_source_outputs <- function(id, sources) {
+    
+    output[[paste0(id, ".missing")]] <- renderValueBox({
+      
+      total <- sources() %>%
+        dplyr::filter(`Length-weight from` %in% "Missing") %>%
+        nrow()
+      
+      valueBox(total,
+               "Species with no length-weight (left out of mass)",
+               icon = icon("weight-hanging"), color = ifelse(total > 0, "red", "green"))
+    })
+    
+    output[[paste0(id, ".averaged")]] <- renderValueBox({
+      
+      total <- sources() %>%
+        dplyr::filter(`Length-weight from` %in% c("Genus average", "Family average")) %>%
+        nrow()
+      
+      valueBox(total,
+               "Species using a genus or family average length-weight",
+               icon = icon("balance-scale"), color = ifelse(total > 0, "yellow", "green"))
+    })
+    
+    output[[paste0(id, ".table")]] <- renderDataTable(
+      sources(), rownames = FALSE,
+      options = list(paging = TRUE, pageLength = 10, searching = TRUE))
+    
+    output[[paste0("download.", id)]] <- downloadHandler(
+      filename = function() {
+        paste(id, "_", Sys.Date(), ".csv", sep = "")
+      },
+      content = function(file) {
+        write.csv(sources(), file, row.names = FALSE)
+      }
+    )
+  }
+  
   # Runs the CAAB code check on uploaded data. Only the Australian life
   # history lists have CAAB codes, so the check is empty for the global list.
   check_caab_codes <- function(dat, code_col) {
@@ -8466,30 +8507,11 @@ function(input, output, session) {
       dplyr::distinct(family, genus, species) %>%
       dplyr::anti_join(filter(life.history(), !is.na(a)), by = c("family", "genus", "species"))
     
-    #2. Fill length data with relevant a and b and if blank use family---
-    length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
-      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to genus or family values
-      dplyr::select(-family) %>%
-      dplyr::inner_join(length, ., by = c("genus", "species")) # only keeps row if has a and b
+    # 2. Give each length an a and b: species values, else genus average, else family average
+    length.ab <- assign_lw(length, life.history())
     
-    # 3. Make genus and family length.weight (averages of the species values)
-    genus.lw <- average_lw(life.history(), "genus")
-    family.lw <- average_lw(life.history(), "family")
-    
-    # 4. Taxa without species values use the genus average, then the family average
-    length.no.species.ab <- length %>%
-      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species"))
-    
-    length.genus.ab <- length.no.species.ab %>%
-      dplyr::inner_join(genus.lw, by = "genus")
-    
-    length.family.ab <- length.no.species.ab %>%
-      dplyr::anti_join(genus.lw, by = "genus") %>%
-      dplyr::left_join(family.lw, by = "family")
-    
-    # 5. Fill length data with relevant a and b and if blank use family---
-    complete.length.number.mass <- length.species.ab %>%
-      bind_rows(length.genus.ab, length.family.ab) %>%
+    # 3. Calculate mass
+    complete.length.number.mass <- length.ab %>%
       dplyr::filter(!is.na(a)) %>% #this gets rid of species with no lw
       dplyr::mutate(length.cm = length_mm/10) %>%
       dplyr::mutate(all = ifelse(is.na(all)&(length_max_type%in%c("TL", "FL", "SL")|is.na(length_max_type)), 0, all)) %>% # Temporary fix, remove later. No conversion available, so use the length as measured
@@ -8532,30 +8554,11 @@ function(input, output, session) {
       dplyr::distinct(family, genus, species) %>%
       dplyr::anti_join(filter(life.history(), !is.na(a)), by = c("family", "genus", "species"))
     
-    #2. Fill length data with relevant a and b and if blank use family---
-    length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
-      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to genus or family values
-      dplyr::select(-family) %>%
-      dplyr::inner_join(length3dpoints, ., by = c("genus", "species")) # only keeps row if has a and b
+    # 2. Give each length an a and b: species values, else genus average, else family average
+    length.ab <- assign_lw(length3dpoints, life.history())
     
-    # 3. Make genus and family length.weight (averages of the species values)
-    genus.lw <- average_lw(life.history(), "genus")
-    family.lw <- average_lw(life.history(), "family")
-    
-    # 4. Taxa without species values use the genus average, then the family average
-    length.no.species.ab <- length3dpoints %>%
-      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species"))
-    
-    length.genus.ab <- length.no.species.ab %>%
-      dplyr::inner_join(genus.lw, by = "genus")
-    
-    length.family.ab <- length.no.species.ab %>%
-      dplyr::anti_join(genus.lw, by = "genus") %>%
-      dplyr::left_join(family.lw, by = "family")
-    
-    # 5. Fill length data with relevant a and b and if blank use family---
-    complete.length.number.mass <- length.species.ab %>%
-      bind_rows(length.genus.ab, length.family.ab) %>%
+    # 3. Calculate mass
+    complete.length.number.mass <- length.ab %>%
       dplyr::filter(!is.na(a)) %>% #this gets rid of species with no lw
       dplyr::mutate(length.cm = length_mm/10) %>%
       dplyr::mutate(all = ifelse(is.na(all)&(length_max_type%in%c("TL", "FL", "SL")|is.na(length_max_type)), 0, all)) %>% # Temporary fix, remove later. No conversion available, so use the length as measured
@@ -8674,6 +8677,20 @@ function(input, output, session) {
     }
     
   })
+  
+  ## ► Length-weight sources ----
+  mass.lw.sources <- reactive({
+    
+    if(input$upload %in% "EM"){
+      length <- length3dpoints.clean()
+    } else {
+      length <- gen.length.clean()
+    }
+    
+    lw_sources(assign_lw(length, life.history()))
+  })
+  
+  lw_source_outputs("mass.lw.sources", mass.lw.sources)
   
   ## ► Species dropdown ----
   output$mass.species.dropdown <- renderUI({
@@ -8821,30 +8838,11 @@ function(input, output, session) {
       dplyr::distinct(family, genus, species) %>%
       dplyr::anti_join(filter(life.history(), !is.na(a)), by = c("family", "genus", "species"))
     
-    #2. Fill length data with relevant a and b and if blank use family---
-    length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
-      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to genus or family values
-      dplyr::select(-family) %>%
-      dplyr::inner_join(length3dpoints.clean.t(), ., by = c("genus", "species")) # only keeps row if has a and b
+    # 2. Give each length an a and b: species values, else genus average, else family average
+    length.ab <- assign_lw(length3dpoints.clean.t(), life.history())
     
-    # 3. Make genus and family length.weight (averages of the species values)
-    genus.lw <- average_lw(life.history(), "genus")
-    family.lw <- average_lw(life.history(), "family")
-    
-    # 4. Taxa without species values use the genus average, then the family average
-    length.no.species.ab <- length3dpoints.clean.t() %>%
-      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species"))
-    
-    length.genus.ab <- length.no.species.ab %>%
-      dplyr::inner_join(genus.lw, by = "genus")
-    
-    length.family.ab <- length.no.species.ab %>%
-      dplyr::anti_join(genus.lw, by = "genus") %>%
-      dplyr::left_join(family.lw, by = "family")
-    
-    # 5. Fill length data with relevant a and b and if blank use family---
-    complete.length.number.mass <- length.species.ab %>%
-      bind_rows(length.genus.ab, length.family.ab) %>%
+    # 3. Calculate mass
+    complete.length.number.mass <- length.ab %>%
       dplyr::filter(!is.na(a)) %>% #this gets rid of species with no lw
       dplyr::mutate(length.cm = length_mm/10) %>%
       dplyr::mutate(all = ifelse(is.na(all)&(length_max_type%in%c("TL", "FL", "SL")|is.na(length_max_type)), 0, all)) %>% # Temporary fix, remove later. No conversion available, so use the length as measured
@@ -8881,30 +8879,11 @@ function(input, output, session) {
       dplyr::distinct(family, genus, species) %>%
       dplyr::anti_join(filter(life.history(), !is.na(a)), by = c("family", "genus", "species"))
     
-    #2. Fill length data with relevant a and b and if blank use family---
-    length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
-      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to genus or family values
-      dplyr::select(-family) %>%
-      dplyr::inner_join(length3dpoints, ., by = c("genus", "species")) # only keeps row if has a and b
+    # 2. Give each length an a and b: species values, else genus average, else family average
+    length.ab <- assign_lw(length3dpoints, life.history())
     
-    # 3. Make genus and family length.weight (averages of the species values)
-    genus.lw <- average_lw(life.history(), "genus")
-    family.lw <- average_lw(life.history(), "family")
-    
-    # 4. Taxa without species values use the genus average, then the family average
-    length.no.species.ab <- length3dpoints %>%
-      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species"))
-    
-    length.genus.ab <- length.no.species.ab %>%
-      dplyr::inner_join(genus.lw, by = "genus")
-    
-    length.family.ab <- length.no.species.ab %>%
-      dplyr::anti_join(genus.lw, by = "genus") %>%
-      dplyr::left_join(family.lw, by = "family")
-    
-    # 5. Fill length data with relevant a and b and if blank use family---
-    complete.length.number.mass <- length.species.ab %>%
-      bind_rows(length.genus.ab, length.family.ab) %>%
+    # 3. Calculate mass
+    complete.length.number.mass <- length.ab %>%
       dplyr::filter(!is.na(a)) %>% #this gets rid of species with no lw
       dplyr::mutate(length.cm = length_mm/10) %>%
       dplyr::mutate(all = ifelse(is.na(all)&(length_max_type%in%c("TL", "FL", "SL")|is.na(length_max_type)), 0, all)) %>% # Temporary fix, remove later. No conversion available, so use the length as measured
@@ -9026,6 +9005,13 @@ function(input, output, session) {
     mass.big <- mass.big
     
   })
+  
+  ## ► Length-weight sources ----
+  mass.lw.sources.t <- reactive({
+    lw_sources(assign_lw(length3dpoints.clean.t(), life.history()))
+  })
+  
+  lw_source_outputs("mass.lw.sources.t", mass.lw.sources.t)
   
   ## ► Species dropdown ----
   output$mass.species.dropdown.t <- renderUI({

@@ -30,7 +30,15 @@ australia_life_history <- australia_life_history %>%
     fb_a = dplyr::if_else(meuschenia_scabra, 0.03090, fb_a),
     fb_b = dplyr::if_else(meuschenia_scabra, 2.815, fb_b),
     fb_length_weight_measure = dplyr::if_else(meuschenia_scabra, "TL", fb_length_weight_measure),
-    fb_length_weight_source = dplyr::if_else(meuschenia_scabra, "Species specific", fb_length_weight_source))
+    fb_length_weight_source = dplyr::if_else(meuschenia_scabra, "Species specific", fb_length_weight_source),
+    # Max length from the CheckEM max length proposals (32 cm TL), approved
+    # by Brooke 2026-12-18. The build in annotation-schema script 05.1 picks
+    # this up from the form once it is re-run.
+    length_max_cm = dplyr::if_else(meuschenia_scabra, 32, length_max_cm),
+    length_max_type = dplyr::if_else(meuschenia_scabra, "TL", length_max_type),
+    length_max_source = dplyr::if_else(meuschenia_scabra,
+                                       "CheckEM max length proposal: No equations exist to convert into FL",
+                                       length_max_source))
 
 usethis::use_data(australia_life_history, overwrite = TRUE)
 

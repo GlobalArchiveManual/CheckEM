@@ -629,6 +629,12 @@ tabItems(
   
   #Create mass - point based data ----
   tabItem(tabName = "createmass",
+          fluidRow(valueBoxOutput("mass.lw.sources.missing", width = 6),
+                   valueBoxOutput("mass.lw.sources.averaged", width = 6),
+                   box(width = 12, title = "Where each species' length-weight comes from", status = "primary", solidHeader = TRUE,
+                       p("Species values come from FishBase. Species without their own values use the average of their genus, then of their family. Species marked Missing have no values at any level and are left out of the mass outputs."),
+                       downloadButton("download.mass.lw.sources", "Download as csv"), br(), br(),
+                       dataTableOutput("mass.lw.sources.table"))),
           fluidRow(box(width = 9,title = "Species to plot",status="primary",solidHeader = TRUE,numericInput("mass.species.limit", "Number:", 15, min = 5, max = 20)),
                    box(width = 3,title = "Include elasmobranchs?",status="primary",solidHeader = TRUE,selectInput("mass.include.sharks", "",
                                                                                                                   c("Yes" = "yes",
@@ -644,6 +650,12 @@ tabItems(
   
   #Create mass  - transect based data ----
   tabItem(tabName = "createmasst",
+          fluidRow(valueBoxOutput("mass.lw.sources.t.missing", width = 6),
+                   valueBoxOutput("mass.lw.sources.t.averaged", width = 6),
+                   box(width = 12, title = "Where each species' length-weight comes from", status = "primary", solidHeader = TRUE,
+                       p("Species values come from FishBase. Species without their own values use the average of their genus, then of their family. Species marked Missing have no values at any level and are left out of the mass outputs."),
+                       downloadButton("download.mass.lw.sources.t", "Download as csv"), br(), br(),
+                       dataTableOutput("mass.lw.sources.t.table"))),
           fluidRow(box(width = 9,title = "Species to plot",status="primary",solidHeader = TRUE,
                        numericInput("mass.species.limit.t", "Number:", 15, min = 5, max = 20)),
                    box(width = 3,title = "Include elasmobranchs?", status="primary", solidHeader = TRUE, selectInput("mass.include.sharks.t", "",
