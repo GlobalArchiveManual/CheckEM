@@ -18,12 +18,9 @@ test_that("clean_names() keeps names unique after cleaning", {
   expect_equal(names(clean_names(dat)), c("a_b", "a_b_1", "a_b_2"))
 })
 
-test_that("clean_names() keeps a trailing underscore from closing brackets", {
-  # GUESS: the docs say trailing underscores are removed, but the code keeps
-  # them (TransectMeasure's "Time (mins)" becomes "time_mins_"). This test
-  # records the current behaviour; change it if the docs are what you intend.
-  dat <- data.frame("Length (mm)" = 1, check.names = FALSE)
-  expect_equal(names(clean_names(dat)), "length_mm_")
+test_that("clean_names() drops trailing underscores from closing brackets", {
+  dat <- data.frame("Length (mm)" = 1, "Time (mins)" = 2, check.names = FALSE)
+  expect_equal(names(clean_names(dat)), c("length_mm", "time_mins"))
 })
 
 test_that("clean_names() leaves the data untouched", {

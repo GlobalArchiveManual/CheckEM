@@ -26,7 +26,8 @@ test_that("add_zeros_count() adds a zero for every species missing from a succes
 
   s2_snapper <- out[out$sample == "S2" & out$species == "auratus", ]
   expect_equal(s2_snapper$count, 0)
-  expect_equal(s2_snapper$scientific_name, "Sparidae Chrysophrys auratus")
+  # scientific_name is "Genus species" (changed on main to match the life history tables)
+  expect_equal(s2_snapper$scientific_name, "Chrysophrys auratus")
 
   # Metadata columns are joined back on
   expect_true("depth_m" %in% names(out))
