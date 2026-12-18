@@ -35,7 +35,13 @@ test_that("read_metadata() renames old GlobalArchive columns and builds date_tim
   expect_equal(dat$date_time, "2017-04-01T11:00:00+08:00")
 })
 
-test_that("read_metadata() returns an empty data frame when no files are found", {
-  dat <- quietly(read_metadata(empty_dir()))
-  expect_equal(nrow(dat), 0)
+test_that("read_metadata() errors clearly when no metadata files are found", {
+  # Changed in #36 (issue #32): an empty folder is now an error, not an empty
+  # data frame.
+  expect_error(read_metadata(empty_dir()), "No metadata files found")
+})
+
+test_that("read_metadata() errors clearly when the folder does not exist", {
+  missing <- file.path(tempdir(), "checkem-does-not-exist")
+  expect_error(read_metadata(missing), "does not exist")
 })
