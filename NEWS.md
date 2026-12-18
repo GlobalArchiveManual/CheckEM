@@ -1,5 +1,9 @@
 # CheckEM 1.0.3
 
+* `clean_names()` now drops trailing underscores, as its documentation says.
+  Headers ending in a bracket such as "Length (mm)" or "Consolidated (hard)"
+  now become `length_mm` and `consolidated_hard` instead of `length_mm_` and
+  `consolidated_hard_`. Scripts that refer to the old names need updating.
 * `add_zeros_count()` and `ga_api_all_data(include_zeros = TRUE)` now give
   `scientific_name` as "Genus species", matching the life history tables, so
   `count_with_zeros` joins to `australia_life_history` without dropping the

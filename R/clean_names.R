@@ -17,6 +17,9 @@
 #'
 #' # Clean the column names
 #' cleaned_dat <- clean_names(dat)
+#'
+#' # Closing brackets do not leave a trailing underscore: "Length (mm)" becomes "length_mm"
+#' clean_names(data.frame("Length (mm)" = 1, check.names = FALSE))
 #' 
 #' # Check the result
 #' print(cleaned_dat)
@@ -30,6 +33,7 @@ clean_names <- function(dat) {
     gsub("%", "percent", x = _) |>
     make.names(unique = FALSE) |>
     gsub("[.]+", "_", x = _) |>
+    gsub("_$", "", x = _) |> # drop trailing underscores, e.g. from "Length (mm)"
     tolower()
   
   # ensure uniqueness AFTER cleaning (critical)
