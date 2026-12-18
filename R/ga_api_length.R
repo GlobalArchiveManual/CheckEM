@@ -49,7 +49,7 @@ ga_api_length <- function(token, synthesis_id, include_life_history = TRUE) {
   }
   
   # URL for the API endpoint
-  url <- paste0("https://dev.globalarchive.org/api/data/SynthesisLengthEntry/?sample__synthesis=", synthesis_id, "&format=feather")
+  url <- paste0(ga_api_base_url(), "SynthesisLengthEntry/?sample__synthesis=", synthesis_id, "&format=feather")
   
   # Include the token in the request headers
   headers <- add_headers(Authorization = paste("Token", token))

@@ -20,7 +20,7 @@
 ga_api_benthic_list <- function(token) {
   
   # URL for the API endpoint
-  url <- paste0("https://dev.globalarchive.org/api/data/AustralianBenthicBiotaAndSubstrateSubject/?format=feather")
+  url <- paste0(ga_api_base_url(), "AustralianBenthicBiotaAndSubstrateSubject/?format=feather")
   
   # Include the token in the request headers
   headers <- add_headers(Authorization = paste("Token", token))
