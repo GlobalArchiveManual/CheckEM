@@ -179,7 +179,7 @@ summary(m_inverts)
 plot(m_inverts, pages = 1, residuals = T, cex = 5)
 
 # Rock
-m_rock <- gam(cbind(consolidated_hard_, total_points_annotated - consolidated_hard_) ~
+m_rock <- gam(cbind(consolidated_hard, total_points_annotated - consolidated_hard) ~
                    s(aspect,     k = 5, bs = "cc") +
                    s(detrended, k = 5, bs = "cr") +
                    s(tpi, k = 5, bs = "cr"),
@@ -188,7 +188,7 @@ summary(m_rock)
 plot(m_rock, pages = 1, residuals = T, cex = 5)
 
 # Sand
-m_sand <- gam(cbind(unconsolidated_soft_, total_points_annotated - unconsolidated_soft_) ~
+m_sand <- gam(cbind(unconsolidated_soft, total_points_annotated - unconsolidated_soft) ~
                 s(aspect,     k = 5, bs = "cc")  +
                 s(detrended, k = 5, bs = "cr") +
                 s(roughness, k = 5, bs = "cr"),
