@@ -1,6 +1,5 @@
 library(tidyverse)
 library(googlesheets4)
-library(GlobalArchive)
 # library(rgdal)
 library(sf)
 library(RCurl)
@@ -22,7 +21,12 @@ googlesheets4::gs4_auth()
 # Read in sheet from googledrive ----
 aus.url <- "https://docs.google.com/spreadsheets/d/1SMLvR9t8_F-gXapR2EemQMEPSw_bUbPLcXd3lJ5g5Bo/edit?usp=sharing"
 
-lh.aus <- CheckEM::australia_life_history %>%
+# Read the life history and synonyms in this repo, not the installed package,
+# which may be an older version
+load("data/australia_life_history.rda")
+load("data/aus_synonyms.rda")
+
+lh.aus <- australia_life_history %>%
   # dplyr::mutate(marine_region = str_replace_all(.$marine_region, c("N/" = "North/",
   #                                                                  "NW" = "North-west",
   #                                                                  "CS" = "Coral Sea",
@@ -50,7 +54,7 @@ lh.aus <- left_join(lh.aus, spp.lengths) %>%
   dplyr::mutate(length_max_mm = if_else(is.na(length_max_mm), average.max, length_max_mm))
 
 classes <- lh.aus %>%
-  ga.clean.names() %>%
+  CheckEM::clean_names() %>%
   distinct(class, order, family, genus, species)
 
 # Expand life history for checking regions ----
@@ -159,8 +163,8 @@ lh.glo.min.max <- left_join(lh.glo, lh.glo.family.max.length, by = c("family")) 
 # Synonyms ----
 
 
-lh.aus.synonyms <- CheckEM::aus_synonyms
-all.synonyms <- CheckEM::aus_synonyms
+lh.aus.synonyms <- aus_synonyms
+all.synonyms <- aus_synonyms
 
 # Need to remove these from the synonym list
 # lh.glo.ambiguous.synonyms <- readRDS("data/global_fish.ambiguous.synonyms.RDS") %>%
