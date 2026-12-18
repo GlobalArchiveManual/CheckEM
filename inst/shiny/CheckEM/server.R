@@ -92,6 +92,54 @@ function(input, output, session) {
     
   })
   
+  # CAAB code check outputs ----
+  # Adds the valuebox, pop-up table and download for one CAAB code check.
+  # `id` is the valueBoxOutput id in ui.R and `mismatches` the reactive data.
+  caab_mismatch_outputs <- function(id, mismatches, width = 2) {
+    
+    download_id <- paste0("download.", id)
+    
+    output[[download_id]] <- downloadHandler(
+      filename = function() {
+        paste(id, "_", Sys.Date(), ".csv", sep = "")
+      },
+      content = function(file) {
+        write.csv(mismatches(), file, row.names = FALSE)
+      }
+    )
+    
+    onclick(paste0("click.", id), showModal(modalDialog(
+      title = "CAAB code does not match the life history list", size = "l", easyClose = TRUE,
+      p("These annotations have a CAAB code that is different to the CAAB code in the Australian life history list for the same family, genus and species."),
+      downloadButton(download_id, "Download as csv"),
+      renderDataTable(mismatches(), rownames = FALSE,
+                      options = list(paging = FALSE, row.names = FALSE, searching = TRUE)))))
+    
+    output[[id]] <- renderValueBox({
+      
+      total <- mismatches() %>%
+        dplyr::distinct(family, genus, species) %>%
+        nrow()
+      
+      valueBox(width = width,
+               total,
+               "Species with a CAAB code that does not match the life history list",
+               icon = icon("barcode"), color = ifelse(total > 0, "red", "green")
+      )
+    })
+  }
+  
+  # Runs the CAAB code check on uploaded data. Only the Australian life
+  # history lists have CAAB codes, so the check is empty for the global list.
+  check_caab_codes <- function(dat, code_col) {
+    
+    if(!input$lifehistory %in% c("aus", "imcra")){
+      dat <- NULL
+    }
+    
+    find_caab_mismatches(dat, life.history(), code_col)
+  }
+  
   life.history.expanded <- reactive({
     
     if(input$lifehistory %in% c("aus")){
@@ -4979,6 +5027,20 @@ function(input, output, session) {
     )
   })
   
+  ## ► CAAB code does not match life history - dataframe ----
+  maxn.caab.mismatch <- reactive({
+    
+    if(input$upload %in% "EM"){
+      check_caab_codes(points(), "code")
+    } else {
+      check_caab_codes(count_data(), "uploaded_caab_code")
+    }
+    
+  })
+  
+  ## ► CAAB code does not match life history - valuebox, onclick & download ----
+  caab_mismatch_outputs("maxn.caab.mismatch", maxn.caab.mismatch)
+  
   ## ► MaxN spp - dataframe ----
   maxn_spp <- reactive({
     
@@ -6872,6 +6934,20 @@ function(input, output, session) {
     )
   })
   
+  ## ► CAAB code does not match life history - dataframe ----
+  length.caab.mismatch <- reactive({
+    
+    if(input$upload %in% "EM"){
+      check_caab_codes(length3dpoints(), "code")
+    } else {
+      check_caab_codes(gen.length(), "uploaded_caab_code")
+    }
+    
+  })
+  
+  ## ► CAAB code does not match life history - valuebox, onclick & download ----
+  caab_mismatch_outputs("length.caab.mismatch", length.caab.mismatch)
+  
   ## ► Species wrong length - dataframe ----
   length.wrong <- reactive({
     
@@ -7886,6 +7962,14 @@ function(input, output, session) {
              icon = icon("list"), color = col
     )
   })
+  
+  ## ► CAAB code does not match life history - dataframe ----
+  length.caab.mismatch.t <- reactive({
+    check_caab_codes(length3dpoints.t(), "code")
+  })
+  
+  ## ► CAAB code does not match life history - valuebox, onclick & download ----
+  caab_mismatch_outputs("length.caab.mismatch.t", length.caab.mismatch.t, width = 3)
   
   ## ► Species wrong length - dataframe ----
   length.wrong.t <- reactive({
@@ -10559,6 +10643,11 @@ function(input, output, session) {
         maxn.species.not.in.lh <- data.frame()
       }
       
+      print("maxn.caab.mismatch")
+      maxn.caab.mismatch <- maxn.caab.mismatch() %>%
+        mutate(error = "caab.code.does.not.match.life.history") %>%
+        mutate(across(everything(), as.character))
+      
       if(input$length %in% "Yes"){
         print("length.samples.without.metadata")
         if (dim(length.samples.without.metadata())[1] > 0) {
@@ -10622,6 +10711,11 @@ function(input, output, session) {
         } else {
           length.species.not.in.lh <- data.frame()
         }
+        
+        print("length.caab.mismatch")
+        length.caab.mismatch <- length.caab.mismatch() %>%
+          mutate(error = "caab.code.does.not.match.life.history") %>%
+          mutate(across(everything(), as.character))
         
         range.limit <- (input$error.report.range*1000)
         
@@ -10707,7 +10801,8 @@ function(input, output, session) {
           points.no.number,
           
           maxn.species.not.observed,
-          maxn.species.not.in.lh), function(df) {
+          maxn.species.not.in.lh,
+          maxn.caab.mismatch), function(df) {
             # )
             df %>% mutate(across(everything(), as.character))}))# %>%
          # dplyr::glimpse()
@@ -10728,6 +10823,7 @@ function(input, output, session) {
                               
                               length.species.not.observed,
                               length.species.not.in.lh,
+                              length.caab.mismatch,
                               
                               length.out.of.range,
                               length.wrong.rms,
@@ -10741,7 +10837,7 @@ function(input, output, session) {
         }
         
         all.errors <- errors %>%
-          dplyr::select(campaignid, dplyr::any_of(c("opcode", "period")), dplyr::any_of(c("error", "family", "genus", "species", "number", "length_mm", "frame", "frame_left", "range", "min_length", "max_length", "length_max_mm", "em_comment", "rms", "precision", "code"))) %>%
+          dplyr::select(campaignid, dplyr::any_of(c("opcode", "period")), dplyr::any_of(c("error", "family", "genus", "species", "number", "length_mm", "frame", "frame_left", "range", "min_length", "max_length", "length_max_mm", "em_comment", "rms", "precision", "code", "uploaded_caab_code", "life_history_caab_code"))) %>%
           distinct() %>%
           tibble::add_column(!!!sample.cols[!names(sample.cols) %in% names(.)]) %>%
           arrange(campaignid, opcode, period) %>%
@@ -10759,7 +10855,8 @@ function(input, output, session) {
                             points.no.number,
                             
                             maxn.species.not.observed,
-                            maxn.species.not.in.lh)
+                            maxn.species.not.in.lh,
+                            maxn.caab.mismatch)
         
         if(input$length %in% "Yes"){
           
@@ -10772,6 +10869,7 @@ function(input, output, session) {
                               
                               length.species.not.observed,
                               length.species.not.in.lh,
+                              length.caab.mismatch,
                               
                               length.out.of.range,
                               length.wrong.rms,
@@ -10803,7 +10901,9 @@ function(input, output, session) {
                                                                                           "em_comment",
                                                                                           "rms",
                                                                                           "precision",
-                                                                                          "code"))) %>%
+                                                                                          "code",
+                                                                                          "uploaded_caab_code",
+                                                                                          "life_history_caab_code"))) %>%
           distinct() %>%
           tibble::add_column(!!!sample.cols[!names(sample.cols) %in% names(.)]) %>%
           arrange(campaignid, opcode, period) %>%
@@ -10833,6 +10933,11 @@ function(input, output, session) {
         mutate(error = "species.not.in.life.history.sheet")  %>%
         mutate(across(everything(), as.character))#%>% glimpse()
       
+      print("maxn.caab.mismatch")
+      maxn.caab.mismatch <- maxn.caab.mismatch() %>%
+        mutate(error = "caab.code.does.not.match.life.history") %>%
+        mutate(across(everything(), as.character))
+      
       # all errors
       print("all errors")
       all.errors <- bind_rows(metadata.samples.duplicated,
@@ -10842,7 +10947,8 @@ function(input, output, session) {
                               points.samples.without.metadata,
                               
                               maxn.species.not.observed,
-                              maxn.species.not.in.lh) %>%
+                              maxn.species.not.in.lh,
+                              maxn.caab.mismatch) %>%
         dplyr::select(campaignid, dplyr::any_of(c("opcode", "period")), dplyr::any_of(c("latitude_dd",
                                                                                         "longitude_dd",
                                                                                         "error",
@@ -10852,7 +10958,9 @@ function(input, output, session) {
                                                                                         "length_mm",
                                                                                         "min_length",
                                                                                         "max_length",
-                                                                                        "length_max_mm"))) %>%
+                                                                                        "length_max_mm",
+                                                                                        "uploaded_caab_code",
+                                                                                        "life_history_caab_code"))) %>%
         distinct() %>%
         tibble::add_column(!!!sample.cols[!names(sample.cols) %in% names(.)]) %>%
         arrange(campaignid, opcode, period) %>%
@@ -10879,6 +10987,11 @@ function(input, output, session) {
         length.species.not.in.lh <- length.species.not.observed.lh() %>%
           mutate(error = "species.not.in.life.history.sheet")  %>%
           mutate(across(everything(), as.character))#%>% glimpse()
+        
+        print("length.caab.mismatch")
+        length.caab.mismatch <- length.caab.mismatch() %>%
+          mutate(error = "caab.code.does.not.match.life.history") %>%
+          mutate(across(everything(), as.character))
         
         print("length.wrong.small")
         length.wrong.small <- length.wrong() %>%
@@ -10914,15 +11027,17 @@ function(input, output, session) {
                                 
                                 maxn.species.not.observed,
                                 maxn.species.not.in.lh,
+                                maxn.caab.mismatch,
                                 
                                 length.species.not.observed,
                                 length.species.not.in.lh,
+                                length.caab.mismatch,
                                 
                                 length.wrong.small,
                                 length.wrong.big,
                                 
                                 stereo.maxn.does.not.equal.maxn) %>%
-          dplyr::select(campaignid, dplyr::any_of(c("opcode", "period")), dplyr::any_of(c("latitude_dd", "longitude_dd", "error", "family", "genus", "species", "length_mm", "min_length", "max_length", "length_max_mm"))) %>%
+          dplyr::select(campaignid, dplyr::any_of(c("opcode", "period")), dplyr::any_of(c("latitude_dd", "longitude_dd", "error", "family", "genus", "species", "length_mm", "min_length", "max_length", "length_max_mm", "uploaded_caab_code", "life_history_caab_code"))) %>%
           distinct() %>%
           tibble::add_column(!!!sample.cols[!names(sample.cols) %in% names(.)]) %>%
           arrange(campaignid, opcode, period) %>%
@@ -11150,6 +11265,10 @@ function(input, output, session) {
       # glimpse()%>%
       mutate(across(everything(), as.character))
     
+    length.caab.mismatch.t <- length.caab.mismatch.t() %>%
+      mutate(error = "caab.code.does.not.match.life.history") %>%
+      mutate(across(everything(), as.character))
+    
     range.limit <- (input$error.report.range.t*1000)
     
     length.out.of.range.t <- length3dpoints.t() %>%
@@ -11230,6 +11349,7 @@ function(input, output, session) {
                             
                             length.species.not.observed.t,
                             length.species.not.observed.t.lh,
+                            length.caab.mismatch.t,
                             
                             length.out.of.range.t,
                             length.out.of.transect.t,
@@ -11238,7 +11358,7 @@ function(input, output, session) {
                             length.wrong.rms,
                             length.wrong.precision) %>%
       
-      dplyr::select(campaignid, dplyr::any_of(c("opcode", "period", "latitude_dd", "longitude_dd")), error, family, genus, species, number, length_mm, frame, frame_left, range, min_length, max_length, length_max_mm, em_comment, rms, precision) %>%
+      dplyr::select(campaignid, dplyr::any_of(c("opcode", "period", "latitude_dd", "longitude_dd")), error, family, genus, species, number, length_mm, frame, frame_left, range, min_length, max_length, length_max_mm, em_comment, rms, precision, dplyr::any_of(c("uploaded_caab_code", "life_history_caab_code"))) %>%
       distinct() %>%
       tibble::add_column(!!!sample.cols[!names(sample.cols) %in% names(.)]) %>%
       arrange(campaignid, opcode, period) %>%
@@ -11501,6 +11621,13 @@ function(input, output, session) {
     # 
     # message("view count data")
     # 
+    # Keep a copy of any CAAB code the user uploaded, for the CAAB code check
+    uploaded_code_col <- intersect(c("caab_code", "code"), names(count_data))[1]
+    
+    if(!is.na(uploaded_code_col)){
+      count_data$uploaded_caab_code <- as.character(count_data[[uploaded_code_col]])
+    }
+    
     count_data <- count_data %>%
       # dplyr::mutate(species = str_remove_all(species, "[^[:alnum:]]|á|é|ó|ū|á|é|í|ó|ú|Á|É|Í|Ó|Ú|ý|Ý|à|è|ì|ò|ù|À|È|Ì|Ò|Ù|â|ê|î|ô|û|Â|Ê|Î|Ô|Û|ã|õ|Ã|Õ|ñ|Ñ|ä|ë|ï|ö|ü|Ä|Ë|Ï|Ö|Ü|ÿ|ç|Ç")) %>%
       # dplyr::mutate(genus = str_remove_all(genus, "[^[:alnum:]]|á|é|ó|ū|á|é|í|ó|ú|Á|É|Í|Ó|Ú|ý|Ý|à|è|ì|ò|ù|À|È|Ì|Ò|Ù|â|ê|î|ô|û|Â|Ê|Î|Ô|Û|ã|õ|Ã|Õ|ñ|Ñ|ä|ë|ï|ö|ü|Ä|Ë|Ï|Ö|Ü|ÿ|ç|Ç")) %>%
@@ -11809,6 +11936,13 @@ function(input, output, session) {
     
     lookup <- c(length_mm = "length") # If user has used old length col will change to new length col
     gen.length <- gen.length %>% dplyr::rename(dplyr::any_of(lookup))
+    
+    # Keep a copy of any CAAB code the user uploaded, for the CAAB code check
+    uploaded_code_col <- intersect(c("caab_code", "code"), names(gen.length))[1]
+    
+    if(!is.na(uploaded_code_col)){
+      gen.length$uploaded_caab_code <- as.character(gen.length[[uploaded_code_col]])
+    }
     #print("gen length")
     
     if(!"sample" %in% names(gen.length)){
@@ -11898,7 +12032,7 @@ function(input, output, session) {
       dplyr::mutate(family = as.character(stringr::str_to_sentence(family))) %>%
       dplyr::rename(number = count) %>%
       dplyr::mutate(number = as.numeric(number)) %>%
-      dplyr::select(campaignid, sample, family, genus, species, length_mm, number) %>%
+      dplyr::select(campaignid, sample, family, genus, species, length_mm, number, dplyr::any_of("uploaded_caab_code")) %>%
       dplyr::left_join(all_data$lh.aus) %>%
       filter(!family %in% c("Unknown"))#%>% glimpse()
     
