@@ -283,8 +283,8 @@ widedat <- dat %>%
     ## $ macroalgae                  <dbl> 24, 30, 21, 14, 8, 14, 7, 1, 12, 26, 29, 2…
     ## $ seagrasses                  <dbl> 1, 6, 18, 11, 28, 6, 0, 1, 1, 9, 2, 4, 14,…
     ## $ sessile_invertebrates       <dbl> 3, 0, 0, 7, 0, 2, 2, 0, 0, 0, 2, 0, 1, 0, …
-    ## $ consolidated_hard_          <dbl> 1, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, …
-    ## $ unconsolidated_soft_        <dbl> 8, 0, 0, 0, 0, 0, 13, 12, 11, 0, 0, 0, 0, …
+    ## $ consolidated_hard           <dbl> 1, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, …
+    ## $ unconsolidated_soft         <dbl> 8, 0, 0, 0, 0, 0, 13, 12, 11, 0, 0, 0, 0, …
     ## $ reef                        <dbl> 29, 36, 39, 32, 36, 22, 12, 2, 13, 35, 33,…
 
 Load the raster of bathymetry data and derivatives.
@@ -370,7 +370,7 @@ plot(m_inverts, pages = 1, residuals = T, cex = 5)
 ``` r
 
 # Rock
-m_rock <- gam(cbind(consolidated_hard_, total_points_annotated - consolidated_hard_) ~
+m_rock <- gam(cbind(consolidated_hard, total_points_annotated - consolidated_hard) ~
                    s(aspect,     k = 5, bs = "cc") +
                    s(detrended, k = 5, bs = "cr") +
                    s(tpi, k = 5, bs = "cr"),
@@ -383,7 +383,7 @@ summary(m_rock)
     ## Link function: logit 
     ## 
     ## Formula:
-    ## cbind(consolidated_hard_, total_points_annotated - consolidated_hard_) ~ 
+    ## cbind(consolidated_hard, total_points_annotated - consolidated_hard) ~ 
     ##     s(aspect, k = 5, bs = "cc") + s(detrended, k = 5, bs = "cr") + 
     ##         s(tpi, k = 5, bs = "cr")
     ## 
@@ -414,7 +414,7 @@ plot(m_rock, pages = 1, residuals = T, cex = 5)
 ``` r
 
 # Sand
-m_sand <- gam(cbind(unconsolidated_soft_, total_points_annotated - unconsolidated_soft_) ~
+m_sand <- gam(cbind(unconsolidated_soft, total_points_annotated - unconsolidated_soft) ~
                 s(aspect,     k = 5, bs = "cc")  +
                 s(detrended, k = 5, bs = "cr") +
                 s(roughness, k = 5, bs = "cr"),
@@ -427,7 +427,7 @@ summary(m_sand)
     ## Link function: logit 
     ## 
     ## Formula:
-    ## cbind(unconsolidated_soft_, total_points_annotated - unconsolidated_soft_) ~ 
+    ## cbind(unconsolidated_soft, total_points_annotated - unconsolidated_soft) ~ 
     ##     s(aspect, k = 5, bs = "cc") + s(detrended, k = 5, bs = "cr") + 
     ##         s(roughness, k = 5, bs = "cr")
     ## 

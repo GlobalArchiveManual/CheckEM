@@ -3,18 +3,18 @@
 [ Download PDF
 Version](https://docs.google.com/document/d/1c0lo-wQbJqHk0GPm824wP3o2zVROBeT_G25M46eV6js/export?format=pdf)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Bc6Igv2M6KD3c3WlQkc5ecu_XoA_asrwitQVA5kpODxUudf0_3Q6Hcp1KWdQ9toP2S1uVHOEmFeI6sKLWh3sn3StObjKlaVeryygMeRJWm8Ajtiqw6eEzkT1N2QFRNMNFdeyl5jkDPo7GhPhOstkJ-hTl0WcvwfojC-Ps=s2048) 
+![](https://docs.google.com/docs-images-rt/AIpPl2A_mb7SB2vekIjSTIgfzLIlhT8QStL4YuFGRnTzKHaSxJ1YNNW-wdGvQAtcJOgg5xFAj62kv9HDrJiYrUIs3x2f_nVGGiI8SogSpiM_FzRqVnMa6arCum6IArNmfADedfZUPdMaf3z1-TZQqr916aCFOb9hmyXsAntaXZc=s2048) 
      
-![](https://docs.google.com/docs-images-rt/AIpPl2AZL5IReE8knv9lWR3JDFV5pKwBKvvCZoLuP9SFSCSbUp2NakX-b3lqQS4Z0o9-pKMsJbHDdnuov6I51mJel7HbkEtEEL8vtfwUeSnjReyRjTF3NFlv1oO8JgMM7Oa52LLsMl-NAxG0BDUHdCHKo8mzLEB9g8-ZGah99KI=s2048) 
+![](https://docs.google.com/docs-images-rt/AIpPl2BfSS2aud1TdxPuPcTLVRtbHIuu9BqctKrbeWuUHyP7KxNLsQ8ORsWnQsQkZrfgfrSMeKFRRX2XOVj9p-9mtsBFA9ouWjz5TgolYjf-py4sQuErf_HukHRapI76hF4F8Z6TWNjmQZxg8bfpjC-6ixnV_oIS352mkQbznY4=s2048) 
  
- ![](https://docs.google.com/docs-images-rt/AIpPl2A_5ZIuV2hDIVtavoQzaYuf4yBnzAlhXMD-lhzmfXdppLHtDqmBduSafxAzRY0PN-N9YBDhGBFAzS5aea3YDHvikSWcTFjwhgEdfLeBydutDH3DhrSlBO6IioJuyuitVN49-3B5p6WzaLlXQyIH_6MNNsiLNPu39pz-Ux4=s2048)
+ ![](https://docs.google.com/docs-images-rt/AIpPl2D8D71JedRcLUJ5oP7kvwy8-C68KaxtBffKMLLfX5ftU0PSLafOUV0EboYoWz7YpKX-xnOOyEkmHnqvYZ-BjiAtrLuruks_QnLFP3G4qik40ksmpr9O3KYbesAUGfa-IiS7Gheacalow9_lVXubcjokXUxcT5O8bXrLu-4=s2048)
 
 Annotation guide: benthic composition and relief for horizontally facing
 imagery
 
 Updated: July 2024
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DlJiZYNTWR22L-quah6pM79RAEABi-uOEHCKjnXm7vGvz6ab9S9wtmPgWYKV8bjfUFi190_A-FUiUWkv9qbgR531LLXEVnrzGnrzfM8DAl31KjxIvJ8nTBy0quxOgo5F12hrXVWY3mpqoEiv2E6MhLDq7u04Yz2G3rTLU=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DRCMzwTyrWFt86ok2FxurnoA787wIrj7sntQCAdFMOZ5CzHf2hXnp4ckAH107XgBd7uus4bDkE80ZqF600NzoAZxZzqwRcOcCO3CVMyff_Q19eT4ovhUOirGlvvqiDQwSNRIOOBcHF6EV-0SsAurLbeNfgQYJ67gxWXKI=s2048)
 
 ------------------------------------------------------------------------
 
@@ -148,7 +148,7 @@ and complexity from horizontally-facing imagery (including Baited Remote
 Underwater stereo-Video and Benthic Observation Survey System), adapting
 existing standardised schema for benthic composition ([CATAMI
 classification
-scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797572409416726&usg=AOvVaw3qFjgNh4ckX6I92e6xrbZn))
+scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797578723786511&usg=AOvVaw0818KGvYVnWwObBCgV4EJs))
 and benthic complexity (Polunin and Roberts 1993).
 
 The annotation approach is rapid and produces point annotation-level
@@ -162,7 +162,7 @@ assurance and quality control are also provided.
 1.  Classifying the benthos composition
 
 Our recommended approach to characterise benthic composition utilises
-[TransectMeasure](https://www.google.com/url?q=https://www.seagis.com.au/transect.html&sa=D&source=editors&ust=1797572409417069&usg=AOvVaw1JObg_z1Tr9A-H_gMFYDZV),
+[TransectMeasure](https://www.google.com/url?q=https://www.seagis.com.au/transect.html&sa=D&source=editors&ust=1797578723787453&usg=AOvVaw3gpnPv2ZWvmBldf5eJjjYM),
 a flexible software designed for the analysis of marine imagery. Benthic
 composition is classified using a random-point approach, wherein the
 biota directly under twenty randomly assigned points per image are
@@ -173,7 +173,7 @@ benthic imagery. Benthic composition is classified using a hierarchical
 scheme that allows for standardised annotation labels which are
 consistent across different locations, over a wide range of depths, and
 in variable water visibility ([CATAMI classification
-scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797572409417227&usg=AOvVaw2ehuU9LuCniU5brZ2dKwiG)).
+scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797578723787908&usg=AOvVaw28LKNl8MkHC3gMimaoTJss)).
  
 
 2.  Classifying the relief
@@ -192,7 +192,7 @@ across an image or deployment can be calculated.
 
 The annotation schema we provide, adapted from the [CATAMI
 classification
-scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797572409417532&usg=AOvVaw3AlVkYlm18UD4uG7XKbsWa),
+scheme](https://www.google.com/url?q=https://github.com/catami/catami.github.com/blob/master/catami-docs/CATAMI%2520class_PDFGuide_V4_20141218.pdf&sa=D&source=editors&ust=1797578723788845&usg=AOvVaw0LMdRzpE6PVb0CRtABP8Lt),
 uses a hierarchical system to allow for accurate and consistent
 annotation labels. This schema uses ‘levels’ that increase in taxonomic
 and morphological resolution, with low levels representing coarse
@@ -221,21 +221,21 @@ annotation efficiency and allow for rapid data analysis.
 - Open the program TransectMeasure and you will be welcomed with a blank
   screen ([Fig. 1](#h.3hytau3jewf2)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DW02Bw7Axxm-HTbT3HMoJOgg-coYe_mXlZdmgSQCizlP6vYPLKfhPEspiS2A2tp6CF2MpB4H41OaYJRL6gJeuu5wlJ5u1NGILRiw15_Ip_cRXfKyhtgo6GxrLEHsxiSokH390O4S8SceLx6QnOc1uROONvyOTm0Qw=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DWgqOy-209MUOc0Cu2YdtEwFZbcGbHFIYx2d498wTbgQKx39kQpr9GnKUK2KdDtAnjJa8-0dJomnKzNQBi-k8jcta6Jp9jQBzkMmlvRyK3OS6VIe8rmH89qFSMYr78bQuwtsy-8tlzdm_NBnzPr5QXGyUp6dRaIAw=s2048)
 
 ##### Figure 1: TransectMeasure initial opening screen. 
 
 - To start an analysis for a new set of images: Go to “Measurement” \>
   “New measurement file” ([Fig. 2](#h.xxy7mnve9pur)).
 
-![alt_text](https://docs.google.com/docs-images-rt/AIpPl2DkpLe4TVevEeAlCNWjuGIDmludskTtjP7QG04j_rE_tRewP4jxsqrHQ8jq_NQwJ-QqlI6nd7rYl6141NODqJCRdm6rK0YTFo1sdBtiyfP2TDb11He1ombL9ykjgUNXMdJD4cauBDpIohhW8Q3nLfduHokOWIt6Gujfzw=s2048 "image_tooltip")
+![alt_text](https://docs.google.com/docs-images-rt/AIpPl2B1Oepk8q7CXo9GXwdyjro9fSlpKr5_jbuYfJdM30QV22glCXPIl0rsgvuWQXVGoJnvhiqQy-ICH21mOArZioQQjkv3GXUir3xXvb97kQoffGemNyOoyV2pno-2RnqQYm9JJOc_v9n6N5oEQyL1_avCBmNCPgyYaEjJtw=s2048 "image_tooltip")
 
 ##### Figure 2: Creating a new measurement file in TransectMeasure.
 
 - Locate the folder where your images have been stored: Go to “Picture”
   \> “Set picture directory ...” ([Fig. 3](#h.5braz3xbt2)).
 
-![alt_text](https://docs.google.com/docs-images-rt/AIpPl2DsXVKsq2-KPfgTiyp9wGv8trHMnLimqc515yIEXTcJsWzfyYG0Jkwz3wknO5eCKQKRavkjUgG_rKg4fIn0HJIALv6p1A2txwEKaxsTZpRLrp-ABwL2acCIo_E2nh20bu2yHl5MRG9k9y8fJC1t_ZpPVajgXbkJcrA=s2048 "image_tooltip")
+![alt_text](https://docs.google.com/docs-images-rt/AIpPl2DDSnnGjuTp0nGdpuH1Qq8FTzFCJPck4pjodSiRZPj-NCiR4KpzAPZ8q8AE8brT4GUj26EZ9_0r_AoDx2XXYKRsL_ZHIkkaUBMSeBRGiXPTJeGfsqQIVsT67_ZgHkReRYMQxIgyG5LhOf1BxS9cPAg8zk1g2PGqRw0=s2048 "image_tooltip")
 
 ##### Figure 3: Setting the picture directory and loading the image in TransectMeasure.
 
@@ -262,12 +262,12 @@ annotation efficiency and allow for rapid data analysis.
   The attribute file is a text file containing the information necessary
   for populating the drop down tabs when classifying your image (Fig.
   4). This is available for download via
-  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409418746&usg=AOvVaw2N0v-mHv2zr0DjW9-_729g) -
+  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797578723791421&usg=AOvVaw0yBbglQyPhM9nXlKD7P3d8) -
   ‘Schema downloads - benthic-habitat-annotation…’. See [Levels in
   annotation schema](#h.cf5m2n6emqar) for more information about
   choosing a schema.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BvpiJL9c8xSIf2ADSNka1FW2PQPnKSdbTG_MwY71-j8B5pUfLDSBrNuDUJcEWt1XaTGLRjbbIcSzDwYm-OBo4FUQckLZ4VLhGWuMrZyAsk6tR2BcLaU0M4taG6lnqwM2tFdQI77rQSoy3SFT6W-lv4mPnV1Kd_URg=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CcONJGHtEQOSmSz9bewXVZi_-sG_3xSOIVgQQjTkMh5jb2XdfF4l1EM_kVkp6VyA5xkisL8lYTWgU2f1qbEy2s87eAHx9_KJg-MpV-jKeU9sgecHwXiatYrFcvy6HI6my6jcNoVB4tJR2aM6n9NjRK8Lv0pDobgWQ=s2048)
 
 ##### Figure 4: Loading the attribute file in TransectMeasure.
 
@@ -280,7 +280,7 @@ annotation efficiency and allow for rapid data analysis.
 - Field heading 11 = “campaignid”
 - Field heading 12 = “relief_annotated”
 
-![](https://docs.google.com/docs-images-rt/AIpPl2A9viSS9R3AdJnGTYHN0vJ5Mj0kEMoWrtxc-SAbyXRAIUppXkeG1FLUbPlAqdbOMlRZmGQatN9v5eg3SL68eSbNRGYWXq4Tiac9cjF_fq4Sc8evP4YEOXQM-yHxYpb3zWnbDgIO0lAj1GhTDpyUFbnuYZaOTIsamHPtLMA=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AbeT58jz6pWBvBT0_UkRkWeCu0nAdlXjL1idRSrq09fSXPVGd2avy1cOPfzZR7z4XKtAKPDdiwda-OnN8jXixG3UD_4CJa1qSyYo07qUOKWRDZ-w-yl4nwXj5-lobSbi0Y9pd3HF5e_qnNdVsDCYVbBCUuOS_iQX4tGj4=s2048)
 
 ##### Figure x: Setting the information field names.
 
@@ -291,7 +291,7 @@ annotation efficiency and allow for rapid data analysis.
   dedicated ‘TransectMeasure’ folder for each campaign, and periodically
   saving your work throughout the annotation process. 
 
-##### ![](https://docs.google.com/docs-images-rt/AIpPl2DqP3Cm-DszlLHprZM2z1wfJkYvx3Vj8FSR2FunsLRfCZOCR1bWSfgD8lP7UsXEb5FrXx_4PEnKm9Sz7rXUrEDyA61oRe_r56hfeNWLPmbqchCS6sDC56O7vgb3k97dhYOsYyLG6snFWcLVMoGJvRP9neVhzvI2lVwJ=s2048)Figure x: Saving the measurement file. 
+##### ![](https://docs.google.com/docs-images-rt/AIpPl2AUvXERhKL8lmM39S83zEM0Vog2PlaX8ibdnRCx0__e-i3SRAVEs5i6dYI94ifr9rehdnevNFR-6QM-eDzpjWW9lhX_9BVWFsQvK6Ka_7pi3YM_Leiiw4QdlOwpK8aTHm-93yUCsBmGE_HdrHqykQAlC8oDDetv3jqu=s2048)Figure x: Saving the measurement file. 
 
 ### 2. Setting and overlaying the annotation points and adding frame information
 
@@ -310,7 +310,7 @@ imagery.
   (e.g. 2024-05_Investigator_stereo-BRUVs) and “No” for
   “relief_annotated”.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DISpDwTczOp9dpI8Q99vW7O3TldWacteaPnhonb02Xsu-lTzQKBXNd1yvdgNP_9UfFvWON7xAAaiEZHCaIV2GDIzoEkR5b9bAZIYWnDxILNwXE2X3gMNoE7egdEbkX6Soek301cwa_I9oCZPnnqEc-VnZuqJVMCfsBtJg=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CDOJBPo-fihEmGPivoPImvfy22aj8_WnIYsGhlEHLywPNGitu9FprOq-rG6OibqWcEadl8BG823rthvcf1ivC3ntHlHjRLG2f6elzRFBIdwMTCoCj-p52lrr0TqjRqf1hDxzVSp4ushvqcswDWvAnar7vw9l7ZZZyShu4=s2048)
 
 ##### Fig x: Information field value editor, with values for “campaignid” and “relief_annotated” entered for a benthic annotation measurement file.
 
@@ -327,11 +327,11 @@ imagery.
   of the rectangle that forms the lower 50% of the image \> then Right
   click \> Click “Add new area of interest” (Fig. 5).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Cf5YCkPgwbvfSZyoMflG4BQRyaNkhIGktMaW40SQsHh0ChvnaYcQZtnpeLig369nxIkQ5oZNfM6CwzklezbDQAZSWIxdElqjUSiVWlfIf_WtPwxsHJ7raOxxmQmSeOCxY5ar5G9evrJZzSxIwxfgCgcpzXfKH-IgCmiw=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CUh-i3KLgScTi4eSsFivg_WTBUYOAP3PigqvITnWyy5eC5jWcO5rFJkQY7snnPvoH_y9C6m5LSUG148Et5KUALS6uEPVd4bHE5lhHMycnwcR4B3ooFzeignx4FzVk4scwncWv0da2yDU0wyKvXBYuMFP8MwpUkGSTYPA=s2048)
 
 Figure 5: Adding a new area of interest in TransectMeasure.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DNcjl0JT369q9LH-zqNFMf4Q8DVsBLbjbDTIlb6Vlxsc0b2zriPBlEJ95tfm_2Y7_U1J0AxzA0Sr9NKLo7kuVMoNNVn7nQGJiPx-QKhRhcamgviNgLYrvEHikU0UcE2ysa4CP7U2gV1z77khFz0li8vuizRTzWhmGJrqk=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Ang4Ma-K66Pym51YfpAfal2D0ye_QZ32MVXageABWclQob0RXOd_G4cJ1G1HiLtjIIyH4ujjWBmhKfs5KixtjA0voCEaE-n7URXsU_snO1pr233jlCE-l3KxU6WI4XN4g6lhdhpHu-UMM5d7OmAxGPHa_E2hYYeHDKFMs=s2048)
 
 - To set up the random points:
 
@@ -342,7 +342,7 @@ Figure 5: Adding a new area of interest in TransectMeasure.
   allow you to classify the benthic composition according to 20 randomly
   generated points over the lower 50% of the screen.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AwQnDktUWTk-CVYlSTxD3yQj2x5nT6qXWZptMmWG_gsdxgdwmyTI2H67qP5zXN15GqGkQgW9a_CxH5kRpjPGz8kGAMFgu7H_ecPm7GDyj3az6fcpPdmdYWAJUHy4OHxxqucR1ekX7wPEg5TiIV3-kkx6PnqapNMFviFQ=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2D2SPvdM2JzAii5CxGCD2CHzn1SHBJi95kDsB799eVoHrXQIKa6iI2VXWaGEePiSLtWJ78FHFuCKDeolL2iYy6robOsjL3uNFjqPd9q-f9lmgWDO1NRgflDwlbpLm3aOQ8dCdmmQWmpPwtzL0n4iExVMMdxfcbcxIAKlQ=s2048)
 
 ##### Figure 6: Setting the dot configuration in TransectMeasure.
 
@@ -360,15 +360,15 @@ Figure 5: Adding a new area of interest in TransectMeasure.
   the total number of successful images recorded in your metadata (Fig
   XX).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BVNiWO2VodOjau6hZDVRjKxxbECIm2-vjaAuUYKXuZ-uKFtDcuRPUtbhGxPKJvm-FKWdHIHfTPC7FfJ0Wwe9BKYNGPeiriHxlAp-C8ZygVzMViY54QrAY7Quj-hpReSsQkti63CF2qJKcXeCdLBVCXqlu7PWDUBx1Y3tI=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BTN9tiNf3IKbR9shCXiS5ByhGV-IxaG4LLPJPLwc7kFl-VTrsCJREt5gA-r8jCIoRbiRoCneaZTq9OHpt5t9WTNnQN7bOy2LRf9tDJNCmUi6g3-EA4f4ys40t-tqy-bbvUKSvOPCUHocY3aufezV6iPDiuea2ZXe0QMJc=s2048)
 
 ##### Figure XX. Total number of images/measurements in the TMobs file.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AhxrsKI36SvFPV2v2rfb_myBq-XHbrBisZkWmaX_hSw2YK3JdqyUga6oZVGifIYZd4Je2P9lxn-ppV9FMDD9i9tsC1vSDl_VF4OqIkuKQqu0lqSUoHBb1QAXjexXbitkhE7D-TmdPdQZTVs3NBytfXSnpkSL5yTOBx5A=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Dl-L8qRwBN2KNVTHQnSLSbDER9x-wzv-PVi04J0pUQH9VlIabfZ2iVsqshse732ISRqJnVFSMLd7-kwa1nN7mWPAuCSzHqhgldLMquRddROLxhpwHj8c09dw_1AcBIXZ11sGGbWk3jwbT-Dm1KX0KxiKjQzM4ZGpnXIg=s2048)
 
 ##### Figure 7: Adding dots in TransectMeasure.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BIjS8jxZ8n2OY6DnbLNJsoBSXf9dyZLZ-7QU9uuBm7jLZl0emO89ZGaaj_B12fmzNPo1FN4hT-C8_EpzAgGT5StGbkPmS12OuJmimR-LEPpxYTxpKW1TcQH6hb_tm7N0bzKHDdl0hR6BgfzcBhIANHPXmExe2HgVN7xVc=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CZ_-hcJKj8XjFVaR0cP3GkA5pruMS2om0sR05Rs3RBOGnI1DitUccKjtrtqlR4_dHKJ9Zzbq-7QlZ5AmteWUJ6o-knxRYRyi1_vLhWKKMJY2zllY0C7kjQizPlqthkOZRvjkYLTQtAGyw5h43Bz10oyX0DlMETIVwGbBk=s2048)
 
 ##### Figure 8: Example of a stereo-BRUV image with random points added to the lower 50% of the image ready for annotation. 
 
@@ -387,7 +387,7 @@ EventMeasure, or name your images to match the following structure -
 underscores as separators and parse the information from these into the
 frame information fields.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AoUzxrIRBMFL42UDM_6Ztv1ftpruVtavkfrC9Yov9xrxDVJjaTrT-XptFX7gLYI531EXcwvOfYMP6Ok8HgXHZB-5x0uFZF2TwvdVPuUYLfunwSDR37uCUArD0OSO9RxI6vYnIKgqeDi0Hh92iAjqvDs5t9rXbsQQn3=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2B8UPl26rHtkTYRbaAg779GKmhgHyejZHQ4yv7zLVBCmyYcQ5siF4AkRNaxXO5qZBdvtDWVBNT9bmd4lWV-kvJFbJq3Kvl-QJx14oWeeRKU5hHQ5VM_xIw2k-vZv6ap3vl0b0SCvdpFx59pCuBHW2D09-ZnHdFuBfHV=s2048)
 
 ##### Figure 9: Example of adding frame information fields to a stereo-BRUV image using the “ctrl + t” shortcut. 
 
@@ -415,7 +415,7 @@ Figure
   screen (Fig. 10X). We have requested a change to TransectMeasure and
   will update this guide once the changes have been made.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CWsY25Np6vXGczQ51gPSn_bRCLdl3S0ZcewrNcKea0uv51N6JT9SbZ_YY8QJ73Jh6QHE9jm0ro8LgsIBQv6uMvhTT26quc8rA3203JRtLhGmWgQKMiYPhtqPuzrq-lPubatqHocqz9XxLsTTl0kC5lcHh0qKNMitUYIlY=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AjQYsmmiVGcLqsvCpImnSzbYXnjxsA-SAiEntYQRcf9PEkz_ZQCOI9om9jeMBQBjOaZhAhn1qLlIJuGDlyMoYwKdL2WrhM94cfzRn6O3cXP-cSWvvvK3ZvlWw5Sr8U8KN-yq0A6rBPe2ckAM5qsNbcZakdsSyI8i_eGmA=s2048)
 
 ##### Figure 10X: Adding sticky notes to your monitor to accurately define the lower 50% of each of the panels.
 
@@ -464,7 +464,7 @@ Figure
 
 - Repeat this process for the third and fourth panes.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DOPRZlvCAQXvz12hUp8cd39CQbf5ym4uRg90eND8UfAOC2pr2Nfw0stAtAkGqASyJHUbeZeuSFPB8q0R2qDWDxiwXVLDmGDeKsuklYuiCJuQ3L8c9sV1ybCFLEzXd1MtbdYWxWgbWojDdwaMo3xXStNb3yjff3dvs0=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BI_i_pNqgjqh5iEcFJgcXvXtz8zAQfq2DM9qLayDNm2xHhB14X5g7H4PoROBLYbQWQIUfX3oabenrGy3gRne-t2lPDcBS3v6Wrubj-QwAPIcc_S0ht-LVWC9LOBjVtfKGSvjJw_NO2_buaHaqRaUdMBdntn9UChH16=s2048)
 
 ##### Figure 9: Example of a panoramic drop camera image with random points added to the lower 50% of each pane. The red box in the bottom right image denotes the custom area of interest used to overlay the annotation points in TransectMeasure.
 
@@ -510,7 +510,7 @@ Figure
 
 - Repeat for all other points to annotate.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CXEp-Kb30JUfmyWmmp7KLU9dtw8IpKKgqPa8zWbgkGuFlH9b8TNxG2MfRqU-88eurr8DwglRCZEK2Lt8wUkis9AO_XBv8Sppn8D_SwEFAA4CU8l5MvLSB_VS-fMBgBQXRSRDPxxD5VH5-s1yQGg8eMNlcmOmt6NpLxpZA=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2A44LHDF-_LyA4aM8mk8qeB38ig2l3S-YlqfMGKMOUSljMIemEdIuxDE4JFbq3oW2FK5nrLlfEOkgpvBhBGv110-Les1TTPEl1h5xr7nhnTtikrFzRnq1w_k69iy1V9sMBvbvxWHcW5AnRX553uscoRjXrxEdUQaWPYEe8=s2048)
 
 ##### Figure 10: The ‘attribute editor’ window within TransectMeasure.
 
@@ -532,11 +532,11 @@ Figure
   be made: hold shift + left click around the desired points (Fig. x) \>
   right click and “Edit attributes (polygon selection)” (Fig. x).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CNSf3k34tHQrdOtYW5wT_F3I4Atbu8ES1LEWPoibczoZ1oF1NxHtDb-ihPJKwmFbdFVXys2BbzJdQFm6votdWk3Gdl3uMyJFFLTwkWrwBrng3pWXiWtM-otHDAMjp8kag3Y7gG8gFzioJDvnfQFB2LQzWqgHgu60OLQEA=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DJBBCGbqRUX5m6O-6_9gFbAPi2Aeh_zclUIU4WASK8B79rUzJLRDNHeHOrPssgtbkrdJr73bc1Qv3dynweZSWJQ6AHzcuP8IXRZGGlrfgAjHgHSTYSnVBXTs8NneMTF-Yv_aGhe3v44ik1gshTtY96rVSxim3xukDBq1g=s2048)
 
 ##### Fig xx. An example polygon selection made around multiple annotation points. This selection allows multiple points to be assigned the same attribute.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2D6vFkZEZkmR0zd9Yn0Alt1r9QxRryUjU-OJl5d062kzFDIF_Bl1DZq1H_wd0WFQaw4rKUp4s-L0ZlAtXweAsWvAH16Ock4OA1svEuqBmHaq2q5sQzgaOOgRWZs-_id2kiB7uKBiq0TKlhTsYnHyDy40bcHKujBR9wqcHU=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AtxUGGFICWy-srel8D_hYuQg9tSfY8c6E58l97UZuVZCh8iDn6UwizrE4bmG6lYuTlPPkOpJ96mBApZHoPofWShKeb8ohJAl38qF040gN-7eExTfoKJIffoAVLjbmSixtlU_TfoPbQSUsmBMLG1OaJLN8CDlfnHxM2dQw=s2048)
 
 ##### Fig xx. Editing a polygon selection to assign multiple annotation points the same attribute selection from the schema.
 
@@ -547,10 +547,10 @@ Figure
 ### 4. Classifying the relief of an image
 
 A separate schema for relief is available for download via
-[CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409423595&usg=AOvVaw1fJLK9qRq4ZLuVXyhSbDkq) -
+[CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797578723800790&usg=AOvVaw0TAh283a53vFyOlVynB6rj) -
 ‘Schema downloads’. 
 
-[Here](https://www.google.com/url?q=https://docs.google.com/presentation/d/17UJJwhTpNy2hRC4jBb_Hz24ppvlwIHj1dMp-URR7bc8/edit?usp%3Dsharing&sa=D&source=editors&ust=1797572409423773&usg=AOvVaw0DNYyo5iBqDSHDfr1sUoEO) are
+[Here](https://www.google.com/url?q=https://docs.google.com/presentation/d/17UJJwhTpNy2hRC4jBb_Hz24ppvlwIHj1dMp-URR7bc8/edit?usp%3Dsharing&sa=D&source=editors&ust=1797578723801088&usg=AOvVaw1BHKqBS5AKG57moJdAFt0R) are
 some examples of relief annotations.
 
 This section is split into a set of instructions for [single imagery
@@ -571,7 +571,7 @@ imagery.
 
 - A separate attribute file is required for annotation of benthic
   relief, which is available for download via
-  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409424119&usg=AOvVaw0RpMHZLEy6hfSjMdDWiJUF) -
+  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797578723801833&usg=AOvVaw2nxfNpsKZw8QP-Ocohukig) -
   ‘Schema downloads - benthic-relief-annotation…’.
 
 &nbsp;
@@ -588,7 +588,7 @@ Figure
   4 and check the “Overlay rectangles” box (Fig. 11). This will allow
   you to classify the relief according to 20 gridded rectangles.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2ABQgLmC1XpkScvXu2X6Hm9TqVrS650twvWdO1UM6iUQOodBXUbfMHA8__yVXYJg25BOTAZiLNhzKsZ0O053otLIIjpU31dePxk_tjGzg8O01fgvpE9tYqJ7zwJHZyF8NnNPCjZkhxX_mtgvpfi2ld1E5Rg_5KRL0Jv8g=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Cr74UylaeFhXjPEJAs9EIuWbo61hfGM0Hx5V0GdK4IvCiHWgJkJR1_3EiGYz45B8ei2WB_1rbytFQE_uPjdBUFXTiVQrgnCKlOrAO9T3AJ-B8_dDqDI3B3SbBzzuMz5UK8M0z1GcEi0hnLf2aS9UAZzc_v9BvsasGxKQ=s2048)
 
 ##### Figure 11: Setting the dot configuration in TransectMeasure.
 
@@ -596,7 +596,7 @@ Figure
   (Fig. 12). The name of the image will then appear in the table to the
   left of the image.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AhxrsKI36SvFPV2v2rfb_myBq-XHbrBisZkWmaX_hSw2YK3JdqyUga6oZVGifIYZd4Je2P9lxn-ppV9FMDD9i9tsC1vSDl_VF4OqIkuKQqu0lqSUoHBb1QAXjexXbitkhE7D-TmdPdQZTVs3NBytfXSnpkSL5yTOBx5A=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Dl-L8qRwBN2KNVTHQnSLSbDER9x-wzv-PVi04J0pUQH9VlIabfZ2iVsqshse732ISRqJnVFSMLd7-kwa1nN7mWPAuCSzHqhgldLMquRddROLxhpwHj8c09dw_1AcBIXZ11sGGbWk3jwbT-Dm1KX0KxiKjQzM4ZGpnXIg=s2048)
 
 ##### Figure 12: Adding dots to an image in TransectMeasure.
 
@@ -611,7 +611,7 @@ Figure
 
 - A separate attribute file is required for annotation of benthic
   relief, which is available for download via
-  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797572409424713&usg=AOvVaw3vSNtwIx3YkzbDqMdBtNh1) -
+  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797578723803083&usg=AOvVaw1ceUsa2Tf1pkqjvV6fyNN6) -
   ‘Schema downloads - benthic-relief-annotation…’.
 
 &nbsp;
@@ -681,7 +681,7 @@ open water should also be left blank.
 
 #### 
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DXEVwJ_cYoUajm0tQnLn7Vz5FJrD9TdolGisekwCVcYG9KKScb9BcqSs1yXt9D-85YuMupaS6KAhlW5l-V6AAKmTLKF_ks-Lj7iohdzmHOyYER5wFObgqTfWAPPu2raQs2ww9oYT7AQMWiwnbDilhn9XXnDQmhmUAAOEA=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BiMKtsoG7666yXCV9Kc0KIcFUoJIGBkNyB-ryPmjpeiJ8z20XAyhy6pKmwu0zu1ISjkxnyUpsOxkYJZh2pFFnHLR61hbtAfCpNKPjm3K9RRkUrScGTIiZfu3erWKjlMWsIFf5TF9uxURlRl4mnHrb-xnAlCP6OYO9V4Tg=s2048)
 
 Figure 14: Example of a stereo-BRUV image annotated for relief.
 
@@ -689,7 +689,7 @@ Figure 14: Example of a stereo-BRUV image annotated for relief.
 
 #### 
 
-##### ![](https://docs.google.com/docs-images-rt/AIpPl2A-euy-XP8tqkAxWynY7KFfza-1sDcMN8D8WOgjY3O-U93IgpNUWjRHz-yG1M0PVkkMWC80AsVRIKR1aIh6j17aSJ1mivPHdEizm413d39zGB8P69j-cZ0bGQgOVMHq1JwOpOjoDy88dp_A9Zx0KrQS6OOWVNol_XyC7pI=s2048)Figure 15: Example of a panoramic drop camera composite image annotated for relief.
+##### ![](https://docs.google.com/docs-images-rt/AIpPl2AQBY2mw7eZQlwHkI5RlU2LEpaKiJgA03DmrVttQgL8AsnmgJUZpmFwAtDtk0VUPPeXL3STJkKBhkP-T6iF30AoNsTy5sZ68jt4u5Jcp-HvtM1zQS007-ijKJErQVd7mu9BkxaiLElRn-dgL56x8tVSenAJ3dPzICcfP9M=s2048)Figure 15: Example of a panoramic drop camera composite image annotated for relief.
 
 ### 5. Exporting from TransectMeasure
 
@@ -699,14 +699,14 @@ Figure 14: Example of a stereo-BRUV image annotated for relief.
   “Current settings” \> “Include frame information fields in text
   reports” = “True” . You will only need to do this once per computer.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Bl1DPSZ2-tA2G3Qba4dGWge7ywTpm2KIcSAws_qpP3M8LWBMhzgpNZJxVVKrdi6yt14PHyITquDsUSth9zXHwkh7jqjccGrXnbirGy3eAOKEqzdHfMAwD2WVyM1JI8DR9t3dTA-h4DdoXTBnhPmVPnS3x1pAzofsqoA2o=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BHZjho5f7CyijFyYMzHOlOLuFnRi64AjYBMpqUGgH3emKMmfkrhN-pLAHSigTaDnS_A4z38n6vM8z8UD5KUFCYzNoGw1XTl4iBHG2B-LV0cw7YiKWrgnif7kTSive-L9HQIHWUW3WN7vsPFPy3ZT7CvRjiZs_tMMmiBK4=s2048)
 
 ##### Figure 17: Changing current settings to include frame information fields in text reports.
 
 - To export text file summaries of annotation data: “Program” \> “Batch
   text file output ...” (Fig. 18)
 
-![alt_text](https://docs.google.com/docs-images-rt/AIpPl2BYTyLnelXiGnctUUGUUrLZV51rxX2A6S8hP0VkL_Hh13Zh1lQkeev59ZzLe1HPb7VGKewIF5Y0bRSi7cJr94mpE1LkPvDkhjwJNUwcDGw94zMbbkfVB-5QBOH6xeAMkWUWPxmbiD7wkCm9ysil12zn_PMjHJcjayzVTA=s2048 "image_tooltip")
+![alt_text](https://docs.google.com/docs-images-rt/AIpPl2CDhEReFw-7Fe8sKtF7wSE8C9ssuZVFpYzzixLXudfsEtr9YJXq0WUIZQBL7Wvbx5T80sDnJXtgPtEhiW30ZkKIHYc7iAyyUktbO_KerXdVVsyzFN_vDwzSJ5waV_YOxOBmePC8NvpCtA1jmc1XJK3tSqXA5MNBKmwKaQ=s2048 "image_tooltip")
 
 ##### Figure 18: The ‘batch text file output’ option in TransectMeasure.
 
@@ -723,7 +723,7 @@ Figure 14: Example of a stereo-BRUV image annotated for relief.
 
 #### 
 
-![alt_text](https://docs.google.com/docs-images-rt/AIpPl2Aewo0OFHrHQEj0h0_LXEx9w9Z9eTx0k1VVRdXf3OmkUtC31eGFsaOy1id_ZSV4RpLHeTBc4NwnbgfK1TIGOXzfMPUiU47GgikVa_WfsVJCCjpehKx5HamQd2dShwObbfr3hnGAOiY9xt8JjfCrdveHyTcatEx0aek=s2048 "image_tooltip")
+![alt_text](https://docs.google.com/docs-images-rt/AIpPl2DSKDbf3nByt2cR-fWnafv8ir-mGd-VsON3V3BRcoAP1bC6tX3DIRxGgGKzU7wnQlDdmWON4CARsEknFPNSdlwqQ14BTxt06lAqSdS2U35AqNrOHjwxUAkzQU5B-nVnivjz4Q8NIuVDaqFV8Gumf_dZX3xGGZV0BP0=s2048 "image_tooltip")
 
 ##### Figure 19: Input and output file directory options for batch text file outputs in TransectMeasure.
 
@@ -735,7 +735,7 @@ to ensure quality control:
 
 - Check that all annotation points have been assigned values (see R
   scripts included in the GitHub repository -
-  ‘[forward-facing-benthic-composition-annotation](https://www.google.com/url?q=https://github.com/UWA-Marine-Ecology-Group-projects/forward-facing-benthic-composition-annotation&sa=D&source=editors&ust=1797572409427063&usg=AOvVaw1w4fV3wZVhVTP3IQwdFFPM)’).
+  ‘[forward-facing-benthic-composition-annotation](https://www.google.com/url?q=https://github.com/UWA-Marine-Ecology-Group-projects/forward-facing-benthic-composition-annotation&sa=D&source=editors&ust=1797578723807857&usg=AOvVaw1503TaF0xS30Rd4ykdyO27)’).
 - Check that the image names match the metadata sample names.
 - Check all successful deployments have benthic composition data.
 - Visually assess data for trends, outliers and potential errors (Figs
@@ -743,160 +743,160 @@ to ensure quality control:
 - Spatially visualise the data for patterns in the distribution of key
   benthic classes (Fig. 21).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2Dm-OfH0QnJF0S0ErwVyX2B5i_mFGd5Qn8NSQYqh2hzdvDogF-KQT4aVQ9JlljnqFipcenlJds_frfB6sAovy1xSxDxnhedSwxvdMNK04BifIeodJD6fksBEXU2vLSwMa03WaL27rQhxYYMZuR4l3GjKyq6D-PV099aeLE=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AslA4Td7laHoYlNEM-J_SVHZ9SV4ZwYJwJKkLoLLhu9joUmaLwlA3B5yFocjKRFX-TKaRo_3pITn_KbfknTXPAE9QYEgI994NVInt2cQObjwUgx-lTy2YZ52tC5ZGeBC6Kyern7mZa0HWpJZrS23syjIE9RReAyB-pfbQ=s2048)
 
 ##### Figure 19: Quality control visualisation of the benthic annotations. 
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DRenfeNjembRnmd44Wk_iBuX3QsMTX9T5xj6TT1DP9LSPt63NE-BOinplulAAUFGNbymMFnRdZd0mlLEMkefIQnR8UYMR-aZLBrmDBvbZ6N2BtYTx57tnGMS4r6RqLJ2fjqj0YWktrWsPrg0vhUA2lsjrFApLjp3Lutnc=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CFqUn9qocDTdN9D-Kk08VwvriYdeP9NeYLqU1uM6NMYhjQOiJFx6JI9mGVFWgYgGKNBkLyp86Vnuob1lexjk3Jv-respjFaGn2LQyyD00GwnkCQB_Hdge8Y_9v9QmZTo-hrj2RwTYG6lZpX8-NaK3JMh2BUdmKveE07_4=s2048)
 
 ##### Figure 20: Quality control visualisation of the relief annotations. 
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CsLGwrYlVcsnSlZfOQzouF5U1KinN7HQeKlZhkkqVSPehwTfwu2x7nsvQ5884bht1cpRyy0iO5DTkIolEg17tr1NQBn7TP-GzQnIJsvxgquBtlkiaKJnY07klM9lC2xbBCxhWTblJqii39RXBME6vhHrzf1n85UTa-rvs=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BTvxGGR3ifwcxL520uMsNC8j0rOYEHC8ZjUjOPsvG42eV2RPP6nW440BYgJ0HJDukyWQ3jBJs0j7_ZIqv4x3UXfFdrVapw7eYclUNbgN8-emPqq_-8eTyvsC53RINPu5jsQthxIUpuABUre8xYp198dwfzBTzk_bk0XnQ=s2048)
 
 ##### Figure 21: Quality control spatial visualisation of broad benthic classes annotated. 
 
 ## Examples of publications that have used this or earlier versions of this SOP
 
 1.        [McLean, D.
-L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427659&usg=AOvVaw1t4uASirceH4G5hCM7pOPO)
+L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797578723809147&usg=AOvVaw3Zgbw8McHsmmfyd_pvVE0c)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427701&usg=AOvVaw27papMz1KFdlVocd8NJnuI)[ Distribution,
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797578723809258&usg=AOvVaw3z1dDxe4UrX5IhIhJgaZ0h)[ Distribution,
 abundance, diversity and habitat associations of fishes across a
 bioregion experiencing rapid coastal
-development.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427743&usg=AOvVaw16eh1QSDa1TcmwQDgP8jIW)
+development.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797578723809341&usg=AOvVaw0FyBYlqInX1yaRorO7RWET)
 [Estuarine, Coastal and Shelf
-Science](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427778&usg=AOvVaw2bTZpsVDGnZxnQ307KawZi)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427810&usg=AOvVaw2k8W4XPHDkOEORFaSY__9y)[178](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427847&usg=AOvVaw0Z_nlmhiK9EWHIbUjCl9GX)[,
+Science](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797578723809412&usg=AOvVaw3gPaWs0tUorsJ5NFJpCGz8)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797578723809477&usg=AOvVaw1-ngNZF_w7wFjjJLln_Sfa)[178](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797578723809541&usg=AOvVaw1Wg1023xk9okBRgZJh5Gfr)[,
 36–47
-(2016).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797572409427882&usg=AOvVaw2Mgn6r0JPXgms2fF9gqty_)
+(2016).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/4g9p&sa=D&source=editors&ust=1797578723809611&usg=AOvVaw0PUzqHg4AtLXoClKNc3clS)
 
 2.        [McLean, D.
-L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409427950&usg=AOvVaw19ebov8PcmsT61fKcVO2pA)
+L.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797578723809756&usg=AOvVaw06yt3u1GJrTucyTpKpqQgc)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409427982&usg=AOvVaw1vbe2hS1S_mk0urNQPxhqX)[ Using
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797578723809839&usg=AOvVaw2ZgRwS3GfTiK31f8xCLggN)[ Using
 industry ROV videos to assess fish associations with subsea
-pipelines.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428018&usg=AOvVaw0ncydqZOfEuSVQ6_6dYAtM)
+pipelines.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797578723809916&usg=AOvVaw2a_TO5iHhF3ImmCqEpMoZJ)
 [Cont. Shelf
-Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428060&usg=AOvVaw2FmENDcZz8k_ZXnlN2xkbn)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428098&usg=AOvVaw3ODaRhqID_b-5NZgvDLinH)[141](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428131&usg=AOvVaw3Y9VviPPLwr91uVJgtegN6)[,
+Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797578723810000&usg=AOvVaw3mNW99UK6nuDaAJ1lqhrGo)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797578723810064&usg=AOvVaw153CqQ3YexH3UaOhgT9yVx)[141](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797578723810127&usg=AOvVaw3wauSXNhDzGGEo92YDWFcz)[,
 76–97
-(2017).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797572409428168&usg=AOvVaw1L7X5Clv0ZVn190xkEVAHi)
+(2017).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/UzhQ&sa=D&source=editors&ust=1797578723810193&usg=AOvVaw2lfMEOm6nIoCtv4hWgroiX)
 
 3.        [Bond, T., Partridge, J. C., Taylor, M. D., Cooper, T. F. &
 McLean, D. L. The influence of depth and a subsea pipeline on fish
 assemblages and commercially fished
-species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428248&usg=AOvVaw0P5f6Cs0cXjMYKnfOZAbWK)
+species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797578723810344&usg=AOvVaw2SsIucd1l4cOXdR9IhQe8s)
 [PLoS
-One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428284&usg=AOvVaw3ylFJjBwoTT2HZjtFXPFgI)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428316&usg=AOvVaw2h0l2hMXwZTnAat29cnLMj)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428347&usg=AOvVaw3FbnskZ-9hNjIve8EqizbN)[,
+One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797578723810410&usg=AOvVaw3qDQORGC-_oGY4ptvECjlr)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797578723810473&usg=AOvVaw1uMALoW6pDeWEWZdXp6Fyw)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797578723810537&usg=AOvVaw2yioK26PAOFppFRnDKZV7x)[,
 e0207703
-(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797572409428379&usg=AOvVaw06JsWMpxPmGs4SgBr7VrDY)
+(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/whHg&sa=D&source=editors&ust=1797578723810602&usg=AOvVaw15wKpYPRnpB1-0LiAOii62)
 
 4.        [Bond,
-T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428445&usg=AOvVaw3jOuqYQswVxg84av5RvWqW)
+T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797578723810743&usg=AOvVaw0EACPSVVrbLszZ6O1kGFye)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428478&usg=AOvVaw0u_qjswqtdkLNCfGa1PMaY)[ Fish
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797578723810816&usg=AOvVaw3MKpB0u27-KtvrklrzSxsu)[ Fish
 associated with a subsea pipeline and adjacent seafloor of the North
 West Shelf of Western
-Australia.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428516&usg=AOvVaw0E9rJB32c6fuXUSrNuPxNe)
+Australia.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797578723810892&usg=AOvVaw0ZOOoi_gJigchRD2C-zNpt)
 [Mar. Environ.
-Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428549&usg=AOvVaw1fLPFAtPjKuATm5-CjaMnI)[ (2018)
-doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428585&usg=AOvVaw1PDQUldOfCpXoXQiUDcvun)[10.1016/j.marenvres.2018.08.003](https://www.google.com/url?q=http://dx.doi.org/10.1016/j.marenvres.2018.08.003&sa=D&source=editors&ust=1797572409428628&usg=AOvVaw1bjB1R3HfMXGBYjCF7soKx)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797572409428660&usg=AOvVaw3bJAiZp_CN7VCaJJ9fbtrR)
+Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797578723810958&usg=AOvVaw0kJDqwoDgOEh84ud6Hhluy)[ (2018)
+doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797578723811023&usg=AOvVaw26RmvGQQ0sRQKg26-gcckR)[10.1016/j.marenvres.2018.08.003](https://www.google.com/url?q=http://dx.doi.org/10.1016/j.marenvres.2018.08.003&sa=D&source=editors&ust=1797578723811102&usg=AOvVaw29IxYIkYEURSvcQcd6iJq4)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/moP5&sa=D&source=editors&ust=1797578723811171&usg=AOvVaw2M9gqMAJaIRfukNpwQzv74)
 
 5.        [Bond,
-T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428732&usg=AOvVaw0TJjhQW6zF9YP-XqBTs2Kq)
+T.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797578723811311&usg=AOvVaw0KaPk_8GWFRatBZpt5fnXY)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428769&usg=AOvVaw0l_6BZfxrZ2boWGBn6t4aJ)[ Diel
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797578723811378&usg=AOvVaw3T1ieb587lpsyeuw2XZjSa)[ Diel
 shifts and habitat associations of fish assemblages on a subsea
-pipeline.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428807&usg=AOvVaw2L404KkTdTYnudV1rUAT72)
+pipeline.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797578723811452&usg=AOvVaw1Q0o_WuRhLojOgkGRKyDXl)
 [Fish.
-Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428839&usg=AOvVaw1ThjA1JHgTzlCADLvHkUv_)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428869&usg=AOvVaw0babjLYiQwnQ536c2BEevm)[206](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428898&usg=AOvVaw3lbMT5sTwal_NMP5rJmWVE)[,
+Res.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797578723811518&usg=AOvVaw1ao-6p3mrymYnxPYTswNsU)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797578723811582&usg=AOvVaw0L48cKBQ9g9x1cwMPz8BPK)[206](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797578723811647&usg=AOvVaw0DUR3Ts20EBRwGISOBDADP)[,
 220–234
-(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797572409428930&usg=AOvVaw0eqY222ajHIM64Iw5JAKVg)
+(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/bRFC&sa=D&source=editors&ust=1797578723811715&usg=AOvVaw11QuakjpYSN9EMSMh8T14T)
 
 6.        [Lester,
-E.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409428994&usg=AOvVaw1BaR1OUT0AcF6mJmfKCYqR)
+E.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797578723811857&usg=AOvVaw3BCTjfsPBGaC24QvKVIsV1)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429024&usg=AOvVaw05_dX4rO99DnAXPJ3oXHXu)[ Drivers
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797578723811924&usg=AOvVaw2ZAmL7ZkGo0aiz4cAzmuQi)[ Drivers
 of variation in occurrence, abundance, and behaviour of sharks on coral
-reefs.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429068&usg=AOvVaw2KE10c2KNSaluyVZw9hngI)
+reefs.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797578723812015&usg=AOvVaw1w0gdN3L_1yS4VJqg2fKyt)
 [Sci.
-Rep.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429104&usg=AOvVaw1safdRZEHj77cat5xsTZFl)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429136&usg=AOvVaw2DqKQg5hwqx7Xelz56rxDE)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429167&usg=AOvVaw2ibpnJH8BQlWot1wJNTZDA)[,
+Rep.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797578723812080&usg=AOvVaw1tPPdFA8M56nOgy711w18z)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797578723812143&usg=AOvVaw2fH98VwkwRMsSBntBUE--o)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797578723812206&usg=AOvVaw3zGbrH0_qmJN7yJY5xJIom)[,
 728
-(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797572409429198&usg=AOvVaw1pJ_1PBTrfM2S7-Cc0QGzw)
+(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/70U7&sa=D&source=editors&ust=1797578723812277&usg=AOvVaw3o-OnHP5DZCxHl3sm3RRm1)
 
 7.        [Lester, E.
-K.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429291&usg=AOvVaw1Xsqce1uz0IxrDgs7NrYRt)
+K.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797578723812410&usg=AOvVaw1rN-PdDfBOKYgjzX8ksGpS)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429325&usg=AOvVaw1qctEo8lKd8gc2CGLO9ABN)[ Relative
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797578723812475&usg=AOvVaw0Swp2MSkw2MKdbnCGB3pAT)[ Relative
 influence of predators, competitors and seascape heterogeneity on
 behaviour and abundance of coral reef
-mesopredators.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429363&usg=AOvVaw0cLhsK5H555NnE7QPLLI70)
-[Oikos](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429394&usg=AOvVaw3QiLZjVmD1_GIPN4cO2qrY)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429424&usg=AOvVaw2WCtOBbSdjRvxmSRxz293s)[130](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429453&usg=AOvVaw3LALZANzd04BFP1ZZl-KA9)[,
+mesopredators.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797578723812552&usg=AOvVaw2ncRbxamT5RM1TJ_VVbHuS)
+[Oikos](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797578723812616&usg=AOvVaw3levtMJGGWoJ_vGVtTO9g2)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797578723812679&usg=AOvVaw3Qmmw4R3zbXTbOgehhcyZX)[130](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797578723812741&usg=AOvVaw29IPDYwLnTyu09DT8f2RnD)[,
 2239–2249
-(2021).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797572409429485&usg=AOvVaw2hsIUsJpNewtx9wr4piSxw)
+(2021).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/ZVgq&sa=D&source=editors&ust=1797578723812807&usg=AOvVaw3Cfpwb7Lg8peiTHyA41IDW)
 
 8.        [Rolim, F.
-A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429550&usg=AOvVaw2VctpEHGnmjU5ktnhcxalB)
+A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797578723812943&usg=AOvVaw1BOG9cpE7chhZPvcSL1zui)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429587&usg=AOvVaw0zz92nR3Dsra4EFZj3KHkx)[ Network
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797578723813007&usg=AOvVaw2OmUaKOlwC1V1M_9jFuouy)[ Network
 of small no-take marine reserves reveals greater abundance and body size
 of fisheries target
-species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429625&usg=AOvVaw1FRPfUs6e7uC5Y34oASGsu)
+species.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797578723813095&usg=AOvVaw28WEnDv_MldehIbxrvaW5P)
 [PLoS
-One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429655&usg=AOvVaw2NF4K9Q7UJObFHrZ7z1QiL)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429685&usg=AOvVaw3dbrobSLkt5hRG0WmXGz4s)[14](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429715&usg=AOvVaw3ogJCHWT3WCe5DHt6eGy0g)[,
+One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797578723813174&usg=AOvVaw2RMQakauvgMV20KkhyUztW)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797578723813239&usg=AOvVaw0JiD4BTrSLLdtbaJjueTzN)[14](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797578723813304&usg=AOvVaw29D_J9MoPihWEmoadlDdbT)[,
 e0204970
-(2019).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797572409429746&usg=AOvVaw1lxutHfqNwMLNIZwE13AI6)
+(2019).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/1H8t&sa=D&source=editors&ust=1797578723813373&usg=AOvVaw0WFvLY1Pa3aBOvQNGsvt4w)
 
 9.        [Rolim, F. A., Rodrigues, P. F. C. & Gadig, O. B. F. Baited
 videos to assess semi-aquatic mammals: occurrence of the neotropical
 otter Lontra longicaudis (Carnivora: Mustelidae) in a marine coastal
 island in São Paulo, Southeast
-Brazil.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429825&usg=AOvVaw1IypNJPz69BhL-R28Za88Q)
+Brazil.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797578723813537&usg=AOvVaw3MHp_GNg5u92edbJBAuKPk)
 [Mar.
-Biodivers.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429856&usg=AOvVaw34-0OXdyQAo3jO_59-k_zo)[ (2018)
-doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429886&usg=AOvVaw3maOg5_27TjndbtkoIfvxI)[10.1007/s12526-018-0868-7](https://www.google.com/url?q=http://dx.doi.org/10.1007/s12526-018-0868-7&sa=D&source=editors&ust=1797572409429923&usg=AOvVaw13bGj4zWhg_M7dRALkhmu7)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797572409429954&usg=AOvVaw2YA2_JIA_T41COPfCmXtQD)
+Biodivers.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797578723813603&usg=AOvVaw1wCsw1_0K4w33R2f2VjGoe)[ (2018)
+doi:](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797578723813669&usg=AOvVaw3joma-kr18QzBBgPIKOeez)[10.1007/s12526-018-0868-7](https://www.google.com/url?q=http://dx.doi.org/10.1007/s12526-018-0868-7&sa=D&source=editors&ust=1797578723813741&usg=AOvVaw0uv1Wk6K3mqdoMqZlsQ59Z)[.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/pPIR&sa=D&source=editors&ust=1797578723813808&usg=AOvVaw3ER6NjnHz8uI_ph5promqc)
 
 10.        [Haberstroh, A. J., McLean, D., Holmes, T. H. & Langlois, T.
 Baited video, but not diver video, detects a greater contrast in the
 abundance of two legal-size target species between no-take and fished
-zones.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430032&usg=AOvVaw2wSZV6CPWLpZi-3zLkMz4G)
+zones.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797578723813967&usg=AOvVaw08XxLrCod5-lhc5c39co7i)
 [Mar.
-Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430070&usg=AOvVaw1oDlIncJDuvLygKroOjRH0)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430102&usg=AOvVaw3MZS8zRWFeWdZoMGhZzCcC)[169](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430133&usg=AOvVaw1kZP1iuLPBb6b8Syvvyi22)[,
-(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797572409430167&usg=AOvVaw3qGNH3i5UqQvCAkp6-3Zxw)
+Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797578723814035&usg=AOvVaw1KP6TUGzOG1S9C0EqtjP1s)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797578723814100&usg=AOvVaw20shOX7axAR6BgXAnvSr0y)[169](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797578723814164&usg=AOvVaw252piBsC9VAnpvWgUvRgAE)[,
+(2022).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/cHif&sa=D&source=editors&ust=1797578723814229&usg=AOvVaw1aVdWL-BlCfEeuWhMqBI5I)
 
 11.        [Piggott, C. V. H., Depczynski, M., Gagliano, M. & Langlois,
 T. J. Remote video methods for studying juvenile fish populations in
 challenging
-environments.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430247&usg=AOvVaw26FYPihfJQseKW1-1-mqED)
+environments.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797578723814389&usg=AOvVaw3NRL8X17CYDC2vZ0yv-FNk)
 [J. Exp. Mar. Bio.
-Ecol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430279&usg=AOvVaw1S-idIpjBl43s5qy5SozAe)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430310&usg=AOvVaw3vBiVg63UBVARfkf1qFKtZ)[532](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430340&usg=AOvVaw0dCOXUgF8ff2EqNIGQH9cd)[,
+Ecol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797578723814460&usg=AOvVaw2Wt-zf2SYbgSKPnmGH1KuA)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797578723814525&usg=AOvVaw3BDxivUN_PiLUFzsTwnzmj)[532](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797578723814589&usg=AOvVaw0P0biNk_BXU4xRWiuFpmPJ)[,
 151454
-(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797572409430372&usg=AOvVaw0-Q579_ANaSn4tNBvBH8PZ)
+(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/LrAF&sa=D&source=editors&ust=1797578723814654&usg=AOvVaw1ygNY6zz1w-47zXrXLZl3p)
 
 12.        [MacNeil, M.
-A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430444&usg=AOvVaw0TTOVFvZmsj5guhQA6maB5)
+A.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797578723814787&usg=AOvVaw1lA85LSp_47yn_YFmY2xvv)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430478&usg=AOvVaw2qfSyv1xAr4pFaPoph0uE5)[ Global
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797578723814873&usg=AOvVaw14_xCGUeLXsIKaJTPErbj4)[ Global
 status and conservation potential of reef
-sharks.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430513&usg=AOvVaw3TswrxDi74RYdiyw0bzQAH)
-[Nature](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430543&usg=AOvVaw2ld2wwss-SuBI3uP_zD5O4)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430573&usg=AOvVaw1KgLy0OdpL5YIr_8JkwVSs)[583](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430603&usg=AOvVaw3gTHMeWhO6WOvtkxYY1a0e)[,
+sharks.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797578723814944&usg=AOvVaw18nfCkA41NazmoZLCYnYpb)
+[Nature](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797578723815008&usg=AOvVaw3BG6i10od4N8EJiUu-_e58)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797578723815072&usg=AOvVaw0EDiWaug-YiaN4PdMcZTH3)[583](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797578723815144&usg=AOvVaw2Xjsj7-zQDsn_UMfuSK5jY)[,
 801–806
-(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797572409430634&usg=AOvVaw2zZrV3_a9Npy8qD4_Z37rp)
+(2020).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/uWWg&sa=D&source=editors&ust=1797578723815237&usg=AOvVaw3ZRuY0fEAHseu3o4TFEbrv)
 
 13.        [Goetze, J.
-S.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430738&usg=AOvVaw1iKqX52zRcpEJ7I2ju_LhZ)
+S.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797578723815408&usg=AOvVaw2-XDF92m7jDa0oVvBn-pfL)
 [et
-al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430772&usg=AOvVaw1JbeSM4sIDyU5p34_FCxov)[ Drivers
+al.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797578723815480&usg=AOvVaw26AW1hqr6PZ8gyFwaQncnf)[ Drivers
 of reef shark abundance and biomass in the Solomon
-Islands.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430807&usg=AOvVaw2_ofbq3BqlD0W4mlelmp9V)
+Islands.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797578723815554&usg=AOvVaw2hsyq7mh9FJy0RGj_q-Duy)
 [PLoS
-One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430837&usg=AOvVaw0Lo5DHN2I4sS6N5lweSWFS)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430867&usg=AOvVaw1hvBgOzEPcD3l0uw-Lh5r9)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430897&usg=AOvVaw2DfSGshAgG6VKzux_JhqZ3)[,
+One](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797578723815619&usg=AOvVaw2U7dkjMuLeFflo2h4U5D6U)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797578723815683&usg=AOvVaw2jK19ml1hAIX7yT27Qxi8c)[13](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797578723815747&usg=AOvVaw2L4i4yontP3VCnNbz601cL)[,
 e0200960
-(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797572409430928&usg=AOvVaw32JJntNoA_GqWP0nf1pCVO)
+(2018).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/wTym&sa=D&source=editors&ust=1797578723815817&usg=AOvVaw2oi-caRTyCCOilnJfpNy1M)
 
 14.        [Wilson, S. K., Graham, N. A. J., Pratchett, M. S., Jones, G.
 P. & Polunin, N. V. C. Multiple disturbances and the global degradation
 of coral reefs: are reef fishes at risk or
-resilient?](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431010&usg=AOvVaw33jg01p6wjRj0vMv6faXzV)
+resilient?](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797578723816014&usg=AOvVaw1XXdcL5QQNAiZfXa5Az_YF)
 [Glob. Chang.
-Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431048&usg=AOvVaw1aPUn6Zc8ljO6SNzW1j4Nx)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431083&usg=AOvVaw3EUQ62WTud_3ZA_wp8XoSk)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431117&usg=AOvVaw2fghEyxmH6K8OGr9gTau2c)[,
+Biol.](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797578723816086&usg=AOvVaw0TVARFBuN3p06l7aPgYPS0)[ ](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797578723816151&usg=AOvVaw08rnX97U-mu3XcVLeZJir6)[12](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797578723816215&usg=AOvVaw0dywVxfdkXnd7lUZWybqIb)[,
 2220–2234
-(2006).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797572409431151&usg=AOvVaw0ElsJe1O_S288MOgT3Rzdl)
+(2006).](https://www.google.com/url?q=http://paperpile.com/b/0wnItn/M1vE&sa=D&source=editors&ust=1797578723816283&usg=AOvVaw23-1xD8Fm1WoN5ame1UHwz)

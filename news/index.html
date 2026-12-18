@@ -77,6 +77,8 @@
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.0.3" id="checkem-103">CheckEM 1.0.3<a class="anchor" aria-label="anchor" href="#checkem-103"></a></h2>
 <ul><li>
+<code><a href="../reference/clean_names.html">clean_names()</a></code> now drops trailing underscores, as its documentation says. Headers ending in a bracket such as “Length (mm)” or “Consolidated (hard)” now become <code>length_mm</code> and <code>consolidated_hard</code> instead of <code>length_mm_</code> and <code>consolidated_hard_</code>. Scripts that refer to the old names need updating.</li>
+<li>
 <code><a href="../reference/add_zeros_count.html">add_zeros_count()</a></code> and <code>ga_api_all_data(include_zeros = TRUE)</code> now give <code>scientific_name</code> as “Genus species”, matching the life history tables, so <code>count_with_zeros</code> joins to <code>australia_life_history</code> without dropping the column first. The <code>length</code> output from <code><a href="../reference/ga_api_all_data.html">ga_api_all_data()</a></code> uses the same format. Zero-filling is also about five times faster, and samples with no fish no longer get an extra row with an empty species.</li>
 <li>The <code>ga_api_*</code> functions now send requests to GlobalArchive’s live address, <code>https://globalarchive.org/api/data/</code>, instead of the retiring <code>dev.globalarchive.org</code> address. Update to this version to keep downloading data from GlobalArchive once the old address is switched off.</li>
 <li>The API address is now set in one place and can be changed with <code>options(CheckEM.ga_api_base_url = ...)</code>, for example to use a test server.</li>

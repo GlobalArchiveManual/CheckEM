@@ -31,6 +31,11 @@ dat <- data.frame("NAmE1" = 1:3, "name-2" = 4:6, "nAMe.-72" = 7:9)
 # Clean the column names
 cleaned_dat <- clean_names(dat)
 
+# Closing brackets do not leave a trailing underscore: "Length (mm)" becomes "length_mm"
+clean_names(data.frame("Length (mm)" = 1, check.names = FALSE))
+#>   length_mm
+#> 1         1
+
 # Check the result
 print(cleaned_dat)
 #>   name1 name_2 name_72
