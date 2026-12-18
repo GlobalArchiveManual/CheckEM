@@ -8,7 +8,8 @@
 #' @param recursive Logical, whether to search for files recursively in subdirectories. Default is `FALSE`.
 #'
 #' @return A data frame containing all metadata from the specified files, with standardised columns 
-#' for campaignID, sample, and various other metadata details.
+#' for campaignID, sample, and various other metadata details. An error is raised if
+#' `dir` does not exist or contains no metadata files.
 #' @export
 #'
 #' @examples
@@ -35,11 +36,25 @@ read_metadata <- function(dir, method = "BRUVs", recursive = FALSE) {
       ))
   }
   
-  files <- list.files(path = dir,      
+  if (!dir.exists(dir)) {
+    stop("The directory '", dir, "' does not exist.", call. = FALSE)
+  }
+
+  files <- list.files(path = dir,
                       recursive = recursive,
                       pattern = "etadata.csv",
-                      full.names = T) 
-  
+                      full.names = T)
+
+  if (length(files) == 0) {
+    stop(
+      "No metadata files found in '", dir, "'. ",
+      "read_metadata() looks for .csv files ending in 'Metadata.csv' or 'metadata.csv'",
+      if (!recursive) " (use recursive = TRUE to also search subfolders)",
+      ".",
+      call. = FALSE
+    )
+  }
+
   dat <- data.frame()
   
   for(file in unique(files)){

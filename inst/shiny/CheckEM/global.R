@@ -102,6 +102,57 @@ clean_names <- function(dat) {
   setNames(dat, new_names)
 }
 
+# CAAB code helpers ----
+# Put CAAB codes in one format so they can be compared: remove spaces
+# (CAAB writes codes as "37 465089"), a trailing ".0" and scientific
+# notation (Excel can save 37465089 as 3.7465089E+07). Blank values become NA.
+normalise_caab_code <- function(x) {
+  x <- gsub("[[:space:]]", "", as.character(x))
+  x[x %in% c("", "NA", "NaN")] <- NA_character_
+
+  sci <- !is.na(x) & grepl("^[0-9.]+[eE][+]?[0-9]+$", x)
+  x[sci] <- format(as.numeric(x[sci]), scientific = FALSE, trim = TRUE)
+
+  sub("\\.0+$", "", x)
+}
+
+# Annotations where the uploaded CAAB code differs from the code in the
+# Australian life history list for the same family, genus and species, one row
+# per sample. Rows with no uploaded code, and species without a code in the
+# life history, are skipped. Names are compared as uploaded, before synonyms.
+find_caab_mismatches <- function(dat, lh, code_col) {
+
+  empty <- tibble::tibble(campaignid = character(), family = character(),
+                          genus = character(), species = character(),
+                          uploaded_caab_code = character(),
+                          life_history_caab_code = character(),
+                          number_of_annotations = integer())
+
+  if (is.null(dat) || nrow(dat) == 0 || !code_col %in% names(dat) ||
+      !"code" %in% names(lh)) {
+    return(empty)
+  }
+
+  lh_codes <- lh %>%
+    dplyr::distinct(family, genus, species, code) %>%
+    dplyr::mutate(life_history_caab_code = normalise_caab_code(code)) %>%
+    dplyr::filter(!is.na(life_history_caab_code)) %>%
+    dplyr::distinct(family, genus, species, life_history_caab_code)
+
+  dat %>%
+    dplyr::mutate(family = as.character(family),
+                  genus = as.character(genus),
+                  species = as.character(species),
+                  uploaded_caab_code = normalise_caab_code(.data[[code_col]])) %>%
+    dplyr::filter(!is.na(uploaded_caab_code)) %>%
+    dplyr::inner_join(lh_codes, by = c("family", "genus", "species")) %>%
+    dplyr::filter(uploaded_caab_code != life_history_caab_code) %>%
+    dplyr::mutate(dplyr::across(dplyr::any_of(c("sample", "opcode", "period")), as.character)) %>%
+    dplyr::group_by(campaignid, dplyr::across(dplyr::any_of(c("sample", "opcode", "period"))),
+                    family, genus, species, uploaded_caab_code, life_history_caab_code) %>%
+    dplyr::summarise(number_of_annotations = dplyr::n(), .groups = "drop")
+}
+
 # TODO update once I have moved the LH workflow into CHECKEM
 schema <- CheckEM::catami %>%
   #read_csv("inst/shiny/CheckEM/data/benthic-annotation-schema-forward-facing.csv", col_types = "c", na = "") %>%
