@@ -11,7 +11,7 @@ library(googlesheets4)
 
 # Manual life history corrections ----
 # Family changes in CAAB (extract of 2025-07-14) not yet in the built table
-australia_life_history <- CheckEM::australia_life_history %>%
+australia_life_history <- australia_life_history %>%
   dplyr::mutate(family = dplyr::if_else(
     genus %in% "Aulohalaelurus" & species %in% "labiosus", # CAAB 37015029
     "Atelomycteridae", family))
@@ -21,8 +21,8 @@ australia_life_history <- CheckEM::australia_life_history %>%
 # (SpecCode 13139). Values below are its best ranked study by the rules in
 # annotation-schema script 03 (TL, unsexed, n = 88, New South Wales),
 # checked on FishBase 2026-12-18.
-meuschenia_scabra <- CheckEM::australia_life_history$genus %in% "Meuschenia" &
-  CheckEM::australia_life_history$species %in% "scabra"
+meuschenia_scabra <- australia_life_history$genus %in% "Meuschenia" &
+  australia_life_history$species %in% "scabra"
 
 australia_life_history <- australia_life_history %>%
   dplyr::mutate(

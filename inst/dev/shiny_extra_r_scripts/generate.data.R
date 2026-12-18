@@ -1,6 +1,5 @@
 library(tidyverse)
 library(googlesheets4)
-library(GlobalArchive)
 # library(rgdal)
 library(sf)
 library(RCurl)
@@ -50,7 +49,7 @@ lh.aus <- left_join(lh.aus, spp.lengths) %>%
   dplyr::mutate(length_max_mm = if_else(is.na(length_max_mm), average.max, length_max_mm))
 
 classes <- lh.aus %>%
-  ga.clean.names() %>%
+  clean_names() %>%
   distinct(class, order, family, genus, species)
 
 # Expand life history for checking regions ----

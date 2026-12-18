@@ -17,3 +17,4 @@ archive
 DBCA test
 secrets
 .DS_Store
+"inst/shiny/CheckEM/data/all_data.Rdata" 

@@ -46,8 +46,11 @@ saveRDS(synonyms, "annotation-schema/data/raw/australia_fish_original-synonyms.R
 # Extra maximum sizes
 max_url <- "https://docs.google.com/spreadsheets/d/1H7EXoTlpeg48LrNVszIa8irwIAh_SqYBNqMYI1WVce8/edit?resourcekey#gid=1554913827"
 
+# names(clean_names(read_sheet(max_url, sheet = "Responses")))
+
 new_max_sizes <- read_sheet(max_url, sheet = "Responses") %>% distinct() %>%
   clean_names() %>%
+  dplyr::rename_with(~ sub("_$", "", .x)) %>%
   dplyr::rename(source = please_provide_a_link_to_reference_information_e_g_website_or_paper) %>%
   dplyr::mutate(caab_scientific = paste(genus, species, sep = " ")) %>%
   dplyr::select(caab_scientific, new_maximum_length_in_cm, type_of_length_measure, source) %>% 
