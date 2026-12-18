@@ -1169,14 +1169,14 @@ synonyms_in_count <- dplyr::left_join(complete_count, CheckEM::aus_synonyms) %>%
 message(paste(nrow(synonyms_in_count), "synonyms used in the count data"))
 ```
 
-    ## 13 synonyms used in the count data
+    ## 15 synonyms used in the count data
 
 ``` r
 
 glimpse(synonyms_in_count)
 ```
 
-    ## Rows: 13
+    ## Rows: 15
     ## Columns: 2
     ## $ `old name` <chr> "Carangidae Carangoides spp", "Dasyatidae Dasyatis brevicau…
     ## $ `new name` <chr> "Carangidae Unknown spp", "Dasyatidae Bathytoshia brevicaud…
@@ -1200,14 +1200,14 @@ synonyms_in_length <- dplyr::left_join(complete_length, CheckEM::aus_synonyms) %
 message(paste(nrow(synonyms_in_length), "synonyms used in the length data"))
 ```
 
-    ## 13 synonyms used in the length data
+    ## 15 synonyms used in the length data
 
 ``` r
 
 glimpse(synonyms_in_length)
 ```
 
-    ## Rows: 13
+    ## Rows: 15
     ## Columns: 2
     ## $ `old name` <chr> "Carangidae Carangoides spp", "Dasyatidae Dasyatis brevicau…
     ## $ `new name` <chr> "Carangidae Unknown spp", "Dasyatidae Bathytoshia brevicaud…
@@ -1387,19 +1387,19 @@ count_species_not_in_list <- complete_count %>%
 message(paste(nrow(count_species_not_in_list), "species not in chosen life history list"))
 ```
 
-    ## 11 species not in chosen life history list
+    ## 10 species not in chosen life history list
 
 ``` r
 
 glimpse(count_species_not_in_list)
 ```
 
-    ## Rows: 11
+    ## Rows: 10
     ## Columns: 4
     ## $ campaignid <chr> "2022-05_PtCloates_stereo-BRUVS", "2022-05_PtCloates_stereo…
-    ## $ family     <chr> "Lethrinidae", "Lutjanidae", "Sus", "Rhinidae", "Scaridae",…
-    ## $ genus      <chr> "Gymnocranius", "Pristipomoides", "Sus", "Rhynchobatus", "S…
-    ## $ species    <chr> "sp1", "sp1", "sus", "laevis", "sp3", "sp10", "sp1", "SUS",…
+    ## $ family     <chr> "Lethrinidae", "Lutjanidae", "Sus", "Scaridae", "Carangidae…
+    ## $ genus      <chr> "Gymnocranius", "Pristipomoides", "Sus", "Scarus", "Unknown…
+    ## $ species    <chr> "sp1", "sp1", "sus", "sp3", "sp10", "sp1", "SUS", "sp1", "s…
 
 #### Species in the length data that are not listed
 
@@ -1422,19 +1422,19 @@ length_species_not_in_list <- complete_length %>%
 message(paste(nrow(length_species_not_in_list), "species not in chosen life history list"))
 ```
 
-    ## 12 species not in chosen life history list
+    ## 11 species not in chosen life history list
 
 ``` r
 
 glimpse(length_species_not_in_list)
 ```
 
-    ## Rows: 12
+    ## Rows: 11
     ## Columns: 4
     ## $ campaignid <chr> "2022-05_PtCloates_stereo-BRUVS", "2022-05_PtCloates_stereo…
-    ## $ family     <chr> "Lethrinidae", "Lutjanidae", "Sus", "Rhinidae", "Scaridae",…
-    ## $ genus      <chr> "Gymnocranius", "Pristipomoides", "Sus", "Rhynchobatus", "S…
-    ## $ species    <chr> "sp1", "sp1", "sus", "laevis", "sp3", "sp10", "sp1", "SUS",…
+    ## $ family     <chr> "Lethrinidae", "Lutjanidae", "Sus", "Scaridae", "Carangidae…
+    ## $ genus      <chr> "Gymnocranius", "Pristipomoides", "Sus", "Scarus", "Unknown…
+    ## $ species    <chr> "sp1", "sp1", "sus", "sp3", "sp10", "sp1", "SUS", "sp1", "s…
 
 ### Length measurements smaller or bigger than the fishbase minimum and maximums
 
@@ -1505,14 +1505,14 @@ glimpse(too_small)
 message(paste(nrow(too_big), "lengths are too big"))
 ```
 
-    ## 488 lengths are too big
+    ## 490 lengths are too big
 
 ``` r
 
 glimpse(too_big)
 ```
 
-    ## Rows: 488
+    ## Rows: 490
     ## Columns: 11
     ## $ campaignid        <chr> "2022-05_PtCloates_stereo-BRUVS", "2022-05_PtCloates…
     ## $ family            <chr> "Balistidae", "Balistidae", "Balistidae", "Carangida…

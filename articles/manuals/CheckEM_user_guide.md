@@ -206,7 +206,7 @@ EventMeasure
 
 - A commonly used software for logging and reporting events occurring in
   digital underwater imagery. Available from
-  [www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/&sa=D&source=editors&ust=1797565184070371&usg=AOvVaw3Co4UcD8enrAWkg_CsCpGk)
+  [www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/&sa=D&source=editors&ust=1797566520333235&usg=AOvVaw0ii44O7oXL-NVGY0qTifwS)
 
 Floating point number
 
@@ -224,7 +224,7 @@ GlobalArchive
 - An online repository of ecological data and science communications. A
   platform for users to store and share ecological datasets and
   synthesis products. Accessed via
-  [globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797565184070991&usg=AOvVaw2bAWyGHL2nNz4HYD_Bn2pK)
+  [globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797566520333633&usg=AOvVaw36Px_LjASLWnhMQ1uU0LUT)
 
 Integer
 
@@ -283,7 +283,7 @@ Stage
 CheckEM is an open-source web based application which provides quality
 control assessments on metadata and image annotations of fish
 stereo-imagery. It is available at
-[marine-ecology.shinyapps.io/CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797565184073035&usg=AOvVaw2pS-qx8veKXwKhJUtvwkP2).
+[marine-ecology.shinyapps.io/CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797566520335120&usg=AOvVaw27x0yguWD1r-2CtRSpTRQH).
 The application can assess a range of sampling methods and annotation
 data formats for common inaccuracies made whilst annotating stereo
 imagery. CheckEM creates interactive plots and tables in a graphical
@@ -303,7 +303,7 @@ imagery and annotations. This ensures that the link between the raw
 annotations and the data exported is maintained.
 
 A video summarising this user guide is available on
-[vimeo](https://www.google.com/url?q=https://vimeo.com/873182345&sa=D&source=editors&ust=1797565184073486&usg=AOvVaw0NU8wHOYUOYXbVi6NMfd8V) and
+[vimeo](https://www.google.com/url?q=https://vimeo.com/873182345&sa=D&source=editors&ust=1797566520335424&usg=AOvVaw0-rKJ1u2cHbZVpT305_kal) and
 walks you through all steps of preparing data, uploading data and
 downloading data.
 
@@ -315,7 +315,7 @@ CheckEM. Because the manual uses links within the document and to
 external websites it is best used in electronic form. This manual can be
 accessed through the User guide tab on CheckEM or through the PDF
 download or online on the R package documentation website
-[here](https://www.google.com/url?q=http://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797565184073829&usg=AOvVaw2xktMqjbrOwqxtys9scoPH).
+[here](https://www.google.com/url?q=http://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797566520335691&usg=AOvVaw0API0daYpwc7gRcgFcF2V4).
 
 ## Version Information
 
@@ -348,7 +348,7 @@ field is maintained in a shareable, online spreadsheet (e.g.
 GoogleSheets or OneDrive) so multiple annotators can fill out the extra
 columns whilst they are annotating, an example google sheet version of a
 template sample metadata spreadsheet is available
-[here](https://www.google.com/url?q=https://docs.google.com/spreadsheets/d/1Cu11abZmN5NgRA9HSOPZMLhzvaUHAuCnU8iVs6yU_HA/edit?usp%3Dsharing&sa=D&source=editors&ust=1797565184074768&usg=AOvVaw1FFDejm9__agN4PY7s4lS-).
+[here](https://www.google.com/url?q=https://docs.google.com/spreadsheets/d/1Cu11abZmN5NgRA9HSOPZMLhzvaUHAuCnU8iVs6yU_HA/edit?usp%3Dsharing&sa=D&source=editors&ust=1797566520336329&usg=AOvVaw10z8OzmuRlnenq3aByqzu9).
 
 ### Defining a sample
 
@@ -406,7 +406,7 @@ annotations.
 The required and optional columns to be included in the sample metadata
 are listed in [Table 1.](#h.fh6r703cg36v) These are the same columns
 required by
-[GlobalArchive](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797565184077356&usg=AOvVaw0Mo8Jhxd05CnU1aAkMOhWX).
+[GlobalArchive](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797566520338742&usg=AOvVaw0f4hzX6YCWiS1dwtXQCHOI).
 If you are missing any required columns CheckEM will add the columns but
 they will be blank and you will receive an error message (as shown in
 [Figure 1](#h.7duqbkupnwcg)). Any errors in the metadata should be fixed
@@ -415,8 +415,8 @@ can be added to the end of the sample metadata as required. An example
 of a stereo-BRUV sample metadata file is given in [Table
 2](#h.sw171m2ivdbp) and a google sheet version with examples for a
 stereo-BRUV, stereo drop camera and stereo-DOV are available
-[here](https://www.google.com/url?q=https://docs.google.com/spreadsheets/u/0/d/1BQbWKHUYnED91CrRS2f5wYNElTUBd4yl-4uWURZzW-A/edit&sa=D&source=editors&ust=1797565184077767&usg=AOvVaw3IpETkniAnsc8tmJdsG3O4).  
-![](https://docs.google.com/docs-images-rt/AIpPl2Bpf6J2thdLCtsxW1PnRP8N9CLclZ1Be8QHVWC0-a9B_osPHde_-7BxLF7t76dH-1JagYrsQwpiTnUMVCtAydGfO6Yeqxc0-2AXqCplplLN3Z8uI4Plbt_AMY4eXnAMVerwSRLpejrVXApHwbUa=s2048)  
+[here](https://www.google.com/url?q=https://docs.google.com/spreadsheets/u/0/d/1BQbWKHUYnED91CrRS2f5wYNElTUBd4yl-4uWURZzW-A/edit&sa=D&source=editors&ust=1797566520338941&usg=AOvVaw3RUGcLGc8L_3Q87BxkQMnm).  
+![](https://docs.google.com/docs-images-rt/AIpPl2DmejKDz-UCr6e0P2o3Ymw1xvQzZVJAAq4Yn8CAjlznSErJbdM5xbJMvMR4lrr65HuWl_3YiCYImjwShbACO4vbeiCvvFScji9Z7oLMGTjebTSGGhNS4uUnUtstFh3E_SVGOpdx0ZLRt2_IV9xw=s2048)  
 ![](https://docs.google.com/docs-images-rt/AIpPl2B7cpbVMZcSZaFsO9a9zFzoVEYXWOQi9qLSmNVR_u86NdKzHFSdfBnncHApghsugKRG8VFA3gwQmaBS0G66wBXPaQxcw7ycxohl37EFfeY8cWVdiGkSWCILUI7ky7Op5rIaIwsRxwqrLCbWkg=s2048)
 
 ###### Figure 1. Example of errors in sample metadata. 
@@ -428,11 +428,11 @@ These should be fixed before continuing.
 - We recommended using the sample metadata template for new Campaigns to
   reduce data manipulation and re-formatting before uploading to CheckEM
   and
-  [GlobalArchive](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797565184078452&usg=AOvVaw2-VOIdvMMYeIZYXKaFungw).
+  [GlobalArchive](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797566520339266&usg=AOvVaw3VP-ayWfRjH-9Dhv_IMBN9).
 
 - If your longitude and latitude are not in the required format use a
   batch converter tool such as:
-  [www.earthpoint.us](https://www.google.com/url?q=http://www.earthpoint.us&sa=D&source=editors&ust=1797565184078709&usg=AOvVaw2q6FcR-RLUmIs6WNXdmRxl).
+  [www.earthpoint.us](https://www.google.com/url?q=http://www.earthpoint.us&sa=D&source=editors&ust=1797566520339385&usg=AOvVaw11lQ76exT-401OAfxK7sK_).
   A free account can be requested if it is for educational purposes.
 
 &nbsp;
@@ -526,7 +526,7 @@ outputs to.
   same as the CampaignID prefix of the metadata file ([Figure
   3](#h.9tv7fgjdqsx4)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2B_QKDeF8oQyqjb0muRvY66gjCp5XSt8-T9_05bDnCMVkRgw5kS-lNsLAb2JBXpnb9xT5IJNWVIt6wxEvtCVpT2AaCe8WIzz5bg02MWlpBEGonnIXSMaXYjjwO0D8ZqSTYQmCy4es5rKwxL6VDMN4tZgxo5UP1ef1Wiz68=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DkXIAl7Pc73f6v_YsRhcfGtMrzuCH3Ii5Ft5Svx6K-K-NkXeH3oTV9r59_PL7uZR5-Q0TF81WKcM05Dtee89ar_00HJ0G7MeSpEOuq9LLocOJqN6_BDw-ilgDHMVxJ4Cxj7rUUU5S4b_behGPqaiNkQTSB3V0uGFY7rJs=s2048)
 
 ###### Figure 3. Example settings to export database output from EventMeasure. 
 
@@ -620,7 +620,7 @@ applications memory. All uploaded data remains the property of the user.
 ## How to upload
 
 - Navigate to
-  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797565184141188&usg=AOvVaw3EtVGuD_q1924EK3yfI7YI).
+  [CheckEM](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797566520374369&usg=AOvVaw2MJ8dzZx1WsDy1CdIJe0Yd).
   We recommend using Google Chrome.
 
 ### Setting the format of uploads
@@ -690,10 +690,10 @@ applications memory. All uploaded data remains the property of the user.
   list based on fishbase and the World Register of Marine Species
   (WoRMS). The Australian list uses the CAAB distributions but at
   [Australia’s marine
-  bioregion](https://www.google.com/url?q=https://www.imosoceanreport.org.au/australias-oceans/&sa=D&source=editors&ust=1797565184143717&usg=AOvVaw1jGK3dlOQ89QJpdPkUSJ_d) scale,
+  bioregion](https://www.google.com/url?q=https://www.imosoceanreport.org.au/australias-oceans/&sa=D&source=editors&ust=1797566520375898&usg=AOvVaw0ILJI17KJ_5UmjvdrnRqyy) scale,
   the global list uses the fishbase distributions at the [Food and
   Agriculture Organisation of the United Nations Major Fishing
-  Areas](https://www.google.com/url?q=https://www.fao.org/fishery/en/area/search&sa=D&source=editors&ust=1797565184143835&usg=AOvVaw0WPbhZPNsM0aekzYPb9L8Z) scale.
+  Areas](https://www.google.com/url?q=https://www.fao.org/fishery/en/area/search&sa=D&source=editors&ust=1797566520376000&usg=AOvVaw3n0CW7x6LEnbFmBL6Fqszn) scale.
 - Marine region for your data: Once you have chosen if you want to use
   the Australian or Global marine regions, you need to choose if you
   require one marine region per campaign or a marine region per sample.
@@ -756,7 +756,7 @@ information can be downloaded by clicking the Download as csv button (or
 [download all errors](#h.syon0cvqjqe1) at once on the Download data and
 QC score tab).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AO-vRbhaq9gsRmMPhIvKUHhObMTqdS77Lwv9Ca_cg-fkMZL3f_xzD4qSdJ-vTgGewvQ1JkNa7S8WCqCnSGHqRbmexZPBkgDiZeo4ny8sRmBqRUIvbN_q1O6Xny10Zwh0vt0jluOcslgHGP0MbwO6CpcM3XFahXyxVR=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BV6eqVHtSev_7_q-lmOYiR8Lky5FQEV0bonTjjAACMMOlU1WeeyEf8ufGfI-sKqMCWMstyOvkP8oEc_0UVVSwwoDGMqCOFPfuBsnHYyyyyOipLtpKvrV1faIbPcVncWArNrOIJpaeA0EnKM-vZ5YBfQxKZGlAYJwTH=s2048)
 
 ###### Figure 9. Example of more detail that is shown when clicking a QC assessment box.
 
@@ -792,7 +792,7 @@ National Park (IUCN II), Multiple Use (IUCN VI) etc.).
 In this example a stereo-BRUvs campaign that used periods to define the
 sampling duration was uploaded using EventMeasure database outputs.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BjSkpk4yEWOFmSHIkLqrZZ7EX_zTMpD5c8PZR4PP6Wqtg-Pa2Fq9eKPiDvFTVR9LhgpF4XWsQY1czVs94Zgx6ow6MvPtbmcp-mTcPqBihj1oAQRP2EuytK4Mez6k5cQTz98ZPM0HVx2WgOkOVuLV-HpLWccCqIqs0ZiJk=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2DVn0gIyedcgQAcNMPZeQ02hkygbdoTZ_j9SjZbyRdUoIc-_VywC4lr8PrvbJYf3lTLH9jmGVGfcvXMGDGqWbdSpbcUqUNA_Rs2NqzbeR1Nfa61AZ1Y9Qq80rE8T-pu2OA2OgjYl9MyeLM0KIZ-FgfjJ_dtlVATE9_CYAk=s2048)
 
 ###### Figure 11. Screenshot from the Check Metadata & periods tab of a map.
 
@@ -869,14 +869,14 @@ The species dropdown will also update the two box plots showing the
 length for each status (taken from the sample metadata) and zone (from
 the spatial zoning chosen on the upload tab).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CTbQe4nmi7esNYd09zKEAz4ACgSLwNLPBAuvZ-4JXmLl67AkW26RsPmRuMvCbIVPMT8ZTpcpjgOKCfyheKDTl6pWvo7YPN-_hj6LWP6lDxZJM2WAeyYha9DlhFKyesxHlRi9WgY_i3QIdYuQoT=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CDwiKX_3PGBH_LOTBj205rzkQ64Z4ltrNADde_0pH8nge8LFTfJ-aIKWc1L9MPLTTU95ca7B4rTCMJgNunvAUIavZECClxjuVmm1RPBzn7XNaUWmdJBWgYKuBeaBnD1vDgqEEydjndXR2yUyAa=s2048)
 
 ###### Figure 14. Screenshot from the Check Length & 3D points tab showing the QC assessments.
 
 In this example a stereo-BRUvs campaign was uploaded using EventMeasure
 database outputs.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2A0mi4JQEW58JYFZLW0soHNmqYUXjE7FvdAP3qJ4KT8irWBgkZ91e0OtpHZUNf7974O02wAgUs6XSiy3h2aJtcfv3RxB4CdUJrrTdAm24NnHp649AhmkVfNisidajQqVTmqVx_6kC1Yl0YQkjK3-Sdao_YcB1sgHKiPa3A=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2A3u13EGwy3dtOtjs7HH8dl_gFH5uzevZ0LE4cLrL7UvS1UQp4kmghh1wPwc95PgGAW7642bNv_Oq6CXBCmIdOh4PuNfj1oiGowk4-2uMMAou0sNFwMSq3MBlxz1dGNwUEvO1GlCQaAw5WRxRXDTMC-Sg_FgnWCuEHZ5XQ=s2048)
 
 ###### Figure 15. Screenshot from the Check Length & 3D points tab showing an example length histogram.
 
@@ -888,7 +888,7 @@ database outputs.
 
 We recommend the [length measurement procedures outlined in the field
 and video annotation guide for
-stereo-BRUVs](https://www.google.com/url?q=https://benthic-bruvs-field-manual.github.io/image-annotations%23body-size-measurements&sa=D&source=editors&ust=1797565184192993&usg=AOvVaw3UhFmK5bdmuEfPPxFm1qsn) for
+stereo-BRUVs](https://www.google.com/url?q=https://benthic-bruvs-field-manual.github.io/image-annotations%23body-size-measurements&sa=D&source=editors&ust=1797566520401012&usg=AOvVaw0bQ5TWyVYh8KWZxsP32mjR) for
 all stereo-video methods where MaxN is used. The guide outlines that if
 fish cannot be measured, a 3D point measurement may be used for
 annotation, which records the 3D location of the fish to ensure it is
@@ -923,7 +923,7 @@ represents individuals in the MaxN that were not measured. A \* denotes
 a sample where the sum of the length measurements and 3D points is
 greater than the MaxN. If you are following the [length measurement
 procedures outlined in the field and video annotation guide for
-stereo-BRUVs](https://www.google.com/url?q=https://benthic-bruvs-field-manual.github.io/image-annotations%23body-size-measurements&sa=D&source=editors&ust=1797565184193808&usg=AOvVaw1cdsw4KREd3AdZxJ_QE1Rl) these
+stereo-BRUVs](https://www.google.com/url?q=https://benthic-bruvs-field-manual.github.io/image-annotations%23body-size-measurements&sa=D&source=editors&ust=1797566520401511&usg=AOvVaw2DQX_BzdgO9W6DKbbHMW1o) these
 any MaxNs that haven’t been measured should be, and any excess
 measurements should be removed.  A similar plot displaying the same data
 but as a proportion is displayed to easily compare if there are any
@@ -963,7 +963,7 @@ Once you are ready to download a report of all the ‘errors’ (or the
 final ‘cleaned’ data), add a project name ([Figure
 19](#h.vvgvj7apac6b)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2B-pITYPsY2rJP08HY9y2SZQTg-n19g__MwO_sZ7B8LFNqxb9LopVEUb9oF7iZBTrYQiae2jF0xRJJN1ib187j-qjjtmzduh9FF8VQNtMVlDZD2HqHVNEuii5Q2al9RC6NhYMuNOvVOYdkHNMoOPkpjh1Up7tJ7blEE=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2CMLVtZMw3da5_tsyNdXix42V1SAxbGAGf6OOUSHeBr7XQCcEhcyVwL374m151ipTI1wTO7RbMJtj5cwHrg8S7bj_MNF9JssT7t0Y2-8DDALd5Nw7SXqyn_WxKjmj7FrekklmIkV11KXaKMxS1tpzGYBN7eVI3TmvHG=s2048)
 
 ###### Figure 19. Adding a project name.
 
@@ -1010,7 +1010,7 @@ metadata file will be downloaded as a separate csv file.
 Clicking the Download all files button will download a zip file
 containing files for each campaign that was uploaded.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AxRR_Rt7FMJW4Z3_BZewAJV-PUtokmR4oqnUA3V6Y0A6HmffaoNUsxlrOodUlqpZqsiQbogSeoPMxRFqsAYnAUNIRcG2iyBsnpcLLXp6oveVMKrvxncCfymTWYX5TxsYlSeYaOkFCTQnxsr03dyO7Z4O-MhSo9x-5c64A=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BGt14XxzqursPwp-QVEUUgjucO7p9iCrXCacG5vNMfFhnfjasrEJg9D4oKHQrKiIpuSYirTsW35vHdFe5YYORunjC-QAvsSTvsWcTCkl0_KfpN11E_jeZjuOCzbgaYS5eEXeW9eOe_ReKPRh4VwtCyCvhS0wnoI2FVrsc=s2048)
 
 ###### Figure 21. Setting the errors to remove from the final downloaded data.
 
@@ -1040,7 +1040,7 @@ important. The five scores are defined below:
   datasets together to analyse patterns in depth, no-take status or
   locations.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AJJcu_j79tuIxv0xd95eFLXsHKml38cLk5aojlQ-XQHI-4DYHSHqa5iW_HBHKuXUSVkVJcs54ZOlp9Z98a_pq9zEZRtwwNUs7Y_xSMHoSJSW2tl79KnB5aVi7Aqf7G6wSabP-KKlTsJKkt4AuEDpmMMdB6s-QE3TKgTt0=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BPze-2IX1MBqgU76rr1EmuuCKiygmjpe1eIH0a-UDEeorMIEp-6ohzezIk-75CpFo26Pkj0HhetLOVqkYjz0Kssau1ptX9FXa-NL_ttpSXyb3I6dDjjMcm-bAH8acSIpteEDaTgoFstIColNnnkuGCHOxbiuAf5bINAno=s2048)
 
 - The Count vs. length score indicates if the MaxNs are equal to the
   number of length measurements + number of 3D point measurements. A
@@ -1101,7 +1101,7 @@ sample metadata (light blue segment). In example B, 99.66% of samples in
 the length data have a match in the sample metadata. The solid light
 blue line represents the score users should aim for.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DWJoB7VFrgL-AD42t0962he1BoLqDE-taUHE7tkLeBNi6O0U8BicuV0u6FbzNM-sHPu6GhGatGn625fz9PeINsYyq9KDHj9hm3w1-4zkFXFz0pbJQA2YuHSf5R0UGby4TiHcPoWBR-b1fSRqmLTtvT67C16S_g1YHM9FE=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BfHbVkRiyWwEWraDfr-rNyVpw7CBVxSvjtDFgnXZTDCTWr-8eOvoGCaZI9pRtvJtcQkbHJp5gLtwKmIG8BC34Ro8Eo01BIlio0ASa4GbAyOOIGX4ZszJ6NoLQFIRMUQCh1r8WzHAHnBDsmKcej3zTTYPmdz5w3JZXHnME=s2048)
 
 ###### Figure 22. Example Quality Control Score plots.
 
@@ -1113,12 +1113,12 @@ that quality control assessment.
 
 CheckEM uses maximum lengths for fish species from FishBase, sometimes
 this length is smaller than that listed on [Fishes of
-Australia](https://www.google.com/url?q=https://fishesofaustralia.net.au/&sa=D&source=editors&ust=1797565184202874&usg=AOvVaw3omC7s2zFQkSscC7236hxT) or
+Australia](https://www.google.com/url?q=https://fishesofaustralia.net.au/&sa=D&source=editors&ust=1797566520407152&usg=AOvVaw1r2lmL690SiQpZDETrHciy) or
 other reputable sources. A google form is hosted in CheckEM to collect
 information on maximum lengths that are greater than those on FishBase.
 The form is available through the CheckEM tab Exit maximum lengths or
 through [this
-link](https://www.google.com/url?q=https://docs.google.com/forms/d/e/1FAIpQLSfDIxlLuxzdsXgWtdp6YI8s_LxpFLANnSHDnk9Io5USOyKGrQ/viewform&sa=D&source=editors&ust=1797565184203065&usg=AOvVaw3OVwgsR5t-8W8mZQsnYuWn).
+link](https://www.google.com/url?q=https://docs.google.com/forms/d/e/1FAIpQLSfDIxlLuxzdsXgWtdp6YI8s_LxpFLANnSHDnk9Io5USOyKGrQ/viewform&sa=D&source=editors&ust=1797566520407301&usg=AOvVaw0oES32eSTHUxF-IPOXWbKM).
 To fill out the form you will need the Family, Genus and Species of the
 fish species to update, the new maximum length (in centimetres), the
 type of length measure (e.g. Total Length or Fork Length) and a link to
@@ -1126,7 +1126,7 @@ the source material ([Figure 23](#h.v640ezri2eb0)). Any maximum lengths
 submitted will not be immediately reflected in CheckEM and will go
 through a verification process.
 
-###### Figure 23. The form to edit species maximum lengths.![](https://docs.google.com/docs-images-rt/AIpPl2BVR67JCRjHxH6d8gSqFy7v1ufgzEFhc3mEBgLvA6LGCKVY0T3H5SOox-CoNkQ6JNUIlJqwFbhEpEP4-eqpRa_38PI1V25wF0C_WoFNdyeep5uxOxC2RkwxeseqRKDUOH0XQcVb1blCfYvRKJ8JvdDwYQaD3EmYbWY-6Wk=s2048)
+###### Figure 23. The form to edit species maximum lengths.![](https://docs.google.com/docs-images-rt/AIpPl2BZCh0h5_39cAgI1eZwC7OwdSh64hZQzruwl2oKsrdudYYhcOwZQsr0Sgd8CxcGXFnaCX_8czOW7mkC7o8NYQ1xYwhtFujEouK7Tdpt9oT39k-_vd7SXFQ5X2gfPlsviwv2TDrf0HlENQ6h7qhj-x_Mp1J_X1enlUouAOA=s2048)
 
 # Feedback
 
@@ -1134,7 +1134,7 @@ Our development process has been heavily influenced by user feedback. We
 strongly encourage and incorporate feedback on CheckEM, a feedback form
 is available on the Feedback tab in CheckEM ([Figure
 24](#h.450i5gf5cbf6)) or through this
-[link](https://www.google.com/url?q=https://forms.gle/vMjymdYaEpMDvUYM8&sa=D&source=editors&ust=1797565184203549&usg=AOvVaw0yzMTvN386WyYpEZ03Wvem).
+[link](https://www.google.com/url?q=https://forms.gle/vMjymdYaEpMDvUYM8&sa=D&source=editors&ust=1797566520407584&usg=AOvVaw0qMdaorBsig8WJgKD5kmsO).
 
 ![](https://docs.google.com/docs-images-rt/AIpPl2AHqXS8CaEryOY0LGzZDfkkcECD7cH-JNCdT-dLKqXxGUHhJRaDBTNIRL80Rg0bDv1wSou96EwDZCwyYjSaMsyUYtWHTZ84ICjP_0o9KH_ovLeWYS37U0NGtYRGNBxBkPUs3cAlP6oJhaYi3w57vys9GrKjs4QJ6-tbX0k=s2048)
 
