@@ -1,13 +1,26 @@
 # Changelog
 
-## CheckEM 1.0.3
+## CheckEM 1.0.4
 
+- The app’s life history data (`all_data.Rdata`) is now downloaded from
+  the `v1.0.4` release, which includes the rebuilt Australian life
+  history and max lengths from the proposals form.
 - [`clean_names()`](https://globalarchivemanual.github.io/CheckEM/reference/clean_names.md)
   now drops trailing underscores, as its documentation says. Headers
   ending in a bracket such as “Length (mm)” or “Consolidated (hard)” now
   become `length_mm` and `consolidated_hard` instead of `length_mm_` and
   `consolidated_hard_`. Scripts that refer to the old names need
   updating.
+- “Create and check mass” no longer drops species that have lengths but
+  no species length-weight (all “spp”, and species such as Meuschenia
+  scabra). They now use the genus average, then the family average. The
+  mass tabs show where each species’ length-weight comes from, and flag
+  species with none.
+- Meuschenia scabra now has FishBase length-weight values and a max
+  length of 32 cm TL.
+
+## CheckEM 1.0.3
+
 - [`add_zeros_count()`](https://globalarchivemanual.github.io/CheckEM/reference/add_zeros_count.md)
   and `ga_api_all_data(include_zeros = TRUE)` now give `scientific_name`
   as “Genus species”, matching the life history tables, so

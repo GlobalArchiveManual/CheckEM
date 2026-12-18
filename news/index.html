@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">CheckEM</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.3</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.4</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -75,15 +75,22 @@
     </div>
 
     <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.0.4" id="checkem-104">CheckEM 1.0.4<a class="anchor" aria-label="anchor" href="#checkem-104"></a></h2>
+<ul><li>The app’s life history data (<code>all_data.Rdata</code>) is now downloaded from the <code>v1.0.4</code> release, which includes the rebuilt Australian life history and max lengths from the proposals form.</li>
+<li>
+<code><a href="../reference/clean_names.html">clean_names()</a></code> now drops trailing underscores, as its documentation says. Headers ending in a bracket such as “Length (mm)” or “Consolidated (hard)” now become <code>length_mm</code> and <code>consolidated_hard</code> instead of <code>length_mm_</code> and <code>consolidated_hard_</code>. Scripts that refer to the old names need updating.</li>
+<li>“Create and check mass” no longer drops species that have lengths but no species length-weight (all “spp”, and species such as Meuschenia scabra). They now use the genus average, then the family average. The mass tabs show where each species’ length-weight comes from, and flag species with none.</li>
+<li>Meuschenia scabra now has FishBase length-weight values and a max length of 32 cm TL.</li>
+</ul></div>
+    <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.0.3" id="checkem-103">CheckEM 1.0.3<a class="anchor" aria-label="anchor" href="#checkem-103"></a></h2>
 <ul><li>
-<code><a href="../reference/clean_names.html">clean_names()</a></code> now drops trailing underscores, as its documentation says. Headers ending in a bracket such as “Length (mm)” or “Consolidated (hard)” now become <code>length_mm</code> and <code>consolidated_hard</code> instead of <code>length_mm_</code> and <code>consolidated_hard_</code>. Scripts that refer to the old names need updating.</li>
-<li>
 <code><a href="../reference/add_zeros_count.html">add_zeros_count()</a></code> and <code>ga_api_all_data(include_zeros = TRUE)</code> now give <code>scientific_name</code> as “Genus species”, matching the life history tables, so <code>count_with_zeros</code> joins to <code>australia_life_history</code> without dropping the column first. The <code>length</code> output from <code><a href="../reference/ga_api_all_data.html">ga_api_all_data()</a></code> uses the same format. Zero-filling is also about five times faster, and samples with no fish no longer get an extra row with an empty species.</li>
 <li>The <code>ga_api_*</code> functions now send requests to GlobalArchive’s live address, <code>https://globalarchive.org/api/data/</code>, instead of the retiring <code>dev.globalarchive.org</code> address. Update to this version to keep downloading data from GlobalArchive once the old address is switched off.</li>
 <li>The API address is now set in one place and can be changed with <code>options(CheckEM.ga_api_base_url = ...)</code>, for example to use a test server.</li>
 </ul></div>
-  </main></div>
+  </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
+    </nav></aside></div>
 
 
     <footer><div class="pkgdown-footer-left">

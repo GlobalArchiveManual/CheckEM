@@ -234,19 +234,19 @@ abundance and length of fish assemblages. A standard operating procedure
 for collecting stereo-BRUV imagery was published in 2020 (Langlois et
 al., 2020). The field manual describes the standard system design and
 field procedures and  is available online at
-[besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189](https://www.google.com/url?q=https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189&sa=D&source=editors&ust=1797581948880453&usg=AOvVaw2mmIExDYFZ1GXxgQc0d0cF).
+[besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189](https://www.google.com/url?q=https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189&sa=D&source=editors&ust=1797582283902447&usg=AOvVaw3O0yP9dD6XUK4yW0o_f9vu).
 
 This document was prepared as a standard means of attaining count and
 length metrics from stereo-BRUV imagery using the EventMeasure software.
 The outputs from EventMeasure are compatible with the CheckEM quality
 control [r
-package](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/&sa=D&source=editors&ust=1797581948880620&usg=AOvVaw0zo9M7wpx4aPVOtR_CLPbA) and
+package](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/&sa=D&source=editors&ust=1797582283902758&usg=AOvVaw3tDtVsZpf-iKp6HbCmLH_y) and
 [shiny
-app](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797581948880674&usg=AOvVaw3Bm_Fm1qrQmIUMVblHpNG8),
+app](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797582283902851&usg=AOvVaw0EsFXqz6xe9NJgeLfHibmT),
 which allows stereo-video users to rapidly and effectively quality
 control their data. The exports from EventMeasure are also compatible
 with the data repository GlobalArchive
-([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797581948880726&usg=AOvVaw1HIdq0lMpKZFf75Ar88vi3)).
+([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797582283902947&usg=AOvVaw3VnfDei9WvBMb4JH3ReeUA)).
 
 ## Using this manual
 
@@ -269,7 +269,7 @@ field of view.
 
 We suggest keeping a version of the sample metadata (See the [CheckEM
 user
-guide](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797581948881082&usg=AOvVaw2RUHA9tQHr9WCD1wwhXBVT) for
+guide](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797582283903626&usg=AOvVaw1gkxOzG6IcBM03SuQWz8Gd) for
 a description of the sample metadata and required column names and
 formats) on an online spreadsheet (e.g. Google Sheets, Onedrive), so
 multiple analysts can edit at the same time. From the sample metadata
@@ -284,11 +284,11 @@ videos are currently being analysed.
 2.  ## Opening EventMeasure
 
 You can download the EventMeasure software from
-[www.seagis.com.au/download](https://www.google.com/url?q=https://www.seagis.com.au/download.php&sa=D&source=editors&ust=1797581948881374&usg=AOvVaw2gPHvvHayA8hCrqTnoc1PZ) You
+[www.seagis.com.au/download](https://www.google.com/url?q=https://www.seagis.com.au/download.php&sa=D&source=editors&ust=1797582283904206&usg=AOvVaw2fdyYKexdrWTZ6vwieUZwQ) You
 will require a software license to use EventMeasure. The keys associated
 with your software license will typically be stored on a USB available
 from
-[www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/index.html%23home&sa=D&source=editors&ust=1797581948881448&usg=AOvVaw0oxiFsB1qMuUR_A0jJZzsh).
+[www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/index.html%23home&sa=D&source=editors&ust=1797582283904348&usg=AOvVaw2BwxtepffL8gsASc4DCWpX).
 Ensure this USB is plugged into your device before opening the software.
 If successful, your screen should look like [Fig. 2](#h.4804dp3csd6i).
 
@@ -301,7 +301,7 @@ If successful, your screen should look like [Fig. 2](#h.4804dp3csd6i).
 Select Measurement \> New measurement file, following the steps in [Fig.
 3](#h.9b6fwkwj2xq0).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BYPc76JKRgDYn67f8bwzEP6J6tkJZMBO07vunOpxCca1-yrH1O--6F4P4sS5XCoSGGApHRIRJNuTJB3ATRPFSi_z5Y_Bfy3ayC0PGLnX2Wb7sH7PI9sXEotx1ZNnsQeQvVl8jDIGqIa3dC_S08Ue5kGqmHCp9rcvzs=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2DGdjXWieXXbf7ywUvRQNp2nkzGljflB9fcdQRdQC5h-v1grBlRokeoWXnudDdtOsJ0fqtDb9VKUsVT14stvaDnbpf-UQ7YqWiUoESfK2WSdtSPmmKydYhire5DzMu_YXphsNzlVUmK3zSvx1nTtNVwUrFCfce4PBL1lgI=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BYPc76JKRgDYn67f8bwzEP6J6tkJZMBO07vunOpxCca1-yrH1O--6F4P4sS5XCoSGGApHRIRJNuTJB3ATRPFSi_z5Y_Bfy3ayC0PGLnX2Wb7sH7PI9sXEotx1ZNnsQeQvVl8jDIGqIa3dC_S08Ue5kGqmHCp9rcvzs=s2048)![](https://docs.google.com/docs-images-rt/AIpPl2Dwmyh_Xvr4P2HMTiygLBgh3VUQC3A9xdz3whnjvRlEYrEanFuSRFYq45bCIcILzxDq11t3PPGvFLsFGdwWrzw3R4eM93K2gDxf1dfpABjaahB0iVVIBYT91WR3l3RMUwrmAmm466OajYJifC83belbDBq16SG9eDcQYRo=s2048)
 
 ##### Figure 3. Opening a new measurement file. Top panel shows how to open a new measurement file whilst the lower panel is the resulting data box that will open if the new measurement file is successful. 
 
@@ -341,7 +341,7 @@ but the first file from the left camera (this was loaded in the previous
 step). Open them and then select OK on the Movie sequence configuration
 screen ([Fig. 6](#h.ej59p1dbuzxs)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2CoGThSCPOlN4-eqodgLqczdGDhF0YSO9WM9qA6uPa_yjHgxNjCJVdonjK7z5l3I3V0YZJ-scISMc9UvxDqI5pZ81Df-N9DzjHK6aKR9VEwyQTx3JuLOuBpbnFn18Q4X7Z8sk4ZQkdPV8ALtECmnnwpqr4DVkWAGHo2uj8=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Co4AcgeoEUaF-nI6DynZteYRY4WHfmKtWcgnPGsROR3lZDbQxE2JZfJq4uUyEkxwxo1OBjROqjkl9UN-Qd3zyrdKRGduWCm0crbDk9T_M-mkM1ZXuPkK_smAifI-yejoZG5ySWYa8jOMFReVqbikZcqTQhLL58C5aUT_s=s2048)
 
 ![](https://docs.google.com/docs-images-rt/AIpPl2Crm49HHO7ByR9q2TE4uSyrk63FhPZ0gLmGHNttZah4VLgvhQYK6WWUYNv6rZiiRw4LeOGSmXbh-drsCjf0MD0_7tY3ssbSHtKrgTnd9uDjEY3pWwT4XUzWdPO3VUeXyA3WqckgnOoFQOUdKhqJ4Rb-IyHeY8YNUfr_XSg=s2048)
 
@@ -389,7 +389,7 @@ Select Measurement \>  Attributes \> Edit/load species file … Double
 click on tick next to Species File ([Fig. 9](#h.176aa2wtf6tt))  and
 select an attribute file. An attribute file created from CAAB Codes is
 available online via the [CheckEM github
-repository](https://www.google.com/url?q=https://github.com/GlobalArchiveManual/CheckEM/tree/main/annotation-schema/output/fish/eventmeasure-attribute-files&sa=D&source=editors&ust=1797581948883820&usg=AOvVaw3Ptgn8zPz7XpxqdMLSSuk_).
+repository](https://www.google.com/url?q=https://github.com/GlobalArchiveManual/CheckEM/tree/main/annotation-schema/output/fish/eventmeasure-attribute-files&sa=D&source=editors&ust=1797582283909381&usg=AOvVaw2yKZqmlfH_hV47FB2TuoTu).
 This .txt file contains the current CSIRO standard for fish naming
 conventions for Australian fishes and their associated unique CAAB code.
 
@@ -410,7 +410,7 @@ seafloor/stops descending and select Close player and update
 position (hotkey alternative is the ⏎/enter/return key) ([Fig.
 10](#h.rh6hijlmqxfq)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2AeqPcyPJFLvZivapduxOn8FJ6RGMYgOzoapi0AubxS7YxPD2OhfKJ0Qv7YeK1OSrdiCCKO_eW49UUTMouvfBHyZvT9CkKI4YLYAMsXK8diHYCvyDdrbyJmIA0rSpBJCpA7WP0_eZ6D06_xoBMJeDBygt4fG-ntnFzNLN4=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Aeeji7Fmh0G1-jPniP7yU-0DwgzAKP2dYcnS-ZYwCWS1yvFS27E5gbP2Bt4SNAPkGZlJKeY8hrGHbxdtUOWyRoJAkJ1FR7RxkJYpJpbIi9Wxn2ikXlIqItubCHiHYOod7ZpT1p4m9NVl6qBExMhj0FLrPrO3XOSFcWulg=s2048)
 
 ![](https://docs.google.com/docs-images-rt/AIpPl2ClN2dPW8ADQdPXWwgUIahEV7Unkxf69_e-RExrt7F-7ICeFvyyviazEuVYVJDJLjcQnqY5TvSITlsF363RuK0-pbR9gXyjMzz6FlKnq8LDdODiC31_dv22wAaidYbWUpqqHl8qq8T6EEwQsf_1eD2H3v86bRaRZwna=s2048)
 
@@ -814,17 +814,17 @@ summarised data and error reports to download, and in addition the
 ability to compile multiple discrete annotation data sets into a single
 synthesis ready for databasing or analysis. A free online version of the
 app can be accessed via [this
-link](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797581948891917&usg=AOvVaw2qUDwMsAKYaoCMo0a8yUe4) or
+link](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797582283925807&usg=AOvVaw1b6R9EoK4acoj0f3mYBsXC) or
 you can run a local version of the CheckEM application (without the
 internet) using
-[R](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23shiny-app&sa=D&source=editors&ust=1797581948892053&usg=AOvVaw3ZuI4eUsE2ImrUeg5FCtdl).
+[R](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23shiny-app&sa=D&source=editors&ust=1797582283925957&usg=AOvVaw0N3Qz_kqo16q7-FWOj-2e2).
 A user guide for the CheckEM shiny app is available
-[here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797581948892130&usg=AOvVaw0z8cmyaBJ27DNKeA7wuhYy).
+[here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797582283926077&usg=AOvVaw32OwPTc4aBCcdCoR9H3-1u).
 
 ## Data storage
 
 GlobalArchive
-([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797581948892252&usg=AOvVaw3us1VaQVRmFznBPExYEZ61))
+([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797582283926313&usg=AOvVaw0raiuE1RihgQXJXwV4E56m))
 is a centralised repository of ecological survey data and associated
 information, with a focus on stereo techniques. We encourage you to
 upload and store your stereo-video data in GlobalArchive to enable
@@ -833,4 +833,4 @@ future collaborations to answer broad-scale ecological questions.
 ## Data analysis
 
 Workflows for formatting and modelling data are [available
-here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23id_3-quality-control&sa=D&source=editors&ust=1797581948892394&usg=AOvVaw1yrdjbbcanEVn2gyAK6kXl).
+here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23id_3-quality-control&sa=D&source=editors&ust=1797582283926599&usg=AOvVaw01OMOumTVi4X9LLWwSInkn).
