@@ -34,8 +34,7 @@ Description: CheckEM is an R package and Shiny App for Formatting, Checking, Vis
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
-Remotes: beckyfisher/FSSgam_package,
-         UWAMEGFisheries/GlobalArchive
+Remotes: beckyfisher/FSSgam_package
 Depends: 
     R (>= 4.2.0)
 Imports: 
@@ -93,7 +92,13 @@ Suggests:
     shinythemes,
     shinyWidgets (>= 0.7.6),
     RColorBrewer,
-    viridis
+    viridis,
+    markdown,
+    plyr,
+    rnaturalearth,
+    rpivotTable,
+    waiter,
+    zip
 VignetteBuilder: knitr
 LazyData: true
 LazyDataCompression: xz

@@ -90,8 +90,6 @@ load(ensure_all_data())
 # )
 
 clean_names <- function(dat) {
-  require(tidyverse)
-  
   old_names <- names(dat)
   
   new_names <- old_names %>%
