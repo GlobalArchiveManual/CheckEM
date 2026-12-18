@@ -1,5 +1,11 @@
 # CheckEM 1.0.3
 
+* `add_zeros_count()` and `ga_api_all_data(include_zeros = TRUE)` now give
+  `scientific_name` as "Genus species", matching the life history tables, so
+  `count_with_zeros` joins to `australia_life_history` without dropping the
+  column first. The `length` output from `ga_api_all_data()` uses the same
+  format. Zero-filling is also about five times faster, and samples with no
+  fish no longer get an extra row with an empty species.
 * The `ga_api_*` functions now send requests to GlobalArchive's live address,
   `https://globalarchive.org/api/data/`, instead of the retiring
   `dev.globalarchive.org` address. Update to this version to keep downloading
