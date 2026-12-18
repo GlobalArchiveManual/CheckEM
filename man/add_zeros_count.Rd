@@ -7,13 +7,25 @@
 add_zeros_count(count_data, metadata)
 }
 \arguments{
-\item{count_data}{A data frame of species counts.}
+\item{count_data}{A data frame of species counts, with columns \code{sample_url},
+\code{family}, \code{genus}, \code{species} and \code{count}.}
 
-\item{metadata}{A data frame containing deployment-level metadata.}
+\item{metadata}{A data frame containing deployment-level metadata, with
+columns \code{sample_url}, \code{campaignid}, \code{sample} and \code{successful_count}.}
 }
 \value{
-A dataframe with a row for every species in the count data, in every sample in the metadata
+A dataframe with a row for every species in the count data, in every
+sample in the metadata with a successful count
 }
 \description{
-Add in zeros for deployments not present in the count data
+Creates a row for every species in the count data in every sample with a
+successful count, filling in a count of 0 where the species was not seen.
+Deployment metadata is joined back on to every row.
+}
+\details{
+The output includes \code{scientific_name} as "Genus species" (the same format as
+\link{australia_life_history} and \link{global_life_history}), so it can be joined to
+life history data. Life history tables are large, so for zero-filled data it
+is much faster to join only the columns you need, by taxonomy, e.g.
+\code{dplyr::left_join(count_with_zeros, dplyr::select(australia_life_history, family, genus, species, rls_thermal_niche), by = c("family", "genus", "species"))}.
 }
