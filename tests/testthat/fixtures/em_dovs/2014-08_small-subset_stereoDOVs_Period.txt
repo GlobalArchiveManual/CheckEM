@@ -1,0 +1,3 @@
+OpCode	PeriodIndex	Period	FilenameStart	FrameStart	TimeStart	FilenameEnd	FrameEnd	TimeEnd	HasEnd
+Fish_MB5	0	1	20140817_NMP_FishMB5_Left108.avi	13648	9.09867	20140817_NMP_FishMB5_Left108.avi			1
+Fish_MB5	1	2	20140817_NMP_FishMB5_Left108.avi	18805	12.53667	20140817_NMP_FishMB5_Left108.avi	22402	14.93467	1

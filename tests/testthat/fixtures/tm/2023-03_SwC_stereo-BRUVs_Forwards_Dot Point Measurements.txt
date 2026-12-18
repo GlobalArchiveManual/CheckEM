@@ -1,0 +1,8 @@
+Dot Point Measurements
+
+Generated: Thursday 26 October 2023 09:18:19
+
+Filename	Frame	Time (mins)	Image row	Image col	Date	Location	Site #	Transect #	Latitude	Longitude	Rugosity	Depth	Collector	Fishing status	campaignid	relief_annotated	OpCode	Period	Frame info 3	Frame info 4	Frame info 5	Frame info 6	level_2	level_3	level_4	level_5	scientific	qualifiers	CAAB_code		Radius %
+10_1_01_Left_MAH00355.MP4_0010310.jpg	      0		980	1180											2023-03_SwC_stereo-BRUVs	no	10	1					Seagrasses	Strap-like leaves			Thalassodendron spp		63618905		15.6
+10_1_01_Left_MAH00355.MP4_0010310.jpg	      0		985	964											2023-03_SwC_stereo-BRUVs	no	10	1					Seagrasses	Strap-like leaves			Thalassodendron spp		63618905		25.6
+10_1_01_Left_MAH00355.MP4_0010310.jpg	      0		887	752											2023-03_SwC_stereo-BRUVs	no	10	1					Seagrasses	Strap-like leaves			Thalassodendron spp		63618905		40.0

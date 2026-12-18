@@ -1,0 +1,5 @@
+campaignid,opcode,family,genus,species,count,caab_code
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-001,Bothidae,Unknown,spp,1,37460922
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-001,Carangidae,Atropus,hedlandensis,1,37337042
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-043,Carangidae,Atule,mate,1,37337024
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-043,Carangidae,Selaroides,leptolepis,26,37337015
