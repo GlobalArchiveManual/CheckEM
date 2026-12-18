@@ -15,7 +15,8 @@ read_metadata(dir, method = "BRUVs", recursive = FALSE)
 }
 \value{
 A data frame containing all metadata from the specified files, with standardised columns
-for campaignID, sample, and various other metadata details.
+for campaignID, sample, and various other metadata details. An error is raised if
+\code{dir} does not exist or contains no metadata files.
 }
 \description{
 This function reads Metadata in a GlobalArchive format (as .csv files) from a specified directory
