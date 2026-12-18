@@ -8468,6 +8468,7 @@ function(input, output, session) {
     
     #2. Fill length data with relevant a and b and if blank use family---
     length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
+      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to family values
       dplyr::select(-family) %>%
       dplyr::inner_join(length, ., by = c("genus", "species")) # only keeps row if has a and b
     
@@ -8486,11 +8487,13 @@ function(input, output, session) {
       dplyr::mutate(all = as.numeric(all)) %>%
       dplyr::mutate(bll = as.numeric(bll)) %>%
       dplyr::mutate(rank = ifelse(length_max_type == "FL", 1, ifelse(length_max_type == "TL", 2, 3))) %>%
+      dplyr::group_by(family) %>% # pick the best length type within each family
       dplyr::mutate(min.rank = rank - min(rank, na.rm = TRUE)) %>%
+      dplyr::ungroup() %>%
       dplyr::filter(min.rank ==  0)
     
     length.family.ab <- length %>%
-      dplyr::anti_join(life.history(), by = c("genus", "species")) %>%
+      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species")) %>%
       dplyr::left_join(family.lw, by = "family")
     
     # 5. Fill length data with relevant a and b and if blank use family---
@@ -8540,6 +8543,7 @@ function(input, output, session) {
     
     #2. Fill length data with relevant a and b and if blank use family---
     length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
+      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to family values
       dplyr::select(-family) %>%
       dplyr::inner_join(length3dpoints, ., by = c("genus", "species")) # only keeps row if has a and b
     
@@ -8558,11 +8562,13 @@ function(input, output, session) {
       dplyr::mutate(all = as.numeric(all)) %>%
       dplyr::mutate(bll = as.numeric(bll)) %>%
       dplyr::mutate(rank = ifelse(length_max_type == "FL", 1, ifelse(length_max_type == "TL", 2, 3))) %>%
+      dplyr::group_by(family) %>% # pick the best length type within each family
       dplyr::mutate(min.rank = rank - min(rank, na.rm = TRUE)) %>%
+      dplyr::ungroup() %>%
       dplyr::filter(min.rank ==  0)
     
     length.family.ab <- length3dpoints %>%
-      dplyr::anti_join(life.history(), by = c("genus", "species")) %>%
+      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species")) %>%
       dplyr::left_join(family.lw, by = "family")
     
     # 5. Fill length data with relevant a and b and if blank use family---
@@ -8835,6 +8841,7 @@ function(input, output, session) {
     
     #2. Fill length data with relevant a and b and if blank use family---
     length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
+      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to family values
       dplyr::select(-family) %>%
       dplyr::inner_join(length3dpoints.clean.t(), ., by = c("genus", "species")) # only keeps row if has a and b
     
@@ -8853,11 +8860,13 @@ function(input, output, session) {
       dplyr::mutate(all = as.numeric(all)) %>%
       dplyr::mutate(bll = as.numeric(bll)) %>%
       dplyr::mutate(rank = ifelse(length_max_type == "FL", 1, ifelse(length_max_type == "TL", 2, 3))) %>%
+      dplyr::group_by(family) %>% # pick the best length type within each family
       dplyr::mutate(min.rank = rank - min(rank, na.rm = TRUE)) %>%
+      dplyr::ungroup() %>%
       dplyr::filter(min.rank ==  0)
     
     length.family.ab <- length3dpoints.clean.t() %>%
-      dplyr::anti_join(life.history(), by = c("genus", "species")) %>%
+      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species")) %>%
       dplyr::left_join(family.lw, by = "family")
     
     # 5. Fill length data with relevant a and b and if blank use family---
@@ -8901,6 +8910,7 @@ function(input, output, session) {
     
     #2. Fill length data with relevant a and b and if blank use family---
     length.species.ab <- life.history() %>% # done this way around to avoid duplicating Family coloum
+      dplyr::filter(!is.na(a)) %>% # species rows without a and b (e.g. spp) fall back to family values
       dplyr::select(-family) %>%
       dplyr::inner_join(length3dpoints, ., by = c("genus", "species")) # only keeps row if has a and b
     
@@ -8919,11 +8929,13 @@ function(input, output, session) {
       dplyr::mutate(all = as.numeric(all)) %>%
       dplyr::mutate(bll = as.numeric(bll)) %>%
       dplyr::mutate(rank = ifelse(length_max_type == "FL", 1, ifelse(length_max_type == "TL", 2, 3))) %>%
+      dplyr::group_by(family) %>% # pick the best length type within each family
       dplyr::mutate(min.rank = rank - min(rank, na.rm = TRUE)) %>%
+      dplyr::ungroup() %>%
       dplyr::filter(min.rank ==  0)
     
     length.family.ab <- length3dpoints %>%
-      dplyr::anti_join(life.history(), by = c("genus", "species")) %>%
+      dplyr::anti_join(dplyr::filter(life.history(), !is.na(a)), by = c("genus", "species")) %>%
       dplyr::left_join(family.lw, by = "family")
     
     # 5. Fill length data with relevant a and b and if blank use family---
