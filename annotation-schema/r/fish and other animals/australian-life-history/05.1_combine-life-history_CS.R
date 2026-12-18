@@ -91,7 +91,8 @@ foa_max_sizes <- readRDS("annotation-schema/data/staging/fishes-of-australia_max
   glimpse()
 
 # Join CheckEM and Fishbase max sizes ----
-all_max_sizes <- left_join(foa_max_sizes, new_max_sizes) %>%
+# full_join so form proposals are kept for species missing from the FoA scrape
+all_max_sizes <- full_join(foa_max_sizes, new_max_sizes) %>%
   dplyr::mutate(new_maximum_length_in_cm = if_else(is.na(new_maximum_length_in_cm),
                                                    foa_new_maximum_length_in_cm,
                                                    new_maximum_length_in_cm),
@@ -267,8 +268,10 @@ max_size_final <- bind_rows(max_size_conv, max_size_fl) %>%
                                     conversion_type %in% "reversed-eq" ~ 3,
                                     conversion_type %in% "two-step" ~ 4,
                                     conversion_type %in% "unconverted" ~ 5)) %>%
-  arrange(fishbase_scientific, ranking) %>%
-  group_by(fishbase_scientific) %>%
+  arrange(caab_code, ranking) %>%
+  # Group by CAAB code: species with no FishBase match all have NA
+  # fishbase_scientific, and grouping on it kept only one of them
+  group_by(caab_code) %>%
   slice_head(n = 1) %>%
   ungroup() %>%
   dplyr::mutate(source = case_when(str_detect(source, "fishesofaustralia") ~ "Fishes of Australia",
