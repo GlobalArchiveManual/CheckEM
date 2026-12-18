@@ -32,7 +32,8 @@ read_metadata(dir, method = "BRUVs", recursive = FALSE)
 
 A data frame containing all metadata from the specified files, with
 standardised columns for campaignID, sample, and various other metadata
-details.
+details. An error is raised if `dir` does not exist or contains no
+metadata files.
 
 ## Examples
 

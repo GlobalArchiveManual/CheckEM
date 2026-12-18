@@ -234,19 +234,19 @@ abundance and length of fish assemblages. A standard operating procedure
 for collecting stereo-BRUV imagery was published in 2020 (Langlois et
 al., 2020). The field manual describes the standard system design and
 field procedures and  is available online at
-[besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189](https://www.google.com/url?q=https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189&sa=D&source=editors&ust=1797564083936601&usg=AOvVaw31cckC0PBqZXmP-ukDOnJ2).
+[besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189](https://www.google.com/url?q=https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13189&sa=D&source=editors&ust=1797564586124287&usg=AOvVaw0_PnCiN5I9gpXc3eaypy_2).
 
 This document was prepared as a standard means of attaining count and
 length metrics from stereo-BRUV imagery using the EventMeasure software.
 The outputs from EventMeasure are compatible with the CheckEM quality
 control [r
-package](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/&sa=D&source=editors&ust=1797564083936859&usg=AOvVaw0vUfAxqIZplDBbbf-DoNfN) and
+package](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/&sa=D&source=editors&ust=1797564586124566&usg=AOvVaw0AwGwJj-mWWyd9bTDhNjv8) and
 [shiny
-app](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797564083936958&usg=AOvVaw2MvQG5pfEByCnPgR8HtcTT),
+app](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797564586124677&usg=AOvVaw1b1BiPwqFaxrrp67i_dyZg),
 which allows stereo-video users to rapidly and effectively quality
 control their data. The exports from EventMeasure are also compatible
 with the data repository GlobalArchive
-([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797564083937114&usg=AOvVaw3LMxFI-U1JHblK53C2D3S9)).
+([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797564586124795&usg=AOvVaw12JMdRcilkWCLcuM3Bo91j)).
 
 ## Using this manual
 
@@ -269,7 +269,7 @@ field of view.
 
 We suggest keeping a version of the sample metadata (See the [CheckEM
 user
-guide](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797564083937812&usg=AOvVaw37xqSfZJB3IgDEt_qXiX0x) for
+guide](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797564586125461&usg=AOvVaw3Oi0lC8mF_hwT6yF6K3s2u) for
 a description of the sample metadata and required column names and
 formats) on an online spreadsheet (e.g. Google Sheets, Onedrive), so
 multiple analysts can edit at the same time. From the sample metadata
@@ -284,15 +284,15 @@ videos are currently being analysed.
 2.  ## Opening EventMeasure
 
 You can download the EventMeasure software from
-[www.seagis.com.au/download](https://www.google.com/url?q=https://www.seagis.com.au/download.php&sa=D&source=editors&ust=1797564083938421&usg=AOvVaw1I9u2GDuccGjkt4AgIefJO) You
+[www.seagis.com.au/download](https://www.google.com/url?q=https://www.seagis.com.au/download.php&sa=D&source=editors&ust=1797564586126071&usg=AOvVaw3jBn42KNRq9WnSHhJG9ssa) You
 will require a software license to use EventMeasure. The keys associated
 with your software license will typically be stored on a USB available
 from
-[www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/index.html%23home&sa=D&source=editors&ust=1797564083938557&usg=AOvVaw1w_coZ1BXUHAr7j8c3djFS).
+[www.seagis.com.au](https://www.google.com/url?q=https://www.seagis.com.au/index.html%23home&sa=D&source=editors&ust=1797564586126209&usg=AOvVaw23JXEi8S4jPw8B8q6kKi1a).
 Ensure this USB is plugged into your device before opening the software.
 If successful, your screen should look like [Fig. 2](#h.4804dp3csd6i).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DgykSt66a6KXFpFwZ3DYUCgb_vAUBcql59H1X0zVLTeWnf35kCmc7JRb3h8V8_8X5qVibz7OtD8lP2R7ZvoZQtnRkbMCAazFX1gajU373YAZh22Q2ChC9V0NtyNcTf-0smOfImqbae81IptmIWJwRnGZ88F9KsRTPO=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AFUwi1FHQAVbDr05zXDQ3C-coG3MjnwUqz3ZuDmAlAo8a7n51FPSHrCL1JajiI6IY_YRx_9QzQNmLMCyvIby1j498HUcIRc5hSF3y6QVXJo1ecA66dWIhZGAvKIVCuTIra4eNaGqbWVkE7mzVu1WOKK39Rs6Syse_j=s2048)
 
 ##### Figure 2. The blank EventMeasure interface will be presented upon successful opening of the software.
 
@@ -313,7 +313,7 @@ This will open up a file explorer window (see [Fig.
 stored and select OK. It is important that all videos (both left and
 right) are stored in the one folder.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2C-tT0Dq5-VoS6K14_LLz45Ukr5-tQ0lHwnespLEkdxcnZk_EROVQ9hnskrm1hnxnR8SQX0KwWzNnBOyPy8xQkiF8jEamYDTiittIk9cK2EzWmTdmC2SWQxO1NS1Vw7NwRMaI-dN0492g7Tkyqx4ncFs9FeGtgoFuDM=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BvGgf_WQrKZfNLi6juw3gmmepvK8T2AgsxHZ797o_nfdH_K1dh3YL-zH2MKfBaiVhiQzrYFhbDH-Q1i9nGJ9Pv6fTzuB19NOcwLZfM09YbJj7IntJ842yzzqzmcrXhyaaGCfu4jYZrCdVRkAvukRzm7MGvfPyRUe1w=s2048)
 
 ![](https://docs.google.com/docs-images-rt/AIpPl2DWebnywO8Zr7qefjPahZyUlJQjeCOI7Gy4s8q71Kb55Zgu1BTTKWXfceF8m1yaZYO_-CUnqOkPWrZpHwVkGVI2xAUihrPBQn21zb_K8UNyYM5DCnnGvxQ8Us7CAzMCNCwf3PeVlSLAz9V9Nxmpf0-yornTGdWjmMK6pCE=s2048)
 
@@ -341,7 +341,7 @@ but the first file from the left camera (this was loaded in the previous
 step). Open them and then select OK on the Movie sequence configuration
 screen ([Fig. 6](#h.ej59p1dbuzxs)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2A_LB3fvb6OjV5_6ZSZTzRWsxYd5dJNIfW3qFWBVfu8teHLqCdSMhrijMwKcjW4xt39zFKhvULI5N5zjribLDMvia8Uod5Q1-B3ArAX5H2yLhuKt8vnzeIAj6ALWdJUijku4xIO2I_osTgXCPBGhV6A_g9gQnJBBWP-YQE=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2D7osfIVWK1CAJDc607OMqMaPvt4IJCyayLGoNLg5_ELITaHpLs_sykIXnS7HgSxKnAPZ3nDh-0EplxTdf4SxSeYVGZ8RDSQJak9jS8-0e30ReUToqs2cO7fIoaPhR9o_mXxFuqKiTbiUXX9OddQuUcg6eVXIosEndHmeY=s2048)
 
 ![](https://docs.google.com/docs-images-rt/AIpPl2BtkbrGgy8sX5fGkGWI0ZMXiGmE2BdzD6IDZo3Hk0ZkEG01v9Y5_lQRDHs3NIQV4z3mYoG_X2YRatUa0UrMsXaq8EaoTyL34N49cyV2hDUO4ACq04bPeWAWWPIDXXGZ9F0bIzD-UtPBi9mFE6_zGjyBJc40Dx10rsNCbDM=s2048)
 
@@ -389,11 +389,11 @@ Select Measurement \>  Attributes \> Edit/load species file … Double
 click on tick next to Species File ([Fig. 9](#h.176aa2wtf6tt))  and
 select an attribute file. An attribute file created from CAAB Codes is
 available online via the [CheckEM github
-repository](https://www.google.com/url?q=https://github.com/GlobalArchiveManual/CheckEM/tree/main/annotation-schema/output/fish/eventmeasure-attribute-files&sa=D&source=editors&ust=1797564083943224&usg=AOvVaw2hLqAbEoqu_JhEHOrCJ10o).
+repository](https://www.google.com/url?q=https://github.com/GlobalArchiveManual/CheckEM/tree/main/annotation-schema/output/fish/eventmeasure-attribute-files&sa=D&source=editors&ust=1797564586131206&usg=AOvVaw2UMXSjy1_EVzSfw5CkpLTZ).
 This .txt file contains the current CSIRO standard for fish naming
 conventions for Australian fishes and their associated unique CAAB code.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DYxPh6cpvgYvEuIFSGxViKsfcRgZ6F1a4Yk8P3hrxrFee7IV8A5aoxAaW1kgLLokUDak-hYwlbwwJf6TdCy9iB_JRnD6yyxm9VgKNFcgo5wdqRWJsL6ArGbL5ntjAcY2mlnyi7pv8dP8aElw6oPjWgIviuYFvnBjM0=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2ASJwhqVZ1QKnwOoPQU6LyC2gn1DuY5Jaa8xn5rHkBbbFwaMUIsnKqmMxu2UYZFQPPYteWOXe4RKsR6HrhbjcCveNmdLSIEjftY-BxByAachqeKroyZ6yldxM5kMZd2k_ZBaj-jfVn8ItJXixObzVT6OhIObsOVfIwP=s2048)
 
 ![](https://docs.google.com/docs-images-rt/AIpPl2AR6jUTPAM4mh454GUpTG-aA-2BbKpxIAeWYc_JmqNRWbPEzaG3SeV5NnOSJtHDpbMJULJSnZmFIWQh9VRNdQJkfCL8c0yz4_vN67uL2fOvh3veAGuyUvv4DctO_NCku1-0qim2Hcy_880-_LV0mW8IhPHkPUhdsgmb=s2048)
 
@@ -410,9 +410,9 @@ seafloor/stops descending and select Close player and update
 position (hotkey alternative is the ⏎/enter/return key) ([Fig.
 10](#h.rh6hijlmqxfq)).
 
-![](https://docs.google.com/docs-images-rt/AIpPl2BUQeesbQmT5OOnivEjsBeSDTXYxBj8hsQFp6m5u2ZNyWOpvCcu1l81m8ZaK5G1yKYLZ0rCLIBmsXvkWZ1VlRAJvKeOgPshhsu2Ct0GetM9SoV-vnMcJloyjKh0_XSLXM_DpL-wj0MiKMyFDM1FWUattJmrgsADo8lAg8c=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2Ab1T8waATeaPRm1LRnyltw1lcOOlhXIJyskSsKRSo3jAKRBw21GpNeQ_nJEJ4t7OU0ZwWVFb6snmOqSULX5k0IUlnYKpnrklpXcdRfor0F723yIqldROqVRh2C7cKBuB5LwoJTqzoFBlj1x7uy_7NKSjt7BK_y38xaiPk=s2048)
 
-![](https://docs.google.com/docs-images-rt/AIpPl2A-uAJHo8_80XPJVuyz4YyKX5MBvKfVG5Y3Hu4JAUvVQ97NwtdTz1rNAG8dLy_ia1HTKDrQcprwQ3PFI_wNU49y2aHx7hv6V9TTOUimimgchTQkwhnIcdmjXa_EDqbg02mCsqtWN0zkZGYFccq_ssWVQkcTdr0-zRq_=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2AXWQaCpacaYoz8TjRlGYGME2MNjOKZ_F-RtHtoi3Jt2CDy49wFZo-DTX5dnd0h7RL_-RoxhyDhj4YfgHUriFj2aUaDgJatYewKZ-l331fi6swNh5R2GbyV8DQI5iqR_Y8YRAKNW70RVaJZyTvM8bXM2KF3nfTBKDlR=s2048)
 
 ##### Figure 10. The Play movie button is located to the top left of the video (top panel), this will open up the movie player window. The bottom panel shows the movie player buttons including the Close player and update position button.
 
@@ -455,7 +455,7 @@ distinguish beyond their shared genus this can be annotated as a
 species-complex by typing in the correct genus and typing ‘spp’ in the
 species box.
 
-![](https://docs.google.com/docs-images-rt/AIpPl2DqcCKnxQ-U8BqbVODYWpAuCLHpQMkMv_IhLkHmdUttwKvC45oQPqx7zX8rmN0565BPOQkG3scRn69YSExLZ6CksaStDn2QBp93DIFd_1mgRIbl5OMjLM-yL6SmL815TsC6LM4Ndz9RKYWMiFkGBfvPOynC0oh7IjHpDnc=s2048)
+![](https://docs.google.com/docs-images-rt/AIpPl2BF4n35Gx8e-dkzUJCYapsBEpmanmwcCIpvMFqVGB7RM-vpriw03xETyoiw7PVmVnQBEYKXymr3nnvj83P4V7EZTr8x2EEUuC-nySbF2luJUSXH5BIwEz1iWGfvG3EpfAz_NGmnLWeJSAbuSabpmdnyTYjaNDq8WbZCTO0=s2048)
 
 ![](https://docs.google.com/docs-images-rt/AIpPl2CY-Ql2v5890fKjeFWwJA0azFGq7CNHSv_HVtixymnkja2LvtkQUxuwFNPyP14--dGdN8TmJxHFWCxgsY2TyqYdmsPWp9XiB-Jnfyc2qKBGvTYAxEPAgxS4qW9-OlIT0vRUaXZIbrQxkOysK6ZFlXL2HMh3rRQdaH4-uqo=s2048)
 
@@ -814,17 +814,17 @@ summarised data and error reports to download, and in addition the
 ability to compile multiple discrete annotation data sets into a single
 synthesis ready for databasing or analysis. A free online version of the
 app can be accessed via [this
-link](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797564083958743&usg=AOvVaw1VogveiLPZUpcU3U2LOi2X) or
+link](https://www.google.com/url?q=https://marine-ecology.shinyapps.io/CheckEM/&sa=D&source=editors&ust=1797564586147829&usg=AOvVaw357IOX014dceHD9q_Faa7H) or
 you can run a local version of the CheckEM application (without the
 internet) using
-[R](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23shiny-app&sa=D&source=editors&ust=1797564083958894&usg=AOvVaw2BAL1WBVRHL9BsksgpLVcz).
+[R](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23shiny-app&sa=D&source=editors&ust=1797564586148074&usg=AOvVaw1ZIV5DTY3o9_xK09seIXD6).
 A user guide for the CheckEM shiny app is available
-[here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797564083959018&usg=AOvVaw134-BsMYT3VrumydFaSLFB).
+[here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/articles/manuals/CheckEM_user_guide.html&sa=D&source=editors&ust=1797564586148209&usg=AOvVaw3Zai7rcjzvSikuVR24Ns-r).
 
 ## Data storage
 
 GlobalArchive
-([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797564083959294&usg=AOvVaw0g672Kb3NMdw-PDU7zDgK2))
+([globalarchive.org](https://www.google.com/url?q=https://globalarchive.org/&sa=D&source=editors&ust=1797564586148459&usg=AOvVaw0ztJ0RWGPBwfqIlrAw3OYD))
 is a centralised repository of ecological survey data and associated
 information, with a focus on stereo techniques. We encourage you to
 upload and store your stereo-video data in GlobalArchive to enable
@@ -833,4 +833,4 @@ future collaborations to answer broad-scale ecological questions.
 ## Data analysis
 
 Workflows for formatting and modelling data are [available
-here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23id_3-quality-control&sa=D&source=editors&ust=1797564083959567&usg=AOvVaw3MAO36uxsLjpYgDoxH3HfA).
+here](https://www.google.com/url?q=https://globalarchivemanual.github.io/CheckEM/index.html%23id_3-quality-control&sa=D&source=editors&ust=1797564586148762&usg=AOvVaw0HjuwJ3F72z__gTXnJQmSZ).
