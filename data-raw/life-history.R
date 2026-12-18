@@ -9,6 +9,15 @@ library(googlesheets4)
 # 
 # usethis::use_data(australia_life_history, overwrite = TRUE)
 
+# Manual life history corrections ----
+# Family changes in CAAB (extract of 2025-07-14) not yet in the built table
+australia_life_history <- CheckEM::australia_life_history %>%
+  dplyr::mutate(family = dplyr::if_else(
+    genus %in% "Aulohalaelurus" & species %in% "labiosus", # CAAB 37015029
+    "Atelomycteridae", family))
+
+usethis::use_data(australia_life_history, overwrite = TRUE)
+
 global_life_history <- readRDS("annotation-schema/data/tidy/global_fish.life.history.RDS")
 
 usethis::use_data(global_life_history, overwrite = TRUE)
@@ -49,7 +58,33 @@ caab_aus_synonyms <- readRDS("annotation-schema/data/staging/caab_synonyms.RDS")
   dplyr::filter(!(family %in% "Dasyatidae" & genus %in% "Neotrygon" & species %in% "kuhlii")) %>%
   dplyr::select(family, genus, species, family_correct, genus_correct, species_correct)
 
+# Manual synonym corrections ----
+# Checked against the CAAB extract of 2025-07-14
+# (annotation-schema/data/raw/caab_species_20250714.csv) in Dec 2026, when the
+# live CAAB site was down. Matching is on family + genus + species, so a row is
+# needed for each family a name is annotated under.
+manual_aus_synonyms <- tibble::tribble(
+  ~family,           ~genus,           ~species,         ~family_correct,   ~genus_correct,   ~species_correct,
+  # Emended spelling of P. engelhardi (CAAB 37311115)
+  "Serranidae",      "Pseudanthias",   "engelhardorum",  "Serranidae",      "Pseudanthias",   "engelhardi",
+  # CAAB 37026003 is non-current and redirects to R. australiae (37026005);
+  # true R. laevis is not known from Australia
+  "Rhinidae",        "Rhynchobatus",   "laevis",         "Rhinidae",        "Rhynchobatus",   "australiae",
+  "Rhynchobatidae",  "Rhynchobatus",   "laevis",         "Rhinidae",        "Rhynchobatus",   "australiae",
+  # Parrotfishes are in Labridae (Scarinae) in CAAB 37386006
+  "Scaridae",        "Calotomus",      "spinidens",      "Labridae",        "Calotomus",      "spinidens",
+  # CAAB moved Aulohalaelurus to Atelomycteridae in Oct 2024 (37015029)
+  "Scyliorhinidae",  "Aulohalaelurus", "labiosus",       "Atelomycteridae", "Aulohalaelurus", "labiosus"
+  # Not added yet: Dasyatis kuhlii and Neotrygon kuhlii -> Neotrygon australiae.
+  # Both are filtered out above on purpose, because Australian "kuhlii" is now
+  # N. australiae (WA to Gulf of Carpentaria) or N. trigonoides (Qld, NSW).
+)
+
 aus_synonyms <- bind_rows(lh_aus_synonyms, caab_aus_synonyms) %>%
+  # Drop the old R. laevis -> R. laevis row (R. laevis is not in the life history)
+  dplyr::filter(!(genus_correct %in% "Rhynchobatus" & species_correct %in% "laevis")) %>%
+  dplyr::anti_join(manual_aus_synonyms, by = c("family", "genus", "species")) %>%
+  bind_rows(manual_aus_synonyms) %>%
   distinct()
 
 test <- aus_synonyms %>%
