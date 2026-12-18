@@ -80,6 +80,7 @@ Suggests:
     knitr,
     terra,
     stars,
+    testthat (>= 3.0.0),
     starsExtra,
     leafgl (>= 0.1.1),
     shiny (>= 1.7.1),
@@ -103,3 +104,4 @@ VignetteBuilder: knitr
 LazyData: true
 LazyDataCompression: xz
 License: file LICENSE
+Config/testthat/edition: 3

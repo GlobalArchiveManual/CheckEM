@@ -1,0 +1,5 @@
+campaignid,opcode,family,genus,species,number,length_mm,range_mm,rms_mm,precision_mm,caab_code
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-001,Fistulariidae,Fistularia,commersonii,1,NA,1463.19475,1.45694,NA,37278001
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-001,Labridae,Choerodon,cephalotes,1,NA,1862.86886,1.81575,NA,37384004
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-043,Haemulidae,Diagramma,pictum,1,NA,1534.34222,1.1977,NA,37350003
+2024-05_Exmouth-Gulf_stereo-BRUVs,EG-C01-043,Scombridae,Scomberomorus,spp,1,287.0321,1566.04436,1.68624,1.54632,37441792
