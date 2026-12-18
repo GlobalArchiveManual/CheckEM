@@ -29,7 +29,8 @@ runCheckEM <- function(install_missing = TRUE,
     "rmarkdown", "markdown", "sf",
     "reactlog",
     "geomtextpath",
-    "png", "cowplot", "devtools"
+    "png", "cowplot", "devtools",
+    "waiter", "zip"
   )
   
   # GitHub remotes used by the app (only include if truly needed at runtime)

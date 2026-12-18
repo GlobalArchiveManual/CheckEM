@@ -93,7 +93,13 @@ Suggests:
     shinythemes,
     shinyWidgets (>= 0.7.6),
     RColorBrewer,
-    viridis
+    viridis,
+    markdown,
+    plyr,
+    rnaturalearth,
+    rpivotTable,
+    waiter,
+    zip
 VignetteBuilder: knitr
 LazyData: true
 LazyDataCompression: xz
