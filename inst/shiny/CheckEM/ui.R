@@ -383,6 +383,9 @@ tabItems(
                 valueBoxOutput("maxn.species.not.observed")),
             div(id = "click.maxn.species.not.observed.lh",
                 valueBoxOutput("maxn.species.not.observed.lh")),
+            shiny::conditionalPanel("input.lifehistory != 'global'",
+                                    div(id = "click.maxn.caab.mismatch",
+                                        valueBoxOutput("maxn.caab.mismatch"))),
             div(id = "click.maxn.spp",
                 valueBoxOutput("maxn.spp")),
             
@@ -439,6 +442,9 @@ tabItems(
                 valueBoxOutput("length.species.not.observed")),
             div(width = 3, id = "click.length.species.not.observed.lh",
                 valueBoxOutput("length.species.not.observed.lh")),
+            shiny::conditionalPanel("input.lifehistory != 'global'",
+                                    div(width = 3, id = "click.length.caab.mismatch",
+                                        valueBoxOutput("length.caab.mismatch"))),
             
             div(width = 3, id = "click.length.wrong.small",
                 valueBoxOutput("length.wrong.small")),
@@ -509,6 +515,10 @@ tabItems(
                    
                    div(width=3,id="click.length.species.not.observed.t.lh",
                        valueBoxOutput("length.species.not.observed.t.lh")),
+                   
+                   shiny::conditionalPanel("input.lifehistory != 'global'",
+                                           div(width=3,id="click.length.caab.mismatch.t",
+                                               valueBoxOutput("length.caab.mismatch.t"))),
                    
                    
                    div(width=3,id="click.length.wrong.small.t",
